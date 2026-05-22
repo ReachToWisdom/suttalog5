@@ -26,7 +26,7 @@ const EXPOSURE_KEY = "suttalog5:exposure";
 const VISITS_KEY = "suttalog5:visits";
 const LAST_PAGE_KEY = "suttalog5:last_page";
 const STUDY_DAYS_KEY = "suttalog5:study_days";
-const DEFAULT_SETTINGS = { lotusMax: 5, wordLimit: 3, grammarLimit: 3 };
+const DEFAULT_SETTINGS = { lotusMax: 5, wordLimit: 3, grammarLimit: 0 };
 const MEMO_IMAGE_MAX_WIDTH = 800;
 const MEMO_IMAGE_MAX_BYTES = 5 * 1024 * 1024;
 
@@ -1660,7 +1660,7 @@ function renderWords(p, card) {
     if (isSimple) {
       const word = onlyMorph.word;
       const { grammar, meaning } = parseGloss(word.gloss);
-      if (grammar && !onlyMorph.hideGrammar) {
+      if (grammar) {
         groupEl.appendChild(el("div", "word-grammar-chip word-grammar-chip-prom", grammar));
       }
       if (meaning) {
@@ -1668,16 +1668,15 @@ function renderWords(p, card) {
       }
       if (word.extras && word.extras.length) {
         const exBox = el("div", "word-extras-inline");
-        let any = false;
         for (const ex of word.extras) {
           const t = ex.trim();
-          if (t.startsWith("(빅쿠 보디")) continue;
           const d = el("div", "word-extra-line", ex);
-          if (t.startsWith("(번역)")) d.classList.add("is-translation");
+          if (t.startsWith("(번역)") || t.startsWith("(빅쿠 보디 한글)")) {
+            d.classList.add("is-translation");
+          }
           exBox.appendChild(d);
-          any = true;
         }
-        if (any) groupEl.appendChild(exBox);
+        groupEl.appendChild(exBox);
       }
       wdiv.appendChild(groupEl);
       continue;
@@ -1694,20 +1693,19 @@ function renderWords(p, card) {
       const w = el("div", "morph clickable");
       w.appendChild(el("div", "morph-term", word.term));
       const { grammar, meaning } = parseGloss(word.gloss);
-      if (grammar && !hideGrammar) w.appendChild(el("div", "word-grammar-chip", grammar));
+      if (grammar) w.appendChild(el("div", "word-grammar-chip", grammar));
       if (meaning) w.appendChild(el("div", "morph-meaning", meaning));
       if (word.extras && word.extras.length) {
         const exBox = el("div", "word-extras-inline");
-        let any = false;
         for (const ex of word.extras) {
           const t = ex.trim();
-          if (t.startsWith("(빅쿠 보디")) continue;
           const d = el("div", "word-extra-line", ex);
-          if (t.startsWith("(번역)")) d.classList.add("is-translation");
+          if (t.startsWith("(번역)") || t.startsWith("(빅쿠 보디 한글)")) {
+            d.classList.add("is-translation");
+          }
           exBox.appendChild(d);
-          any = true;
         }
-        if (any) w.appendChild(exBox);
+        w.appendChild(exBox);
       }
       morphList.appendChild(w);
     }

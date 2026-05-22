@@ -37,7 +37,7 @@
         },
         {
           "term": "attha",
-          "gloss": "의미, 이익, 목표",
+          "gloss": "(어근/어간) 의미, 이익, 목표",
           "extras": [
             "[주석: atthoti paṭipadā, yaṃ vā kiñci attano hitaṃ, taṃ sabbaṃ araṇīyato atthoti vuccati.",
             "(번역) 이익이란 도닦음(계·정·혜, 8정도)이다. 또는 자신에게 이로움이 되는 무엇이든, 그 모두를 ‘추구해야 한다’는 뜻에서 이익이라고 부른다.]"
@@ -115,7 +115,7 @@
         },
         {
           "term": "suhujū",
-          "gloss": "매우 곧은, [마음까지] 매우 정직한",
+          "gloss": "(어근/어간) 매우 곧은, [마음까지] 매우 정직한",
           "extras": [
             "[주석: suṭṭhu(아주 분명하게, 극도로) ujūti suhuju]",
             "“매우 곧아야 합니다. ‘우주’는 행위와 말이 정직하다는 의미입니다. ‘수후주’는 마음까지 곧다는 뜻이라고 볼 수 있습니다. 따라서 ‘매우 곧아야 한다’라는 의미로 해석할 수 있습니다. 이렇게 몸·말·마음까지 정직하고 곧은 이가 되어야 합니다.” - <난다말라비왐사 큰스님 가르침> 中, 식카와띠 위뿔라냐니 옮김",
@@ -127,15 +127,16 @@
         },
         {
           "term": "suvaco",
-          "gloss": "충고를 잘 받아들이는, 타이르기 쉬운, 가르치기 쉬운, 유순한, 순종적인",
+          "gloss": "(어근/어간) 충고를 잘 받아들이는, 타이르기 쉬운, 가르치기 쉬운, 유순한, 순종적인",
           "extras": [
             "[주석: sukhaṃ vaco asminti suvaco (<자애경> 주석)",
             "(번역) 1. 여기에서[=그에게] 말이 기분좋게 있다. => 이 사람이[=그가] 충고를 기분좋게 받아들인다.",
             "      2. 여기에서[=그에게] 말이 쉽게 있다. => 이 사람에게[=그에게] 충고를 하기가 쉽다.",
-            "(빅쿠 보디 스님 번역) Amenable to advice(충고를 잘 받아들이는): one for whom a word of advice is pleasant.",
+            "(빅쿠 보디 한글) 충고를 잘 받아들이는: 충고의 말이 기분 좋게 들리는 자.",
             "subbaco ca assa. yo hi puggalo “idaṃ na kātabban”ti vutto “kiṃ te diṭṭhaṃ, kiṃ te sutaṃ, ko me hutvā vadasi, kiṃ upajjhāyo ācariyo sandiṭṭho sambhatto vā”ti vadati. (...) yo pana ovadiyamāno “sādhu, bhante, suṭṭhu vuttaṃ, attano vajjaṃ nāma duddasaṃ hoti, punapi maṃ evarūpaṃ disvā vadeyyātha anukampaṃ upādāya, cirassaṃ me tumhākaṃ santikā ovādo laddho”ti vadati, yathānusiṭṭhañca paṭipajjati, so visesādhigamassa avidūre hoti. tasmā evaṃ parassa vacanaṃ sampaṭicchitvā karonto subbaco ca assa. (<자애경> 주석)",
             "(번역) ‘충고를 잘 받아들여야 한다’. [예를 들어] 어떤 사람이 “이것은 하지 말라”라는 말을 들었을 때, “그대가 무엇을 보았는가? 그대가 무엇을 들었는가? [그대가] 나에게 누구이기에 [그렇게] 말하는가, [그대가] 무슨 [나의] 계사인가 스승인가 친구인가 도반인가?”라고 말한다. (...) 그러나 어떤 사람은 훈계받았을 때, “훌륭합니다, 존자시여. 좋은 말씀이십니다. 자신의 허물은 보기 어렵다고 합니다. 제가 또 다시 이런 행동을 하는 모습을 보시면, 연민의 마음으로 말씀해주십시오. 오랫동안 제가 그대들의 곁에서 훈계를 얻도록 [해주십시오]”라고 말한다. 훈계받은 대로 수행한다. [얻어야 할] 특별한 성취에서 멀어지지 않는다. 그러므로 다른 이의 말을 잘 받아들여 행하는 ‘유순한’(subbaco) 사람이어야 한다.",
             "(빅쿠 보디 스님 번역) he should be amenable to advice. For if, when told, “This should not be done,” a person says, “What have you seen? What have you heard? Who are you to speak to me? Are you my preceptor, my teacher, my friend, my companion?” (...) But if, when admonished, one says, “Good, Bhante, that was well stated. One’s own faults are hard to see. If you see me doing such a deed again, you should speak to me out of compassion. It has been a long time since I have been admonished by you,” and then acts in accordance with the instructions, that person is not far from achieving distinction. Therefore, one should also be amenable to advice, accepting the advice of others and acting upon it.]",
+            "(빅쿠 보디 한글) 그는 충고를 잘 받아들여야 한다. “이것은 하지 말라”는 말을 들었을 때 어떤 사람은 “그대가 무엇을 보았는가? 무엇을 들었는가? 누구이기에 나에게 말하는가? 나의 계사인가, 스승인가, 친구인가, 도반인가?”라고 말한다. (...) 그러나 훈계받았을 때 “훌륭합니다, 존자시여. 잘 말씀해주셨습니다. 자신의 허물은 보기 어렵습니다. 제가 다시 그런 행동을 하는 모습을 보시면 연민의 마음으로 말씀해주십시오. 그대로부터 훈계받은 지 오래되었습니다.”라고 말하고, 가르침대로 행한다면 그 사람은 특별한 성취에서 멀지 않다. 그러므로 다른 사람들의 충고를 받아들이고 따라서 행하는, 충고를 잘 받아들이는 자여야 한다.",
             "[주석: suvaco hotī'ti sukhena vattabbo hoti, sukhena anusāsitabbo.",
             "(번역) ‘유순하다’란 쉽게 말할 수 있고 쉽게 타이를 수 있다는 뜻이다.",
             "(<합송경>(D33) 주석)]",
@@ -183,7 +184,7 @@
         },
         {
           "term": "metta",
-          "gloss": "자애, 우정",
+          "gloss": "(어근/어간) 자애, 우정",
           "extras": [
             "“호의를 가지기(majjati) 때문에 자애(mettā)이다. 애정을 가진다는 뜻이다. 친구에 대한 태도이기 때문에(mitte bhavā), 혹은 이것은 친구에게 일어나기 때문에(mittassa pavatti) 때문에 자애(mettā)이다.” - <청정도론> 中, 초기불전연구원"
           ]
@@ -226,7 +227,7 @@
         },
         {
           "term": "appa",
-          "gloss": "거의 없는"
+          "gloss": "(어근/어간) 거의 없는"
         },
         {
           "term": "appakicco",
@@ -237,11 +238,11 @@
         },
         {
           "term": "sallahuka",
-          "gloss": "가벼운"
+          "gloss": "(어근/어간) 가벼운"
         },
         {
           "term": "vutti",
-          "gloss": "생계, 삶의 방식, 행위"
+          "gloss": "(어근/어간) 생계, 삶의 방식, 행위"
         },
         {
           "term": "sallahukavutti",
@@ -281,23 +282,23 @@
         },
         {
           "term": "kicca",
-          "gloss": "일, 의무, 역할"
+          "gloss": "(어근/어간) 일, 의무, 역할"
         },
         {
           "term": "santa",
-          "gloss": "고요한, 평온한"
+          "gloss": "(어근/어간) 고요한, 평온한"
         },
         {
           "term": "indriya",
-          "gloss": "기능, 근(根), 감각기능, 감관"
+          "gloss": "(어근/어간) 기능, 근(根), 감각기능, 감관"
         },
         {
           "term": "pagabbha",
-          "gloss": "무례한, 불손한, 거친, 대담한, 무모한, 조심스럽지 못한"
+          "gloss": "(어근/어간) 무례한, 불손한, 거친, 대담한, 무모한, 조심스럽지 못한"
         },
         {
           "term": "anugiddha",
-          "gloss": "탐욕스러운"
+          "gloss": "(어근/어간) 탐욕스러운"
         }
       ],
       "extra": []
@@ -367,7 +368,7 @@
         },
         {
           "term": "sukhinova",
-          "gloss": "행복하고 또는, 행복하고 또한"
+          "gloss": "(어근/어간) 행복하고 또는, 행복하고 또한"
         },
         {
           "term": "khemino",
@@ -379,11 +380,11 @@
         },
         {
           "term": "sabba",
-          "gloss": "모든"
+          "gloss": "(어근/어간) 모든"
         },
         {
           "term": "satta",
-          "gloss": "중생"
+          "gloss": "(어근/어간) 중생"
         },
         {
           "term": "sabbasattā",
@@ -399,7 +400,7 @@
         },
         {
           "term": "atta",
-          "gloss": "자아, 자기 자신"
+          "gloss": "(어근/어간) 자아, 자기 자신"
         },
         {
           "term": "sukhitattā",
@@ -415,7 +416,7 @@
         },
         {
           "term": "kaci",
-          "gloss": "어떤 무엇, 어떤 누구"
+          "gloss": "(어근/어간) 어떤 무엇, 어떤 누구"
         }
       ],
       "extra": [
@@ -450,7 +451,7 @@
         },
         {
           "term": "pāṇa",
-          "gloss": "생명, 숨, 숨쉬는 생명",
+          "gloss": "(어근/어간) 생명, 숨, 숨쉬는 생명",
           "extras": [
             "[주석: pāṇoti cettha vohārato satto, paramatthato jīvitindriyaṃ.",
             "(번역) ‘생명’이란 여기서 ‘중생’을 뜻한다. 궁극적인 의미로는 ‘생명기능’을 뜻한다. - <범천의 그물 경>(D1) 주석]"
@@ -473,7 +474,8 @@
           "extras": [
             "[주석] pāṇā eva bhūtā pāṇabhūtā. atha vā pāṇantīti pāṇā. etena assāsapassāsapaṭibaddhe pañcavokārasatte(5온으로 이루어진 중생) gaṇhāti. bhavantīti bhūtā. etena ekavokāracatuvokārasatte gaṇhāti. atthīti santi.",
             "(번역) ‘생명들’(=모든 중생)이 바로 ‘존재들’(=모든 중생)이기에 ‘살아있는 존재들’이다. 또는 숨쉰다고 해서 ‘생명(pāṇā)’이다. 이러한 이름으로 들숨날숨을 쉬는 5온으로 이루어진 중생을 취했다. 존재한다고 해서 ‘존재(bhūtā)’이다. 이러한 이름으로 1온으로 이루어진 중생(=무상유정천)과 4온으로 이루어진 중생(=무색계 중생)을 취했다. [여기서] ‘atthi’는 [복수형] ‘santi’이다.",
-            "(빅쿠 보디 스님 번역) Living beings (pāṇā) are existent beings that are living. Or else “living beings” means “those that breathe.” By this, he includes beings with five constituents that are dependent on in-and-out breathing. Beings (bhūtā) are those that have being; by this, he includes beings with one constituent and four constituents. There are: that exist."
+            "(빅쿠 보디 스님 번역) Living beings (pāṇā) are existent beings that are living. Or else “living beings” means “those that breathe.” By this, he includes beings with five constituents that are dependent on in-and-out breathing. Beings (bhūtā) are those that have being; by this, he includes beings with one constituent and four constituents. There are: that exist.",
+            "(빅쿠 보디 한글) 살아있는 존재(pāṇā)는 현존하는 살아있는 자들이다. 또는 “살아있는 존재”란 “숨쉬는 자들”을 가리킨다. 이로써 그는 들숨과 날숨에 의존하는 다섯 구성요소를 지닌 존재들을 포함한다. 존재(bhūtā)는 존재성을 지닌 자들이다. 이로써 그는 한 가지 구성요소와 네 가지 구성요소를 지닌 존재들을 포함한다. 즉 ‘존재하는 자들’이다."
           ]
         },
         {
@@ -498,7 +500,7 @@
         },
         {
           "term": "avasesa",
-          "gloss": "남은"
+          "gloss": "(어근/어간) 남은"
         },
         {
           "term": "anavasesā",
@@ -515,6 +517,7 @@
             "[주석] dīghāti dīghattabhāvā nāgamacchagodhādayo. anekabyāmasatappamāṇāpi hi mahāsamudde nāgānaṃ attabhāvā anekayojanappamāṇāpi macchagodhādīnaṃ attabhāvā honti.",
             "(번역) ‘긴’이란 몸이 긴 존재들이다. 나가(용), [큰] 물고기, [큰] 도마뱀 등이다. 바다에 사는 나가(용)들은 몸이 수백 뱌마(수백 미터)에 달한다. 반면 [큰] 물고기나 도마뱀의 몸은 수 요자나 정도이다.",
             "(빅쿠 보디 스님 번역) long are those with long bodies, such as nāgas, fish, and lizards. For the bodies of the nāgas in the ocean measure many hundreds of fathoms, while the bodies of fish and lizards, and so forth, measure many yojanas",
+            "(빅쿠 보디 한글) “긴”이란 긴 몸을 지닌 존재들이다 — 용(nāga), 물고기, 도마뱀 등. 바다의 용들의 몸은 수백 패텀에 달하고, 물고기와 도마뱀 등의 몸은 여러 요자나에 달한다.",
             "* byāma: 길이의 단위. 머리에서 발까지 정도, 또는 팔 2개를 뻗은 정도. 약 1.8미터.",
             "# attabhāvo vuccati sarīraṃ. (<청정도론> 中)",
             "(번역) ‘자기존재’란 몸을 말한다."
@@ -534,7 +537,8 @@
           "extras": [
             "[주석] mahantāti mahantattabhāvā jale macchakacchapādayo, thale hatthināgādayo, amanussesu dānavādayo. āha ca — “rāhuggaṃ attabhāvīnan”ti (a. ni. 4.15). tassa hi attabhāvo ubbedhena cattāri yojanasahassāni aṭṭha ca yojanasatāni, bāhū dvādasayojanasataparimāṇā, paññāsayojanaṃ bhamukantaraṃ, tathā aṅgulantarikā, hatthatalāni dve yojanasatānīti.",
             "(번역) ‘큰’이란 몸이 큰 존재들이다. 물속의 [큰] 물고기나 거북이 등이다. 땅의 코끼리 등이다. 비존재들 중에서 거인족 등이다. [부처님께서] 말씀하셨다. “라후가 몸 가진 이들 중 최고이다.[= 몸이 가장 크다]” 그의 몸은 키가 4000 요자나이고 [넓이가] 800 요자나이다. 팔 길이는 1200요자나이다. [두] 눈썹 사이의 거리는 50요자나이다. 손가락에서 손바닥까지의 거리는 200요자나이다.",
-            "(빅쿠 보디 스님 번역) The large are those with large bodies, such as fish and tortoises in water, and elephants and nāgas on land, and the dānava and so forth among spirits. As the Blessed One said: “Rāhu is foremost of those with bodies” (AN II 17,21); for his body is 4,000 yojanas in height and 800 yojanas [wide]; his arm span is 1,200 yojanas, his eyebrows fifty yojanas, and so his fingers, and his palms are 200 yojanas."
+            "(빅쿠 보디 스님 번역) The large are those with large bodies, such as fish and tortoises in water, and elephants and nāgas on land, and the dānava and so forth among spirits. As the Blessed One said: “Rāhu is foremost of those with bodies” (AN II 17,21); for his body is 4,000 yojanas in height and 800 yojanas [wide]; his arm span is 1,200 yojanas, his eyebrows fifty yojanas, and so his fingers, and his palms are 200 yojanas.",
+            "(빅쿠 보디 한글) “큰 것”이란 큰 몸을 지닌 존재들이다 — 물속의 물고기와 거북, 육지의 코끼리와 용(nāga), 정령들 중 다나바(dānava) 등. 세존께서 “라후가 몸 가진 자들 중 최고이다”(AN II 17,21)라고 말씀하셨다. 그의 몸은 키 4000요자나, [너비] 800요자나이며, 팔길이는 1200요자나, 눈썹 사이는 50요자나, 손가락과 손바닥은 200요자나이다."
           ]
         },
         {
@@ -543,7 +547,8 @@
           "extras": [
             "[주석] majjhimāti assagoṇamahiṃsasūkarādīnaṃ attabhāvā.",
             "(번역) ‘중간’이란 말이나 황소, 버팔로, 돼지 등의 몸을 말한다.",
-            "(빅쿠 보디 스님 번역) Middling: the bodies of horses, cattle, buffalo, pigs, and so forth."
+            "(빅쿠 보디 스님 번역) Middling: the bodies of horses, cattle, buffalo, pigs, and so forth.",
+            "(빅쿠 보디 한글) “중간”이란 말, 소, 버팔로, 돼지 등의 몸이다."
           ]
         },
         {
@@ -552,7 +557,8 @@
           "extras": [
             "[주석] rassakāti tāsu tāsu jātīsu vāmanādayo dīghamajjhimehi omakappamāṇā sattā.",
             "(번역) ‘짧은’이란 이런저런 생 중에 난쟁이 등, 길거나 중간치인 존재들보다 작은 중생들이다.",
-            "(빅쿠 보디 스님 번역) Short: beings that are smaller than the tall and middling, such as the dwarfs in the various classes."
+            "(빅쿠 보디 스님 번역) Short: beings that are smaller than the tall and middling, such as the dwarfs in the various classes.",
+            "(빅쿠 보디 한글) “짧은 것”이란 큰 것과 중간 것보다 작은 존재들, 예컨대 여러 부류의 난쟁이 등이다."
           ]
         },
         {
@@ -561,7 +567,8 @@
           "extras": [
             "[주석] aṇukāti maṃsacakkhussa agocarā, dibbacakkhuvisayā udakādīsu nibbattā sukhumattabhāvā sattā, ūkādayo vā. apica ye tāsu tāsu jātīsu mahantamajjhimehi thūlamajjhimehi ca omakappamāṇā sattā, te aṇukāti veditabbā.",
             "(번역) ‘미세한’이란 육체적인 눈으로 보이지 않아 천안으로만 볼 수 있는 [존재들이다.] [예를 들어] 물속에 태어난 아주 작은 몸의 중생들이다. ‘이’[벌레] 등이나 이러저런 생 중에 크거나 중간치이거나 두툼하거나 중간치인 존재들보다 작은 중생들을 ‘미세한 존재’라고 알아야 한다.",
-            "(빅쿠 보디 스님 번역) Fine (small): those outside the range of the physical eyes; beings with very subtle bodies, such as those born in water, which are perceptible by the divine eye, or lice and so forth. Moreover, those beings in the various classes that are smaller in size than the large and middling and the gross and middling should be understood as fine (small)."
+            "(빅쿠 보디 스님 번역) Fine (small): those outside the range of the physical eyes; beings with very subtle bodies, such as those born in water, which are perceptible by the divine eye, or lice and so forth. Moreover, those beings in the various classes that are smaller in size than the large and middling and the gross and middling should be understood as fine (small).",
+            "(빅쿠 보디 한글) “미세한 것(작은 것)”이란 육안의 범위를 벗어난 자들이다 — 물속에서 태어난 자들처럼 매우 미세한 몸을 지녀 천안으로만 인지할 수 있는 존재들, 또는 이[lice] 등이다. 또한 여러 부류 중에서 큰 것·중간 것, 거친 것·중간 것보다 작은 존재들을 “미세한 것”으로 이해해야 한다."
           ]
         },
         {
@@ -570,7 +577,8 @@
           "extras": [
             "[주석] thūlāti parimaṇḍalattabhāvā macchakummasippikasambukādayo sattā.",
             "(번역) ‘두툼한’이란 둥근 몸이다. 물고기, 거북이, 굴, 조개류 등의 중생이다.",
-            "(빅쿠 보디 스님 번역) Gross: those beings with round bodies, such as fish, turtles, and oysters and other shellfish, and so forth."
+            "(빅쿠 보디 스님 번역) Gross: those beings with round bodies, such as fish, turtles, and oysters and other shellfish, and so forth.",
+            "(빅쿠 보디 한글) “거친 것”이란 둥근 몸을 지닌 존재들이다 — 물고기, 거북, 굴, 기타 조개류 등."
           ]
         },
         {
@@ -656,7 +664,7 @@
         },
         {
           "term": "esī",
-          "gloss": "찾는 사람, 추구하는 사람"
+          "gloss": "(어근/어간) 찾는 사람, 추구하는 사람"
         },
         {
           "term": "sambhavesī",
@@ -680,11 +688,11 @@
         },
         {
           "term": "sambhava",
-          "gloss": "태어남, 근원, 생산, 태어난, 생산된"
+          "gloss": "(어근/어간) 태어남, 근원, 생산, 태어난, 생산된"
         },
         {
           "term": "esati",
-          "gloss": "찾다, 추구하다"
+          "gloss": "(어근/어간) 찾다, 추구하다"
         }
       ],
       "extra": []
@@ -772,7 +780,7 @@
         },
         {
           "term": "paṭigha",
-          "gloss": "부딪힘, 강한 반감, 혐오"
+          "gloss": "(어근/어간) 부딪힘, 강한 반감, 혐오"
         },
         {
           "term": "paṭighasaññā",
@@ -786,11 +794,11 @@
         },
         {
           "term": "añña",
-          "gloss": "다른, 또 다른, 다른 누군가"
+          "gloss": "(어근/어간) 다른, 또 다른, 다른 누군가"
         },
         {
           "term": "aññamañña",
-          "gloss": "서로 서로",
+          "gloss": "(어근/어간) 서로 서로",
           "extras": [
             "nāññamaññassa (na + aññamaññassa/ 남성 단수 소유격) 서로의 ~ 안 된다"
           ]
@@ -951,7 +959,7 @@
         },
         {
           "term": "vera",
-          "gloss": "악의, 적개심"
+          "gloss": "(어근/어간) 악의, 적개심"
         },
         {
           "term": "averaṃ",
@@ -965,7 +973,7 @@
         },
         {
           "term": "sapatta",
-          "gloss": "적, 적대적인"
+          "gloss": "(어근/어간) 적, 적대적인"
         },
         {
           "term": "asapattaṃ",
@@ -1022,7 +1030,7 @@
         },
         {
           "term": "vīta",
-          "gloss": "~없이, ~에서 벗어난"
+          "gloss": "(어근/어간) ~없이, ~에서 벗어난"
         },
         {
           "term": "vitamiddho",
@@ -1062,7 +1070,7 @@
         },
         {
           "term": "middha",
-          "gloss": "졸음, 잠"
+          "gloss": "(어근/어간) 졸음, 잠"
         }
       ],
       "extra": []
@@ -1143,15 +1151,15 @@
         },
         {
           "term": "gabbha",
-          "gloss": "자궁, 모태"
+          "gloss": "(어근/어간) 자궁, 모태"
         },
         {
           "term": "seyyā",
-          "gloss": "누움, 자는 곳, 침대"
+          "gloss": "(어근/어간) 누움, 자는 곳, 침대"
         },
         {
           "term": "gabbhaseyyā",
-          "gloss": "모태, 자궁, 자궁에 입태함, 자궁에 누움"
+          "gloss": "(어근/어간) 모태, 자궁, 자궁에 입태함, 자궁에 누움"
         },
         {
           "term": "jātuggabbhaseyya",
@@ -1163,7 +1171,7 @@
         },
         {
           "term": "eti",
-          "gloss": "가다, 오다, 되다 (+목적격과 함께)"
+          "gloss": "(어근/어간) 가다, 오다, 되다 (+목적격과 함께)"
         },
         {
           "term": "ti",
@@ -1185,11 +1193,11 @@
         },
         {
           "term": "upagacchati",
-          "gloss": "다가가다, 도달하다, 붙잡다, 받아들이다"
+          "gloss": "(어근/어간) 다가가다, 도달하다, 붙잡다, 받아들이다"
         },
         {
           "term": "metta",
-          "gloss": "자애"
+          "gloss": "(어근/어간) 자애"
         },
         {
           "term": "suttaṃ",

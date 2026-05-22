@@ -14,12 +14,12 @@ sakko ujū ca suhujū ca, suvaco cassa mudu anatimānī.
 (담마간다 스님) 행해야 한다네, 이익에 능숙하여 적정의 경지를 이루고자 한다면
 유능하고 또한 정직하고 고결하며 훈계 쉽고 부드럽고 겸손해야 한다네.
  <자애>, 담마간다 스님 편역, 불방일 출판사.
-metta : 자애, 우정
+metta : (어근/어간) 자애, 우정
 “호의를 가지기(majjati) 때문에 자애(mettā)이다. 애정을 가진다는 뜻이다. 친구에 대한 태도이기 때문에(mitte bhavā), 혹은 이것은 친구에게 일어나기 때문에(mittassa pavatti) 때문에 자애(mettā)이다.” - <청정도론> 中, 초기불전연구원
 suttaṃ : (중성 단수 주격) 경(經)
 karaṇīyaṃ : (karoti의 미래수동분사/ 중성 단수 주격) 행해져야 할 것이
 [주석: 행해야 할 것(kātabbaṃ), 행할 가치가 있는 것(karaṇārahaṃ).]
-attha : 의미, 이익, 목표
+attha : (어근/어간) 의미, 이익, 목표
 [주석: atthoti paṭipadā, yaṃ vā kiñci attano hitaṃ, taṃ sabbaṃ araṇīyato atthoti vuccati.
 (번역) 이익이란 도닦음(계·정·혜, 8정도)이다. 또는 자신에게 이로움이 되는 무엇이든, 그 모두를 ‘추구해야 한다’는 뜻에서 이익이라고 부른다.]
 kusalena : (남성 단수 도구격) 능숙함에 의해, 능숙하여, 능숙한 자에 의해
@@ -52,21 +52,22 @@ sakko : (sakkoti의 과거분사/ 남성 단수 주격) 유능한
 “‘모든 고통을 사라지게 하려면 계도 실천할 수 있어야 한다. 삼매와 통찰지도 실천할 수 있어야 한다. 몸과 목숨을 고려하지 않고 실천할 수 있어야 한다’는 뜻입니다.” - <자애> 中, 담마간다 스님 편역
 ujū : (남성 단수 주격) 곧은, [행위와 말이] 정직한
 ca : (불변화사) ~와, 그리고 ~도, 또한
-suhujū : 매우 곧은, [마음까지] 매우 정직한
+suhujū : (어근/어간) 매우 곧은, [마음까지] 매우 정직한
 [주석: suṭṭhu(아주 분명하게, 극도로) ujūti suhuju]
 “매우 곧아야 합니다. ‘우주’는 행위와 말이 정직하다는 의미입니다. ‘수후주’는 마음까지 곧다는 뜻이라고 볼 수 있습니다. 따라서 ‘매우 곧아야 한다’라는 의미로 해석할 수 있습니다. 이렇게 몸·말·마음까지 정직하고 곧은 이가 되어야 합니다.” - <난다말라비왐사 큰스님 가르침> 中, 식카와띠 위뿔라냐니 옮김
 “‘uju ca assa정직해야 한다. suhuju ca assa고결해야 한다; 매우 정직해야 한다’입니다. 처음 출가했을 때나 처음 수행을 시작했을 때는 믿음의 힘이 좋아서 정직합니다. 하지만 시간이 지나면서 믿음과 노력의 힘이 줄어들어 관련된 의무를 소홀히 하게 되면 ‘고결하다suhuju’라는 매우 정직한 성품이 생겨나지 않습니다. 평생, 끝까지 소홀히 하지 않고 실천해 나가야 고결하다고 할 수 있습니다.
 다르게 설명하자면 자신에게 없는 덕목을 있는 것처럼 꾸며 보이는 허풍sāṭheyya이 없으면 ‘정직하다uju’라고 말하고, 자신에게 있는 허물을 감추어 없는 것처럼 꾸미고 속이는 속임māyā이 없으면 ‘고결하다suhuju’라고 말합니다. 혹은 몸과 말로 교활함이 없으면 ‘정직하다’라고 말하고, 마음으로 교활함이 없으면 ‘고결하다’라고 말합니다.
 마지막 설명 방법으로 설명하면 없는 덕목을 드러내지 않으면 ‘정직하다’라고 말하고, 없는 덕목을 연유로 존경해서 보시하는 이득을 받아들이지 않으면 ‘고결하다’라고 말합니다.(SnA.i.180)
 혹은 높은 계adhisīla와 높은 마음adhicitta을 통해 정직이 생겨나고 높은 통찰지adhipaññā를 통해 고결함이 생겨난다고도 설명합니다. 이 내용에 따르면 열심히 노력해 아라한도로 번뇌가 완전히 제거돼야 정직과 고결함이 완벽하게 생겨난다고 알 수 있습니다.” - <자애> 中, 담마간다 스님 편역
-suvaco : 충고를 잘 받아들이는, 타이르기 쉬운, 가르치기 쉬운, 유순한, 순종적인
+suvaco : (어근/어간) 충고를 잘 받아들이는, 타이르기 쉬운, 가르치기 쉬운, 유순한, 순종적인
 [주석: sukhaṃ vaco asminti suvaco (<자애경> 주석)
 (번역) 1. 여기에서[=그에게] 말이 기분좋게 있다. => 이 사람이[=그가] 충고를 기분좋게 받아들인다.
       2. 여기에서[=그에게] 말이 쉽게 있다. => 이 사람에게[=그에게] 충고를 하기가 쉽다.
-(빅쿠 보디 스님 번역) Amenable to advice(충고를 잘 받아들이는): one for whom a word of advice is pleasant.
+(빅쿠 보디 한글) 충고를 잘 받아들이는: 충고의 말이 기분 좋게 들리는 자.
 subbaco ca assa. yo hi puggalo “idaṃ na kātabban”ti vutto “kiṃ te diṭṭhaṃ, kiṃ te sutaṃ, ko me hutvā vadasi, kiṃ upajjhāyo ācariyo sandiṭṭho sambhatto vā”ti vadati. (...) yo pana ovadiyamāno “sādhu, bhante, suṭṭhu vuttaṃ, attano vajjaṃ nāma duddasaṃ hoti, punapi maṃ evarūpaṃ disvā vadeyyātha anukampaṃ upādāya, cirassaṃ me tumhākaṃ santikā ovādo laddho”ti vadati, yathānusiṭṭhañca paṭipajjati, so visesādhigamassa avidūre hoti. tasmā evaṃ parassa vacanaṃ sampaṭicchitvā karonto subbaco ca assa. (<자애경> 주석)
 (번역) ‘충고를 잘 받아들여야 한다’. [예를 들어] 어떤 사람이 “이것은 하지 말라”라는 말을 들었을 때, “그대가 무엇을 보았는가? 그대가 무엇을 들었는가? [그대가] 나에게 누구이기에 [그렇게] 말하는가, [그대가] 무슨 [나의] 계사인가 스승인가 친구인가 도반인가?”라고 말한다. (...) 그러나 어떤 사람은 훈계받았을 때, “훌륭합니다, 존자시여. 좋은 말씀이십니다. 자신의 허물은 보기 어렵다고 합니다. 제가 또 다시 이런 행동을 하는 모습을 보시면, 연민의 마음으로 말씀해주십시오. 오랫동안 제가 그대들의 곁에서 훈계를 얻도록 [해주십시오]”라고 말한다. 훈계받은 대로 수행한다. [얻어야 할] 특별한 성취에서 멀어지지 않는다. 그러므로 다른 이의 말을 잘 받아들여 행하는 ‘유순한’(subbaco) 사람이어야 한다.
 (빅쿠 보디 스님 번역) he should be amenable to advice. For if, when told, “This should not be done,” a person says, “What have you seen? What have you heard? Who are you to speak to me? Are you my preceptor, my teacher, my friend, my companion?” (...) But if, when admonished, one says, “Good, Bhante, that was well stated. One’s own faults are hard to see. If you see me doing such a deed again, you should speak to me out of compassion. It has been a long time since I have been admonished by you,” and then acts in accordance with the instructions, that person is not far from achieving distinction. Therefore, one should also be amenable to advice, accepting the advice of others and acting upon it.]
+(빅쿠 보디 한글) 그는 충고를 잘 받아들여야 한다. “이것은 하지 말라”는 말을 들었을 때 어떤 사람은 “그대가 무엇을 보았는가? 무엇을 들었는가? 누구이기에 나에게 말하는가? 나의 계사인가, 스승인가, 친구인가, 도반인가?”라고 말한다. (...) 그러나 훈계받았을 때 “훌륭합니다, 존자시여. 잘 말씀해주셨습니다. 자신의 허물은 보기 어렵습니다. 제가 다시 그런 행동을 하는 모습을 보시면 연민의 마음으로 말씀해주십시오. 그대로부터 훈계받은 지 오래되었습니다.”라고 말하고, 가르침대로 행한다면 그 사람은 특별한 성취에서 멀지 않다. 그러므로 다른 사람들의 충고를 받아들이고 따라서 행하는, 충고를 잘 받아들이는 자여야 한다.
 [주석: suvaco hotī'ti sukhena vattabbo hoti, sukhena anusāsitabbo.
 (번역) ‘유순하다’란 쉽게 말할 수 있고 쉽게 타이를 수 있다는 뜻이다.
 (<합송경>(D33) 주석)]
@@ -108,26 +109,26 @@ santindriyo ca nipako ca, appagabbho kulesvananugiddho.
 santussako : (남성 단수 주격) 만족하는, 만족할 줄 아는
 subharo : (남성 단수 주격) 부양하기 쉬운, 돌보기 쉬운, 구하는 게 적은
 “‘subharo ca assa공양하기 쉬워야 한다’입니다. 청신사나 청신녀들이 뒷바라지하기 쉬워야 한다는 뜻입니다. 신도들이 자신들의 능력에 따라 공양음식이나 가사 등을 보시하며 뒷받침할 때 자신이 좋아하는 것이 아니더라도, 그리 좋지 않은 것이더라도 불평하지 않고 수용해야 합니다. 어떠한 필수품으로든 지낼 수 있어야 합니다.” - <자애> 中, 담마간다 스님 편역
-appa : 거의 없는
-kicca : 일, 의무, 역할
+appa : (어근/어간) 거의 없는
+kicca : (어근/어간) 일, 의무, 역할
 appakicco : (남성 단수 주격) 일이 적은, 분주하지 않음
 “주석서에서는 ‘일하는 것을 즐기거나 말하는 것을 즐기거나 동료와 어울리는 것을 즐기는 등 일이 많으면 안 된다. 하지만 자신의 정사와 관련해서 꼭 해야 하는 일, 사미를 돌보는 일 등 이러한 일까지 하지 말아야 한다는 뜻은 아니다. 자신과 관련된 일, 즉 삭발하기, 손발톱 자르기, 가사와 발우와 관련된 일 등은 행한 다음에 사문의 법을 행해야 한다는 뜻이다’라고 설명했습니다.(SnA.i.182)” - <자애> 中, 담마간다 스님 편역
-sallahuka : 가벼운
-vutti : 생계, 삶의 방식, 행위
+sallahuka : (어근/어간) 가벼운
+vutti : (어근/어간) 생계, 삶의 방식, 행위
 sallahukavutti : (남성 단수 주격) 가볍게 생계를 유지하는
 “여기서 ‘간소하다’는 것은 없어서는 안 될 가사와 발우 등 비구 필수품 여덟 가지만으로 생활하는 것을 말합니다. 사용하는 필수품이 많으면 그것들을 보호하느라 번거롭습니다. 다른 곳으로 이동할 때도 챙겨 가느라 번거롭습니다. 비구 필수품 여덟 가지란 가사 세 벌, 발우, 허리끈, 바늘, 칼, 물거르개입니다.” - <자애> 中, 담마간다 스님
-santa : 고요한, 평온한
-indriya : 기능, 근(根), 감각기능, 감관
+santa : (어근/어간) 고요한, 평온한
+indriya : (어근/어간) 기능, 근(根), 감각기능, 감관
 santindriyo : (남성 단수 주격) 감관이 고요한, 몸과 마음이 고요한
 nipako : (남성 단수 주격) 현명한, 지혜로운, 지혜가 성숙한
 [주석: nipakoti viññū vibhāvī paññavā, sīlānurakkhaṇapaññāya cīvarādivicāraṇapaññāya āvāsādisattasappāyaparijānanapaññāya ca samannāgatoti adhippāyo.
 (번역) ‘현명한’이란 ‘아는 자’, ‘판단력이 있는 자’, ‘지혜로운 자’[라는 뜻이다]. 계를 보호하는 지혜, 가사 등을 구할 수 있는 지혜, 거처 등의 일곱 가지 적절함을 아는 지혜를 갖춘 사람을 뜻한다.]
 “<위숫디막가>에서는 ‘nipako’를 ‘이끄는 통찰지pārihārikapaññā’라고 설명했습니다. (Vis.i.3) ‘이끄는 통찰지pārihārikapaññā’란 크고 작은 여러 일이 성취되도록 이끌고 주도하는 지혜입니다. 바른 앎[삼빠잔냐] 네 가지 중에서 이익이 있고 없는 것을 숙고하는 ‘이익 바른 앎sātthaka sampajañña’, 적당하고 적당하지 않은 것을 아는 ‘적당함 바른 앎sappāya sampajañña’이라는 앎과 지혜를 말합니다. 이끄는 통찰지는 세간과 출세간 두 가지 모두에서 매우 유용한 통찰지입니다. 그러한 숙고의 지혜, 통찰지를 갖춰야 한다는 뜻이기도 합니다.
 <자애경> 주석서에서는 계를 보호하는 통찰지, 가사 등을 준비하고 마련하는 통찰지, 일곱 가지 적당한 것을 아는 통찰지라고 설명했습니다.(SnA.i.182) 이러한 것들도 ‘이끄는 통찰지’라고 부르는 숙고의 지혜입니다. (...) 일곱 가지 적당한 것: 1) 적당한 처소, 2) 적당한 탁발마을, 3) 적당한 말, 4) 적당한 스승과 도반, 5) 적당한 음식, 6) 적당한 기후, 7) 적당한 자세입니다. 자신에게 적당한 처소 등을 숙고하고 결정할 수 있는 지혜와 통찰지를 갖춰야 합니다.” - <자애> 中, 담마간다 스님 편역
-pagabbha : 무례한, 불손한, 거친, 대담한, 무모한, 조심스럽지 못한
+pagabbha : (어근/어간) 무례한, 불손한, 거친, 대담한, 무모한, 조심스럽지 못한
 appagabbho : (남성 단수 주격) 무례하지 않은, 무모하지 않은, 조심스러운, 신중한, 공손한
 kulesu (kula의 중성 복수 처격) 가정들에서, 재가신도들의 집에서, 후원자들의 집에서
-anugiddha : 탐욕스러운
+anugiddha : (어근/어간) 탐욕스러운
 ananugiddho : (anugiddha의 부정형) 탐욕스럽지 않은, 집착하지 않는
 kulesvananugiddho : (kulesu + ananugiddha) 재가신도들의 집에서 탐욕스럽지 않은, 재가신도들에 집착하지 않는
 3. na ca khuddamācare kiñci, yena viññū pare upavadeyyuṁ.
@@ -146,7 +147,7 @@ khuddaṃ : (중성 단수 목적격) 작은 것을, 사소한 것을
 khuddamācare : (khuddaṃ + ācare) 사소한 것을 행동해야 한다 (na와 함께 => 사소한 것을 행동하지 말아야 한다.)
 ka : (의문대명사) 무엇, 누구
 ci : (불변화사) 어떤
-kaci : 어떤 무엇, 어떤 누구
+kaci : (어근/어간) 어떤 무엇, 어떤 누구
 kiñci : (불변화사/ kaci의 중성 단수 목적격) 어떠한 것, 그 무엇도
 yena : (관계대명사/ 중성 단수 도구격) 어떤 ~에 의해
 viññū : (남성 복수 주격) 현자들
@@ -154,15 +155,15 @@ pare : (남성 복수 주격) 다른
 upavadeyyuṁ : (upavadati의 3인칭 복수 원망형) 비난할 수 있다, 비난할 것이다, 비난해야 한다
 sukhino : (sukhī의 남성 복수 주격) 안락한 사람, 행복한 사람, 편안한 사람
 vā : (불변화사) 또는, 또한
-sukhinova : 행복하고 또는, 행복하고 또한
+sukhinova : (어근/어간) 행복하고 또는, 행복하고 또한
 khemino : (khemī의 남성 복수 주격) 평화로운 사람, 평온한 사람, 안전한 사람
 hontu : (3인칭 복수 명령형/ 기원의 의미) ~되기를!
-sabba : 모든
-satta : 중생
+sabba : (어근/어간) 모든
+satta : (어근/어간) 중생
 sabbasattā : (남성 복수 주격) 모든 중생들
 bhavantu : (3인칭 복수 명령형/ 기원의 의미) ~되기를!
 sukhita : (sukheti의 과거분사) 행복한, 즐거운
-atta : 자아, 자기 자신
+atta : (어근/어간) 자아, 자기 자신
 sukhitattā : (sukhita + atta/ 남성 복수 주격) 스스로 행복한, 스스로 기쁜
 [주석: sukhitattāti sukhitacittā. ettha ca kāyikena sukhena sukhino, mānasena sukhitattā
 (번역) ‘스스로 행복한’이란 ‘마음이 행복한’[이라는 뜻이다.] 또한 여기서 몸이 즐겁기에 ‘안락한’(sukhino)이며, 마음이 행복하기에 ‘스스로 행복한’(sukhitattā)이다.]
@@ -181,7 +182,7 @@ dīghā vā yeva mahantā, majjhimā rassakā aṇukathūlā.
 길거나 크거나 중간이거나 짧거나 작거나 비대하거나
 ye : (관계대명사/ 남성 복수 주격) 어떠한 ~것들은
 keci : (kaci의 남성 복수 주격) 누구라도
-pāṇa : 생명, 숨, 숨쉬는 생명
+pāṇa : (어근/어간) 생명, 숨, 숨쉬는 생명
 [주석: pāṇoti cettha vohārato satto, paramatthato jīvitindriyaṃ.
 (번역) ‘생명’이란 여기서 ‘중생’을 뜻한다. 궁극적인 의미로는 ‘생명기능’을 뜻한다. - <범천의 그물 경>(D1) 주석]
 bhūta : (bhavati의 과거분사) 존재, 존재하는 것
@@ -191,6 +192,7 @@ pāṇabhūtatthi : (pāṇa + bhūtā + atthi) [어떠한] 살아있는 존재�
 [주석] pāṇā eva bhūtā pāṇabhūtā. atha vā pāṇantīti pāṇā. etena assāsapassāsapaṭibaddhe pañcavokārasatte(5온으로 이루어진 중생) gaṇhāti. bhavantīti bhūtā. etena ekavokāracatuvokārasatte gaṇhāti. atthīti santi.
 (번역) ‘생명들’(=모든 중생)이 바로 ‘존재들’(=모든 중생)이기에 ‘살아있는 존재들’이다. 또는 숨쉰다고 해서 ‘생명(pāṇā)’이다. 이러한 이름으로 들숨날숨을 쉬는 5온으로 이루어진 중생을 취했다. 존재한다고 해서 ‘존재(bhūtā)’이다. 이러한 이름으로 1온으로 이루어진 중생(=무상유정천)과 4온으로 이루어진 중생(=무색계 중생)을 취했다. [여기서] ‘atthi’는 [복수형] ‘santi’이다.
 (빅쿠 보디 스님 번역) Living beings (pāṇā) are existent beings that are living. Or else “living beings” means “those that breathe.” By this, he includes beings with five constituents that are dependent on in-and-out breathing. Beings (bhūtā) are those that have being; by this, he includes beings with one constituent and four constituents. There are: that exist.
+(빅쿠 보디 한글) 살아있는 존재(pāṇā)는 현존하는 살아있는 자들이다. 또는 “살아있는 존재”란 “숨쉬는 자들”을 가리킨다. 이로써 그는 들숨과 날숨에 의존하는 다섯 구성요소를 지닌 존재들을 포함한다. 존재(bhūtā)는 존재성을 지닌 자들이다. 이로써 그는 한 가지 구성요소와 네 가지 구성요소를 지닌 존재들을 포함한다. 즉 ‘존재하는 자들’이다.
 tasā : (남성 복수 주격) 움직이는, 두려움을 지닌, 갈애를 지닌, 연약한, 아라한이 아닌 존재들[= 범부와 유학 성인들]
 [주석: tasā, sataṇhānaṃ sabhayānañcetaṃ adhivacanaṃ
 (번역) ‘연약한’은 갈애를 지닌, 두려움을 지닌 [존재들을 부르는] 명칭이다.]
@@ -201,13 +203,14 @@ thāvarā : (남성 복수 주격) 움직이지 않는, 두려움을 지니지 �
 내가 스리랑카에서 석사 코스를 밟을 때 교수님 한 분이 자애경에 관하여 수업을 해주셨습니다. 그 수업에서 그 교수님은 ‘따사’를 생명 있는 존재, ‘타와라’를 산, 숲, 나무라고 말했습니다. 무정물에게 어떻게 자애를 보냅니까? 나무에게 어떻게 자애를 보냅니까? 이런 해석은 ‘자이나교’의 교리입니다. 자이나교는 지금까지도 인도에 있습니다. 이 자이나 교단은 나무, 숲, 산, 이런 모든 것을 유정물로 봅니다. 불에도 생명이 있다. 물에도 생명이 있다. 불이 장작을 태우면 불이라는 생명 있는 존재가 장작이라는 생명체를 죽이는 것이 됩니다. 불을 끄면 불을 죽인 것이 되어서 살생업을 짓게 됩니다. 물도 마시면 안 됩니다. 물을 마시면 이것도 허물이 됩니다. 그들은 생수를 사용하면 허물을 짓는다고 봅니다. 먼지조차도 목숨이 있다고 봅니다. 이런 해석은 자이나교의 견해입니다. 이것은 불교의 견해와 맞지 않습니다.
 불교의 견해에서 보자면 ‘따사 : 놀라고 두려워하는 중생들’, ‘타와라 : 번뇌를 소멸시켜 매우 고요해진 존재들’, 이렇게 번역할 수 있습니다.”
 - <난다말라비왐사 큰스님 가르침> 中
-avasesa : 남은
+avasesa : (어근/어간) 남은
 anavasesā : (남성 복수 주격) 남지 않은, 모든
 vanavasesā : (vā + anavasesā/ 불변화사 + 남성 복수 주격) ~거나 남김없이, ~거나 모든
 dīghā : (남성 복수 주격) 긴, 길이가 긴
 [주석] dīghāti dīghattabhāvā nāgamacchagodhādayo. anekabyāmasatappamāṇāpi hi mahāsamudde nāgānaṃ attabhāvā anekayojanappamāṇāpi macchagodhādīnaṃ attabhāvā honti.
 (번역) ‘긴’이란 몸이 긴 존재들이다. 나가(용), [큰] 물고기, [큰] 도마뱀 등이다. 바다에 사는 나가(용)들은 몸이 수백 뱌마(수백 미터)에 달한다. 반면 [큰] 물고기나 도마뱀의 몸은 수 요자나 정도이다.
 (빅쿠 보디 스님 번역) long are those with long bodies, such as nāgas, fish, and lizards. For the bodies of the nāgas in the ocean measure many hundreds of fathoms, while the bodies of fish and lizards, and so forth, measure many yojanas
+(빅쿠 보디 한글) “긴”이란 긴 몸을 지닌 존재들이다 — 용(nāga), 물고기, 도마뱀 등. 바다의 용들의 몸은 수백 패텀에 달하고, 물고기와 도마뱀 등의 몸은 여러 요자나에 달한다.
 * byāma: 길이의 단위. 머리에서 발까지 정도, 또는 팔 2개를 뻗은 정도. 약 1.8미터.
 # attabhāvo vuccati sarīraṃ. (<청정도론> 中)
 (번역) ‘자기존재’란 몸을 말한다.
@@ -217,22 +220,27 @@ mahantā : (남성 복수 주격) 큰, 크기가 큰
 [주석] mahantāti mahantattabhāvā jale macchakacchapādayo, thale hatthināgādayo, amanussesu dānavādayo. āha ca — “rāhuggaṃ attabhāvīnan”ti (a. ni. 4.15). tassa hi attabhāvo ubbedhena cattāri yojanasahassāni aṭṭha ca yojanasatāni, bāhū dvādasayojanasataparimāṇā, paññāsayojanaṃ bhamukantaraṃ, tathā aṅgulantarikā, hatthatalāni dve yojanasatānīti.
 (번역) ‘큰’이란 몸이 큰 존재들이다. 물속의 [큰] 물고기나 거북이 등이다. 땅의 코끼리 등이다. 비존재들 중에서 거인족 등이다. [부처님께서] 말씀하셨다. “라후가 몸 가진 이들 중 최고이다.[= 몸이 가장 크다]” 그의 몸은 키가 4000 요자나이고 [넓이가] 800 요자나이다. 팔 길이는 1200요자나이다. [두] 눈썹 사이의 거리는 50요자나이다. 손가락에서 손바닥까지의 거리는 200요자나이다.
 (빅쿠 보디 스님 번역) The large are those with large bodies, such as fish and tortoises in water, and elephants and nāgas on land, and the dānava and so forth among spirits. As the Blessed One said: “Rāhu is foremost of those with bodies” (AN II 17,21); for his body is 4,000 yojanas in height and 800 yojanas [wide]; his arm span is 1,200 yojanas, his eyebrows fifty yojanas, and so his fingers, and his palms are 200 yojanas.
+(빅쿠 보디 한글) “큰 것”이란 큰 몸을 지닌 존재들이다 — 물속의 물고기와 거북, 육지의 코끼리와 용(nāga), 정령들 중 다나바(dānava) 등. 세존께서 “라후가 몸 가진 자들 중 최고이다”(AN II 17,21)라고 말씀하셨다. 그의 몸은 키 4000요자나, [너비] 800요자나이며, 팔길이는 1200요자나, 눈썹 사이는 50요자나, 손가락과 손바닥은 200요자나이다.
 majjhimā : (남성 복수 주격) 중간인, 크기가 중간인
 [주석] majjhimāti assagoṇamahiṃsasūkarādīnaṃ attabhāvā.
 (번역) ‘중간’이란 말이나 황소, 버팔로, 돼지 등의 몸을 말한다.
 (빅쿠 보디 스님 번역) Middling: the bodies of horses, cattle, buffalo, pigs, and so forth.
+(빅쿠 보디 한글) “중간”이란 말, 소, 버팔로, 돼지 등의 몸이다.
 rassakā : (남성 복수 주격) 짧은, 길이가 짧은
 [주석] rassakāti tāsu tāsu jātīsu vāmanādayo dīghamajjhimehi omakappamāṇā sattā.
 (번역) ‘짧은’이란 이런저런 생 중에 난쟁이 등, 길거나 중간치인 존재들보다 작은 중생들이다.
 (빅쿠 보디 스님 번역) Short: beings that are smaller than the tall and middling, such as the dwarfs in the various classes.
+(빅쿠 보디 한글) “짧은 것”이란 큰 것과 중간 것보다 작은 존재들, 예컨대 여러 부류의 난쟁이 등이다.
 aṇukā : (남성 복수 주격) 미세한, 작은
 [주석] aṇukāti maṃsacakkhussa agocarā, dibbacakkhuvisayā udakādīsu nibbattā sukhumattabhāvā sattā, ūkādayo vā. apica ye tāsu tāsu jātīsu mahantamajjhimehi thūlamajjhimehi ca omakappamāṇā sattā, te aṇukāti veditabbā.
 (번역) ‘미세한’이란 육체적인 눈으로 보이지 않아 천안으로만 볼 수 있는 [존재들이다.] [예를 들어] 물속에 태어난 아주 작은 몸의 중생들이다. ‘이’[벌레] 등이나 이러저런 생 중에 크거나 중간치이거나 두툼하거나 중간치인 존재들보다 작은 중생들을 ‘미세한 존재’라고 알아야 한다.
 (빅쿠 보디 스님 번역) Fine (small): those outside the range of the physical eyes; beings with very subtle bodies, such as those born in water, which are perceptible by the divine eye, or lice and so forth. Moreover, those beings in the various classes that are smaller in size than the large and middling and the gross and middling should be understood as fine (small).
+(빅쿠 보디 한글) “미세한 것(작은 것)”이란 육안의 범위를 벗어난 자들이다 — 물속에서 태어난 자들처럼 매우 미세한 몸을 지녀 천안으로만 인지할 수 있는 존재들, 또는 이[lice] 등이다. 또한 여러 부류 중에서 큰 것·중간 것, 거친 것·중간 것보다 작은 존재들을 “미세한 것”으로 이해해야 한다.
 thūlā : (남성 복수 주격) 거친, 두툼한, 비대한
 [주석] thūlāti parimaṇḍalattabhāvā macchakummasippikasambukādayo sattā.
 (번역) ‘두툼한’이란 둥근 몸이다. 물고기, 거북이, 굴, 조개류 등의 중생이다.
 (빅쿠 보디 스님 번역) Gross: those beings with round bodies, such as fish, turtles, and oysters and other shellfish, and so forth.
+(빅쿠 보디 한글) “거친 것”이란 둥근 몸을 지닌 존재들이다 — 물고기, 거북, 굴, 기타 조개류 등.
 aṇukathūlā : (남성 복수 주격) 미세하거나 거친 [존재들], 미세하거나 두툼한 [존재들]
 5. diṭṭhā vā yeva adiṭṭhā, ye va dūre vasanti avidūre.
 bhūtā va sambhavesī va, sabbasattā bhavantu sukhitattā.
@@ -263,9 +271,9 @@ avidūre : (불변화사/ 남성 단수 처격) 가까이에, 멀지 않은 곳�
 bhūtā : (bhavati의 과거분사/ 남성 복수 주격) 존재하는 것, ~한 상태가 된 것, 완료된 것, 태어난 것, 태어남을 마친 자, 완성된 존재, 아라한
 [주석: bhūtāti jātā abhinibbattā. ye bhūtā eva, na puna bhavissantīti saṅkhyaṃ gacchanti, tesaṃ khīṇāsavānaṃ etaṃ adhivacanaṃ.
 ‘태어남을 마친 자들’이란 ‘태어난’, ‘생성된’[이라는 뜻이다.] 또한 ‘태어남을 마친 자들’(=완성된 자들)이란 “다시 태어나지 않는다”라고 하는 존재들(=아라한)이다. 번뇌를 완전히 제거한 이들을 위한 용어다.
-sambhava : 태어남, 근원, 생산, 태어난, 생산된
-esati : 찾다, 추구하다
-esī : 찾는 사람, 추구하는 사람
+sambhava : (어근/어간) 태어남, 근원, 생산, 태어난, 생산된
+esati : (어근/어간) 찾다, 추구하다
+esī : (어근/어간) 찾는 사람, 추구하는 사람
 sambhavesī : (남성 복수 주격) 태어남을 구하는 자, 태어나고자 하는 자, 태어남이 남아 있는 유학(수다원~아나함)과 범부, 미완성된 존재
 [주석] sambhavamesantīti sambhavesī. appahīnabhavasaṃyojanattā āyatimpi sambhavaṃ esantānaṃ sekhaputhujjanānametaṃ adhivacanaṃ. atha vā catūsu yonīsu aṇḍajajalābujā sattā yāva aṇḍakosaṃ vatthikosañca na bhindanti, tāva sambhavesī nāma, aṇḍakosaṃ vatthikosañca bhinditvā bahi nikkhantā bhūtā nāma. saṃsedajā opapātikā ca paṭhamacittakkhaṇe sambhavesī nāma, dutiyacittakkhaṇato pabhuti bhūtā nāma. yena vā iriyāpathena jāyanti, yāva tato aññaṃ na pāpuṇanti, tāva sambhavesī nāma, tato paraṃ bhūtāti.
 (번역) 태어남을 구한다라고 해서 ‘태어남을 구하는 자들’이다. 존재의 족쇄를 [모두] 제거하지 못했기에, 미래에 태어남을 구하는 유학과 범부를 이르는 용어다. 또는 네 가지 태어나는 방식 중에 알이나 모태에서 태어나는 중생들이 알이나 모태에서 나오기 전까지 ‘태어남을 구하는 자’라고 부른다. 알이나 모태 바깥으로 나오면 ‘태어남을 마친 자’라고 부른다. 습기에서나 화현(化現)으로 나타나는 중생들의 경우, 첫 마음 순간[=재생연결식]에 ‘태어남을 구하는 자’라고 부른다. 두 번째 마음 순간부터는 ‘태어남을 마친 자’라고 부른다. 또는 어떠한 자세로 나타났을 때, 다른 자세를 취하기 전까지는 ‘태어남을 구하는 자’라고 부른다. 다른 자세를 취한 뒤부터는 ‘태어남을 마친 자’라고 부른다.
@@ -304,14 +312,14 @@ kañci : (불변화사/ kaci의 남성 단수 목적격) 누구든지
 (번역) ‘누구든지’란 캇띠야(왕족)나 브라흐마나(바라문)나, 재가자나 출가자나, 행복한 사람이나 불행한 사람이나 등이다.]
 naṃ kañci : 그 누구든지, 그 누구라도
 byārosanā : (byāroseti에서 온 명사/ 여성 단수 도구격) 분노, 증오, 분노를 일으키는, 화나게 하는
-paṭigha : 부딪힘, 강한 반감, 혐오
+paṭigha : (어근/어간) 부딪힘, 강한 반감, 혐오
 paṭighasaññā : (paṭigha + saññā/ 여성 단수 도구격) 혐오하는 인식, 혐오하는 생각, 미워하는 인식, 미워하는 생각
 [주석] byārosanā paṭighasaññāti kāyavacīvikārehi byārosanāya ca manovikārena paṭighasaññāya ca. “byārosanāya paṭighasaññāyā”ti hi vattabbe “byārosanā paṭighasaññā”ti vuccati, yathā “sammadaññāya vimuttā”ti vattabbe “sammadaññā vimuttā”ti (...)
 (번역) ‘화나게 하고 미워하여’란 몸과 말의 행위인 [상대방을] 화나게 함과 마음의 행위인 미워하는 생각으로[라는 뜻이다.] “화나게 함으로, 미워하는 생각으로”라고 말해야 하는 부분에서 “byārosanā paṭighasaññā”라고 말하기 때문이다. 마치 “완전한 이해로 해탈한”이라고 말해야 하는 부분에서 “sammadaññā vimuttā”라고 말하는 것과 같다.]
 “‘뱌로사나byārosanā’란 화나게 부채질하는 것, ‘빠띠가산냐paṭighasaññā’란 미워하는 것입니다. 서로서로 자극하지 말라, 미워하지 말라는 의미입니다.”
 - <난다말라비왐사 큰스님 가르침> 中
-añña : 다른, 또 다른, 다른 누군가
-aññamañña : 서로 서로
+añña : (어근/어간) 다른, 또 다른, 다른 누군가
+aññamañña : (어근/어간) 서로 서로
 nāññamaññassa (na + aññamaññassa/ 남성 단수 소유격) 서로의 ~ 안 된다
 dukkhaṃ : (중성 단수 목적격) 괴로움을
 iccheyya : (3인칭 단수 원망형) 바래야 한다 [na + iccheyya : 바래서는 안 된다.]
@@ -374,13 +382,13 @@ tiriyañca : (tiriyaṃ + ca/ 불변화사 + 불변화사) 옆으로, 수평으�
 ‘옆으로’란 ‘중간’이라는 뜻이다. 이로써 색계 존재를 취했다.]
 asambādhaṁ : (중성 단수 목적격) 장애 없는, 제한 없는
 “한계나 제한이 없는 것을 ‘sambādha 좁은’이라고 합니다. 한계가 무너져야 넓습니다. 여기서는 원수를 ‘sīmā 한계’라고 말합니다. 자애를 닦을 때 ‘이 자가 나의 원수다’라며 그 사람에게 자애를 보내지 않고 남겨두면 한계가 있는 것이 됩니다. ‘bhinnasīmā 한계를 부순’ 자애가 되도록 원수도 남겨두지 않고 자애를 보내야 ‘asambādha 좁지 않은, 넓은, 한계 없는’ 자애가 됩니다. - <자애> 中, 담마간다 스님 편역
-vera : 악의, 적개심
+vera : (어근/어간) 악의, 적개심
 averaṃ : (중성 단수 목적격) 적의 없는, 악의 없는, 미움 없는, 원한 없는
 [주석: averanti veravirahitaṃ, antarantarāpi veracetanāpātubhāvavirahitanti attho.
 (번역) ‘미움 없이’이란 미움에서 벗어난 [상태]다. [수행하는] 중간 중간에 미움의 의도가 생겨나지 않음을 뜻한다.]
 # “진짜 원수는 내 안의 성냄입니다. 자신의 가슴 안에 있는 미움이라는 적이 없도록(아웨라avera) 해야 합니다.” - <난다말라비왐사 큰스님 가르침> 中
 “‘averaṁ 원한이 없다’에서 ‘vera 원한’은 내부의 적인 성냄을 말합니다. 성냄이 없어야 자애를 닦을 수 있기 때문입니다. 사실 자애 자체에는 성냄이 있을 수 없습니다. 수행 중간중간에 가끔씩 ‘원한의 의도 veracetanā’가 생겨나지 않도록 해야 한다는 뜻입니다.” - <자애> 中, 담마간다 스님 편역
-sapatta : 적, 적대적인
+sapatta : (어근/어간) 적, 적대적인
 asapattaṃ : (중성 단수 목적격) 평화로운, [적에 대한] 두려움 없는, 적의 없는, [외부의] 적이 없는
 [주석: asapattanti vigatapaccatthikaṃ. mettāvihārī hi puggalo manussānaṃ piyo hoti, amanussānaṃ piyo hoti, nāssa koci paccatthiko hoti, tenassa taṃ mānasaṃ vigatapaccatthikattā asapattanti vuccati.
 (번역) ‘두려운 [적이] 없이’이란 [외부의] 적이 없는 상태이다. 자애에 머무는 자는 사람들의 사랑을 받고, 비인간 존재들의 사랑을 받고, 그에겐 어떠한 적도 없다. 그로 인해 그 마음이 ‘적 없는 [평화로운] 상태’이기에 ‘두려운 [적이] 없이’라고 한다.]
@@ -405,8 +413,8 @@ sayāno : (sayati의 현재분사/ sayāna의 남성 단수 주격) 누워 있�
 yāvatā : (불변화사) ~하는 한
 assa : (atthi의 3인칭 단수 원망형) ~일 것이다, ~일지도 모른다, ~여야 한다
 yāvatāssa : (yāvatā + assa) ~인 한에는
-vīta : ~없이, ~에서 벗어난
-middha : 졸음, 잠
+vīta : (어근/어간) ~없이, ~에서 벗어난
+middha : (어근/어간) 졸음, 잠
 vitamiddho : (남성 단수 주격) 깨어 있음
 etaṁ : (여성 단수 목적격) 이, 이러한
 satiṁ : (여성 단수 목적격) 마음챙김을
@@ -433,7 +441,7 @@ kāmesu vinaya gedhaṁ, na hi jātuggabbhaseyya puna retīti.
 diṭṭhiṃ : (여성 단수 목적격) 그릇된 견해를
 ca : (불변화사) ~와, 그리고, 또한
 diṭṭhiñca : (diṭṭhiṃ + ca) 그릇된 견해를 그리고
-upagacchati : 다가가다, 도달하다, 붙잡다, 받아들이다
+upagacchati : (어근/어간) 다가가다, 도달하다, 붙잡다, 받아들이다
 anupaggamma : (na + upagacchati의 절대분사) 다가가지 않고, 따르지 않고, 붙잡지 않고, 매이지 않고
 sīlavā : (남성 단수 주격) 계행을 갖춘 자
 dassanena : (중성 단수 도구격) 봄, 통찰지, 열반을 보는 지혜
@@ -451,18 +459,18 @@ gedhaṁ : (남성 단수 목적격) 탐욕을, 욕망을
 na : (불변화사) ~이 아니다
 hi : (불변화사) 실로, 참으로
 jātu : (불변화사/ 감탄사) 확실히
-gabbha : 자궁, 모태
-seyyā : 누움, 자는 곳, 침대
-gabbhaseyyā : 모태, 자궁, 자궁에 입태함, 자궁에 누움
+gabbha : (어근/어간) 자궁, 모태
+seyyā : (어근/어간) 누움, 자는 곳, 침대
+gabbhaseyyā : (어근/어간) 모태, 자궁, 자궁에 입태함, 자궁에 누움
 jātuggabbhaseyya : (jātu + gabbhaseyyaṃ/ 불변화사 + 여성 단수 목적격) 모태로, 자궁에 입태함으로
 puna : (불변화사) 다시
-eti : 가다, 오다, 되다 (+목적격과 함께)
+eti : (어근/어간) 가다, 오다, 되다 (+목적격과 함께)
 ti = (iti/ 불변화사) ~라고 [말씀하셨다, 이렇게 나는 들었다.]
 retīti : (puna + r(연성 삽입) + eti + iti) ‘~로 다시 간다’라고
 [주석] na hi jātu gabbhaseyyaṃ puna reti ekaṃseneva puna gabbhaseyyaṃ na eti. suddhāvāsesu nibbattitvā tattheva arahattaṃ pāpuṇitvā parinibbātīti.
 (번역) ‘다시는 모태에 들지 않는다’란 절대로 다시는 모태에 들지 않는다[라는 뜻이다]. [아나함은] 정거천에 태어나서 거기서 아라한을 성취하고 반열반에 든다.
 mettasuttaṃ niṭṭhitaṃ.
 (번역) 자애경(mettasuttaṃ)이 끝났다.
-metta : 자애
+metta : (어근/어간) 자애
 suttaṃ : (중성 단수 주격) 경(經)
 niṭṭhitaṃ : (niṭṭhāti의 과거분사/ 중성 단수 주격) 완성된, 끝난, [끝났다]
