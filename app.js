@@ -1668,15 +1668,16 @@ function renderWords(p, card) {
       }
       if (word.extras && word.extras.length) {
         const exBox = el("div", "word-extras-inline");
+        let any = false;
         for (const ex of word.extras) {
-          const d = el("div", "word-extra-line", ex);
           const t = ex.trim();
-          if (t.startsWith("(번역)") || t.startsWith("(빅쿠 보디")) {
-            d.classList.add("is-translation");
-          }
+          if (t.startsWith("(빅쿠 보디")) continue;
+          const d = el("div", "word-extra-line", ex);
+          if (t.startsWith("(번역)")) d.classList.add("is-translation");
           exBox.appendChild(d);
+          any = true;
         }
-        groupEl.appendChild(exBox);
+        if (any) groupEl.appendChild(exBox);
       }
       wdiv.appendChild(groupEl);
       continue;
@@ -1697,15 +1698,16 @@ function renderWords(p, card) {
       if (meaning) w.appendChild(el("div", "morph-meaning", meaning));
       if (word.extras && word.extras.length) {
         const exBox = el("div", "word-extras-inline");
+        let any = false;
         for (const ex of word.extras) {
-          const d = el("div", "word-extra-line", ex);
           const t = ex.trim();
-          if (t.startsWith("(번역)") || t.startsWith("(빅쿠 보디")) {
-            d.classList.add("is-translation");
-          }
+          if (t.startsWith("(빅쿠 보디")) continue;
+          const d = el("div", "word-extra-line", ex);
+          if (t.startsWith("(번역)")) d.classList.add("is-translation");
           exBox.appendChild(d);
+          any = true;
         }
-        w.appendChild(exBox);
+        if (any) w.appendChild(exBox);
       }
       morphList.appendChild(w);
     }
