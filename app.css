@@ -75,7 +75,8 @@ body {
   display: flex; flex-direction: column;
   gap: 0.6rem;
   flex: 1; min-height: 0;
-  overflow: hidden;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .badge {
