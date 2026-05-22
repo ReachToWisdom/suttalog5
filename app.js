@@ -1236,6 +1236,11 @@ function openTOC() {
     sheet.appendChild(resumeBtn);
   }
 
+  if (state.sutta.background) {
+    sheet.appendChild(el("div", "dict-section-label", "경의 배경"));
+    const bg = el("div", "sutta-background", state.sutta.background);
+    sheet.appendChild(bg);
+  }
   sheet.appendChild(el("div", "dict-section-label", "목차"));
   const toc = el("div", "toc-list");
   const curVerse = state.pages[state.pageIdx]?.verse;
@@ -1728,10 +1733,15 @@ function renderTrans(p, card) {
   appendPaliHeader(card, p.verse);
   card.appendChild(el("div", "section-label", "한글 번역 (참고용)"));
   const list = el("div", "trans-list");
+  const sources = p.verse.translation_sources || {};
   for (const [author, text] of Object.entries(p.verse.translations)) {
     const row = el("div", "tr-row");
     row.appendChild(el("div", "tr-author", author));
     row.appendChild(el("div", "tr-body", text));
+    const srcText = sources[author];
+    if (srcText) {
+      row.appendChild(el("div", "tr-source", srcText));
+    }
     list.appendChild(row);
   }
   card.appendChild(list);

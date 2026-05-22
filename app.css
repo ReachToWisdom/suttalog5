@@ -1966,3 +1966,30 @@ button, .badge, .verse-header-num, .word-grammar-chip,
 .memo-fab { background: var(--accent); }
 .memo-fab.has-memo { background: #6ba253; }
 .memo-fab.has-memo:not(.has-local-memo) { background: #5a8aa8; }
+
+/* ===== TOC sutta background ===== */
+.sutta-background {
+  font-size: 0.85em;
+  line-height: 1.65;
+  color: var(--text);
+  background: #faf7f1;
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  border-left: 3px solid var(--accent-soft);
+  max-height: 220px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  white-space: pre-line;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+/* Translation source caption */
+.tr-source {
+  font-size: 0.78em;
+  color: var(--muted);
+  margin-top: 0.35rem;
+  padding-left: 0.7rem;
+  border-left: 2px solid var(--accent-soft);
+  white-space: pre-line;
+}
