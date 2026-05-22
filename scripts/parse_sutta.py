@@ -53,12 +53,12 @@ def is_pali_continuation(line):
         return False
     if line.lstrip().startswith("#"):
         return False
-    if line.lstrip().startswith('"') or line.lstrip().startswith("“"):
-        return False
     if line.startswith("(번역)"):
         return False
-    # 빠알리 라틴 음역인지 확인 (괄호 안 텍스트도 허용)
-    return bool(re.search(r"[a-zA-Zāīūṃ]", line))
+    stripped = line.lstrip().lstrip('"“‘').lstrip()
+    pali_chars = sum(1 for c in stripped if (c.isascii() and c.isalpha()) or c in "āīūēōṃṁṅñṭḍṇḷ")
+    korean_chars = sum(1 for c in stripped if 0xAC00 <= ord(c) <= 0xD7A3)
+    return pali_chars > 3 and pali_chars > korean_chars
 
 
 DIACRIT = str.maketrans({
@@ -112,10 +112,31 @@ def parse_sutta(text):
     if len(lines) > 1:
         result["background"] = lines[1].strip()
 
-    # 게송 anchor 찾기
-    anchors = [(i, m.group(1), m.group(2))
-               for i, line in enumerate(lines)
-               for m in [VERSE_RE.match(line)] if m]
+    def looks_like_pali(s):
+        if not s: return False
+        s = s.strip()
+        if not s: return False
+        pali_chars = sum(1 for c in s if (c.isascii() and c.isalpha()) or c in "āīūēōṃṁṅñṭḍṇḷ")
+        korean_chars = sum(1 for c in s if 0xAC00 <= ord(c) <= 0xD7A3)
+        return pali_chars > 5 and pali_chars > korean_chars
+
+    # 게송 anchor 찾기 (Pali 내용 검증)
+    anchors = []
+    for i, line in enumerate(lines):
+        m = VERSE_RE.match(line)
+        if not m: continue
+        first_pali_candidate = m.group(2)
+        # The anchor line should have Pali content OR the next line should
+        if looks_like_pali(first_pali_candidate):
+            anchors.append((i, m.group(1), first_pali_candidate))
+            continue
+        # else peek next non-empty line
+        for j in range(i + 1, min(i + 3, len(lines))):
+            nxt = lines[j].strip()
+            if not nxt: continue
+            if looks_like_pali(nxt):
+                anchors.append((i, m.group(1), first_pali_candidate))
+            break
 
     for idx, (start, num, first_pali) in enumerate(anchors):
         end = anchors[idx + 1][0] if idx + 1 < len(anchors) else len(lines)
