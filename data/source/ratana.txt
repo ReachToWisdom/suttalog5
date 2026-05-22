@@ -1,0 +1,248 @@
+삼보예찬 빨리어 풀이 (정리: 아짠 빤냐와로 스님)
+
+약어 표기법
+1st.(일인칭)  2nd.(2인칭)  3rd.(3인칭)  adj.(형용사)  abl.(탈격)  acc.(목적격)  adv.(부사)  conj.(접속사)  cpd.(복합어)  dat.(여격)  f.(여성)  fut.(미래형)  gen.(소유격)  grd.(미래수동분사)  imp.(명령법)  ind.(불변사)  inf.(부정사)  inst.(도구격)  interj.(감탄사)  interr.(의문사)  loc.(처소격)  m.(남성)  n.(중성)  nom.(주격)  num.(수사)  pass.(수동태)  perf.(완료형)  pfut.(미래분사)  pl.(복수)  pp.(과거분사)  ppr.(현재분사)  pres.(현재형)  pref.(접두사)  prep.(전치사)  sg.(단수)  suf.(접미사)  voc.(호격)
+
+nom.(주격) : ~은, ~는, ~이, ~가.
+ (어미에 ~o, ~ā, ~ṃ ~yo, ~vo, ~no, ~장모음+ni)
+acc.(목적격) : ~을, ~를 ~으로, ~에게.
+ (어미에 ~단모음+ṃ, ~ā, ~yo, ~vo, ~no, ~장모음+ni)
+inst.(도구격) : ~으로, ~에 의해, ~와 같이.
+ (어미에 ~ena/na/ā, ~āya/iya/uyā, ~hi/bhi) 
+dat.(여격) : ~에게, ~을 위하여, ~을 목적으로.
+ (어미에 ~ssa/āya/no, ~āya/iya/uyā, ~장모음+naṃ)
+abl.(탈격) : ~로부터, ~ 때문에.
+ (어미에 ~ā/smā/mhā/to, ~āya/iya/uyā)
+gen.(소유격)  : ~의, ~을 위하여 (여격과 유사함)
+ (여격과 동일)
+loc.(처소격) : ~에, ~경우에, ~에 대하여. ~을 고려하여.
+ (어미에 ~e/smiṃ/mhi/ni/i, ~āya/iya/uyā, ~āyaṃ/iyaṃ/uyaṃ, ~su)
+voc.(호격) : 감탄이나 사람, 호칭을 부를 때.
+ (어미에 ~ṃ, ~ā/yo/vo/no, ~장모음+ni)
+
+
+Buddhābhivādanā 붓다 예경
+
+Namo tassa bhagavato arahato sammāsambuddhassa 
+
+namo : (불변어) ‘경배드림’ 또는 ‘귀의’의 nom. 
+tassa : ta(so)의 여격 ‘그분’
+bhagavato : bhagavant의 여격 ‘세존에게’
+arahato : arahant의 여격 ‘아라한에게’
+sammā : ‘올바르고·완전한’ (adv.)
+sambuddhassa : sa [sāmaṃ] ‘스스로’(+ṃ의 삽입[sandhi])+ buddha ‘깨닫은 사람·붓다가 된 사람’의 여격: ‘정자각자에게’
+
+번역 
+세존이며, 아라한이며, 정자각자인, 그분에게 경배 드립니다.
+
+의역
+그분, 존귀하신 분, 모든 번뇌 떠나신 분, 스스로 완전한 깨달음을 이루신 분께 예경 드립니다.
+
+
+Ti saraṇa 삼귀의 
+
+Buddhaṃ saraṇaṃ gacchāmi
+Dhammaṃ saraṇaṃ gacchāmi
+Saṅghaṃ saraṇaṃ gacchāmi
+Dutiyampi Buddhaṃ saraṇaṃ gacchāmi
+Dutiyampi Dhammaṃ saraṇaṃ gacchāmi
+Dutiyampi Saṅghaṃ saraṇaṃ gacchāmi
+Tatiyampi Buddhaṃ saraṇaṃ gacchāmi
+Tatiyampi Dhammaṃ saraṇaṃ gacchāmi
+Tatiyampi Saṅghaṃ saraṇaṃ gacchāmi
+
+buddhaṃ : buddha의 목적격 ‘붓다에, 붓다를’ 
+saraṇaṃ : saraṇa ‘의지처’의 목적격 ‘의지하는 곳으로’
+gacchāmi : gacchati의 sg. 1st ‘(나)은 (나아)간다’
+dhammaṃ : dhamma의 목적격 ‘담마에, 담마를’
+saṅghaṃ : saṅgha의 목적격 ‘상가에, 상가를’
+dutiyampi : dutiyaṃ ‘다시, 두 번째’ + pi(api) conj. ‘또’
+tatiyampi : tatiyaṃ ‘세 번째’ + pi(api) conj. ‘또’
+
+tisaraṇagamana［띠사라나가마나(삼귀의)］의 게송은 모두 gacchāmi(갓차-미)라는 말로 끝나 있습니다.
+gacchāmi는 √gam(간다, 안다)라고 하는 동사의 현재 일인칭 단수의 형태입니다. 일인칭 단수란 구체적으로는 ‘나’라고 하는 것이기 때문에 gacchāmi는 ‘(나는) 간다, (나는) 안다’라는 의미가 됩니다.
+영어에서 ‘나는 간다’는 보통 ‘I go’라고 말하지, ‘go’라고는 말하지 않습니다. ‘Go’만으로는 명령형이 되어 ‘가라’라는 의미가 되어 버립니다. 영어는 이와 같이 기본적으로 주어를 생략할 수 없는 말입니다.
+한편 빨리어에서는 주어가 없는 문장을 얼마든지 찾을 수 있습니다.
+Buddha/ saraṇa/ gacchāmi. 는 ‘붓다에게 귀의하겠습니다’라는 의미이지만, 다른 단어에서 ‘나’를 나타내는 말이 존재하기에 ‘나는 붓다에게 귀의하겠습니다’라는 의미가 됩니다.
+왜 빨리어는 영어와 달리 주어를 생략해도 문제가 일어나지 않는가 하면, 빨리어의 동사가 주어의 인칭, 수에 맞추어 어미 변화해 주기 때문입니다.
+
+번역 
+(나는) 붓다를 의지처로 합니다.
+(나는) 담마를 의지처로 합니다.
+(나는) 상가를 의지처로 합니다.
+다시, (나는) 붓다를 의지처로 합니다.
+다시, (나는) 담마를 의지처로 합니다.
+다시, (나는) 상가를 의지처로 합니다.
+세 번째, (나는) 붓다를 의지처로 합니다.
+세 번째, (나는) 담마를 의지처로 합니다.
+세 번째, (나는) 상가를 의지처로 합니다.
+
+의역
+부처님을 의지하여 나아가겠습니다.
+부처님의 가르침을 의지하여 나아가겠습니다.
+부처님의 제자들을 의지하여 나아가겠습니다.
+두 번째도 부처님을 의지하여 나아가겠습니다.
+두 번째도 부처님의 가르침을 의지하여 나아가겠습니다. 
+두 번째도 부처님의 제자들을 의지하여 나아가겠습니다.
+세 번째도 부처님을 의지하여 나아가겠습니다.
+세 번째도 부처님의 가르침을 의지하여 나아가겠습니다.
+세 번째도 부처님의 제자들을 의지하여 나아가겠습니다.
+
+
+Pañcasīla 오계
+
+1. Pāṇātipātā veramaṇī sikkhāpadaṃ samādiyāmi
+
+pāṇātipātā : pāṇa ‘생물·생명’(m) + atipāta ‘죽이는 것’(m)의 abl. = ‘생명을 죽이는 것으로부터’
+veramaṇī : ‘멀어지는 것’(f)의 원형
+sikkhāpadaṃ : sikkhā ‘훈련’(f) +pada ‘도덕’ = ‘계’(n)의 acc.
+samādiyāmi : samādiyati ‘받는다·수지한다’의 sg. 1st.
+pañcasīlasamādāna(오계문)에 나오는 게송입니다. samādiyāmi가 동사라는 것은 짐작할 것으로 생각합니다. 삼귀의의 gacchāmi와 같이 어미가 ~mi로 끝나 있기 때문에 ‘(나는)(~로부터) 멀어진다고 하는 계를 지키겠다(받아 지니겠다)’라는 의미가 됩니다.
+
+2. Adinnādānā veramaṇī sikkhāpadaṃ samādiyāmi
+
+adinnādānā : adinna(a [부정]+ dinna [dadāti dā의 pp] ‘주어졌다’) ‘주어지지 않았다( 것)’ + adānā(ā+dā+ ana ‘취하는 것’)의 abl. = ‘주어지지 않은 것을 취하는 것으로부터’
+
+3. Kāmesu micchācārā veramaṇī sikkhāpadaṃ samādiyāmi
+
+kāmesu : kāma ‘욕구’의 pl. loc. = ‘여러가지 욕구에 있어서의’
+micchācārā : micchā ‘그릇된’ + cārā(cāra ‘행위하는 것’ abl. ) = ‘삿된 행동으로부터’(잘못된 행위로부터)
+
+4. Musāvādā veramaṇī sikkhāpadaṃ samādiyāmi
+
+musāvādā : musā ‘속이며’(adv.)+ vādā(vāda ‘말하는 것’) = ‘속여서 말하는 것으로부터’
+
+5. Surā-meraya-majja-pamādaṭṭhānā veramaṇī sikkhāpadaṃ samādiyāmi
+
+surā-meraya-majja-pamādaṭṭhānā : surā ‘증류주’ + meraya ‘과실주’ + majja ‘술, 취하게 하는 것·열중하는 것’ + pamādaṭṭhānā(pamāda ‘방일’ + (ṭ) ṭhāna ‘장소·원인’의 abl.) = ‘술이나, 마약 등, 취하게 하는 것, 방일의 원인이 되는 것으로부터’
+
+번역 
+1. 나는 ‘생명을 죽이는 것으로부터 멀어지겠다.’라는 계를 받아 지키겠다.
+2. 나는 ‘주어지지 않은 것을 취하는 것으로부터 멀어지겠다.’라는 계를 받아 지키겠다.
+3. 나는 ‘잘못된 성행위로부터 멀어지겠다.’라는 계를 받아 지키겠다.
+4. 나는 ‘속여서 말하는 것으로부터 멀어지겠다.’라는 계를 받아 지키겠다.
+5. 나는 ‘취하게 하는, 술·마약 등, 방일의 원인이 되는 것으로부터 멀어지겠다.’라는 계를 받아 지키겠다.
+
+의역
+1. 모든 생명 해치지 않는 계를 지키겠습니다.
+2. 주지 않는 물건 갖지 않는 계를 지키겠습니다.
+3. 잘못된 성적인 행위 하지 않는 계를 지키겠습니다. 
+4. 거짓되고 사나운 말 하지 않는 계를 지키겠습니다.
+5. 정신을 어지럽히는 원인이 되는 술이나 약물들을 사용하지 않는 계를 지키겠습니다.
+
+
+1) Buddha Vandanā 붓다 예배(Buddha guṇa 붓다의 아홉 덕목)
+
+Iti pi so Bhagavā Arahaṃ Sammā-sambuddho Vijjā-caraṇa Sampanno Sugato Lokavidū Anuttaro Purisa-damma-sārathi Satthā deva-manussānaṃ Buddho Bhagavā ti. 
+Buddhaṃ jīvita pariyantaṃ saraṇaṃ gacchāmi. 
+
+iti : 이와 같이, 다시 말해.
+pi : ~도, 또한
+yo : 어느 것. ‘ya’의 남성형 단수)
+so : 그는. (‘sa’, 대명사)
+1. bhagavā : bhagavant ‘세존’의 nom. = ‘세존은’(이 문장의 주어)
+2. arahaṃ : arahant ‘아라한’의 nom. = ‘아라한이다’
+3. sammāsambuddho : sammā ‘완전하게, 올바르게’ + sa [sāmaṃ] ‘스스로’ (+ṃ의 삽입[sandhi])+ buddha ‘깨닫은 사람·붓다가 되었다(사람)’의 nom. : ‘정자각자이다’
+4. vijjā caraṇa sampanno : vijjā ‘명(明)’ + caraṇa ‘행위(行)’ +sampanno, sampanna의 nom. ‘구족한 사람’ = ‘명행 구족자이다’  ‘명와 행’ 이 표현은 붓다의 덕을 말할 때 경전에서 자주 나타납니다. VisṂ. VĪ, 1 그리고 D.3에 의하면 명(vijjā)은 삼명(te-vijjā) 혹은 8종의 지혜를 가리키고 있습니다. 즉 6가지의 통찰지(abhiññā), 지혜(vipassanā), 신통(iddhi)입니다. 한편, 행(caraṇa)은 15가지를 가리키고 있습니다. 계율의식(sīlasaṃvaro), 6가지(근)의 문을 지키는 것(indriyesu guttadvāratā), 식사의 적당량을 아는 것(bhojane mattaññutā), 각성하고 있는 것(깨어있음)(jāgariyānuyogo), 믿음(saddho), 부끄러움(慙 hirimā), 창피함(愧 ottappī), 다문(bahussuto), 확고하게 노력하는 것(āraddhaviriyo), 현재 일어난 것을 알아차림(upaṭṭhita-sati), 지혜(paññavā)와 4가지의 선정입니다.
+5. sugato  : sugata의 nom. ‘선서이다’
+ 부처님이 선서로 불리는 것은 도와 과의 과정이 좋으니까(sobhaṇa-gamana), 훌륭하고 좋은 상태에 도달했기 때문에(sundaraṃṭhānaṃ gatattā), 올바르게 도달했기 때문에(sammāgatattā), 올바르고 진실된 말을 말하기 때문(sammāgadattā)입니다.
+6. lokavidū : loka ‘세상’ + vidū ‘현자’의 nom. = ‘세간해이다’
+7. anuttaro purisa-damma-sārathi : anuttara(an+uttara)의 nom. ‘무상의’, purisa ‘사람·중생’-damma ‘조어 되어야 할 사람의’-sārathi ‘조어자’의 nom. = ‘무상의 조어장부이다’
+8. satthā deva-manussānaṃ : satthar ‘스승·대사’의 nom. + deva ‘신’(m.)-manussa ‘사람’의 pl. gen. = ‘신들과 사람들의 스승(천인사)이다’
+9. buddho : buddha의 nom. ‘붓다(부처)이다’
+
+buddhaṃ : buddha의 acc. ‘붓다(부처님)에게’
+jīvita : ‘생명’
+pariyantaṃ : pariyanta ‘한계·끝’의 acc.
+saraṇaṃ : ‘귀의처에’
+gacchāmi : gacchati의 sg. 1st. ‘(나는) 간다’
+
+번역
+이와 같이 세존, 아라한, 정자각자, 명행족, 선서, 세간해, 무상조어장부, 천인사, 불, 세존입니다.
+(이러한) 붓다에 내 생명 다 바쳐 귀의하겠습니다.
+
+의역
+그 분, 존귀하신 분, 모든 번뇌 떠나신 분, 스스로 완전한 깨달음을 이루신 분, 지혜 덕행 두루 함께 갖추신 분, 진리의 길 보이신 분, 세상일을 모두 훤히 아시는 분, 위없는 스승, 어리석은 이도 잘 이끄시는 분, 모든 천상과 인간의 스승, 깨달으신 분, 존귀하신 분,
+이러한 부처님께 내 생명 다 바쳐 귀의하겠습니다.
+
+2) Dhamma Vandanā 담마 예배(Dhamma guṇa 담마의 여섯 덕목)
+
+Svākkhāto Bhagavatā Dhammo Sandiṭṭhiko Akāliko Ehi-passiko Opanayiko Paccattaṃ Veditabbo viññūhī ti
+Dhammaṃ jīvita pariyantaṃ saraṇaṃ gacchāmi
+
+1. svākkhāto : su + akkhāta ‘자주(잘) 말해졌다’의 nom.
+bhagavatā : bhagavant의 inst. ‘세존에 의하여’
+dhammo : dhamma의 nom.
+2. sandiṭṭhiko : saṃ+ diṭṭhi+ ka(형용사를 만드는 접미사 ka) = ‘아는·현재 증명되다·실제로 안다’의 nom. 
+3. akāliko : a (부정)+ kāla ‘시간’ + ka = ‘시간과는 관계없는·즉시’의 nom.
+4. ehi-passiko : ehi (eti의 명령형) ‘오라’ + passa (passati의 명령형) ‘봐라’ + ka = ‘와서·봐라’의 nom.
+5. opanayiko : upanaya ‘인도’ + ika = ‘~으로 이끈다’의 nom.
+6. paccattaṃ : paccatta의 acc. ‘각자에게, 홀로’
+veditabbo : vedeti 의 grd(미래 수동분사) = ‘경험되어야 함’의 nom.
+viññūhī : viññū ‘현자’의 pl. inst. = ‘현자 등에 의하여’
+  
+dhammaṃ : dhamma의 acc. ‘담마에게’
+jīvita : ‘생명’
+pariyantaṃ : pariyanta ‘한계·끝’의 acc.
+saraṇaṃ : ‘귀의처에’
+gacchāmi : gacchati의 sg. 1st. ‘(나는) 간다’
+
+번역 
+세존에 의해 잘 설해진 담마는 진리이다. 지금 여기서 실증되는 것이고, 즉시 얻을 수 있는 것이며, ‘와서 봐라’라고 하는 진리이고, (열반으로) 이끄는 것이며, 현명한 자 스스로 경험되어야 할 것입니다.
+(이러한) 담마에 내 생명 다 바쳐 귀의하겠습니다.
+
+의역
+존귀하신 분에 의해 잘 설해진 위없는 진리, 즉시 확인할 수 있고, 결과 바로 나타나니, 와서 보라 초청하여, 열반으로 인도되는 진리, 지혜로운 이 스스로 볼 수 있고, 깨달을 수 있는 진리나이다.
+이러한 담마에 내 생명 다 바쳐 귀의하겠습니다.
+
+3) Saṅgha Vandanā 상가 예배(Saṅgha guṇa 상가의 아홉 덕목)
+
+Supaṭipanno Bhagavato sāvaka-saṅgho
+Ujupaṭipanno Bhagavato sāvaka-saṅgho
+Ñāyapaṭipanno Bhagavato sāvaka-saṅgho
+Sāmīcipaṭipanno Bhagavato sāvaka-saṅgho
+Yadidaṃ cattāri purisayugāni aṭṭha purisa-puggalā, esa Bhagavato sāvaka-saṅgho
+Āhuṇeyyo, pāhuṇeyyo, dakkhiṇeyyo, añjalikaraṇīyo, anuttaraṃ puññakkhettaṃ lokassā ti. 
+Saṅghaṃ jīvita pariyantaṃ saraṇaṃ gacchāmi
+
+1. supaṭipanno : su ‘선한, 완전한’ + paṭipanna (paṭipajjati[paṭi + pad]의 pp.) ‘길을 가는 사람’ nom. ‘좋은 길을 실천하는 사람이다’
+bhagavato : bhagavant의 gen. ‘세존의’
+sāvaka-saṅgho : sāvaka ‘제자’ saṅgha ‘상가’의 nom. ‘제자 상가는’
+2. ujupaṭipanno : uju ‘올바른·곧은’ + paṭipanno = ‘(열반에의) 곧은 길을 걷는 사람이다’
+3. ñāyapaṭipanno : ñāya ‘올바른·진리·방법’ + paṭipanno = ‘진리의(즉 열반에의) 길을 걷는 사람이다’
+4. sāmīcipaṭipanno : sāmīci ‘적절한(존경하기 적합한)’ + paṭipanno = ‘존경받기에 적당한 길을 걷는 사람이다’
+ yadidaṃ : yad ‘~은’ + idaṃ ‘이것은’
+ cattāri : catu ‘네 부분’의 n. nom.
+ purisayugāni : purisa ‘사람’ + yuga ‘쌍·대칭’의 pl. nom.
+ aṭṭha : ‘여덟’
+ purisa-puggalā : purisa-puggala ‘사람’의 pl. nom.
+ esa : etad 이것이
+5. āhuṇeyyo : ā-hu ‘공양하다’의 grd. (미래 수동분사)의 nom. ‘덕이 높은 분으로 멀리서 가져온 귀한 공양물을 받기에 적당한 사람’
+6. pāhuṇeyyo : (pāhuna ‘손님’) ‘손님으로서 (환영·접대받기)에 적당하다’
+7. dakkhiṇeyyo : ‘공덕을 믿고 공양올리는 것(을 받기)에 적당하다’
+8. añjalikaraṇīyo : añjali ‘합장’ + karaṇīya(karoti의 grd. 되어야 하는 것)의 nom. = ‘합장예배를 받기에 적당하다’
+9. anuttaraṃ : ‘무상의’
+puññakkhettaṃ : puñña ‘복’ + (k) khetta (n. nom.) ‘밭·토지’
+lokassa : loka ‘세상·세계’의 gen. = ‘세계의’
+
+saṅghaṃ : saṅgha 의 acc. ‘상가에’
+jīvita : ‘생명’
+pariyantaṃ : pariyanta ‘한계·끝’의 acc.
+saraṇaṃ : ‘귀의처에’
+gacchāmi : gacchati의 sg. 1st. ‘(나는) 간다’
+
+번역 
+세존의 제자 상가는 (계·정·혜에) 좋은 길을 실천하는 분입니다, (열반을 향해) 곧은 길을 걷는 분입니다, 올바르게 (열반의) 길을 걷는 분입니다, 존경받기에 적당한 길을 걷는 분입니다, 이분들은 4쌍8배의 단계에 있는 세존의 제자입니다, 세존의 제자 상가는 공양받기에 적당하고, 손님으로 대접하기 적당하고, 공양 올리는 것에 적당하고, 합장예배를 받기에 적당하고, 세계에서 비교할 수 없는 복전입니다. 
+(이러한) 상가에 내 생명 다 바쳐 귀의하겠습니다.
+
+의역
+완전하게 수행하는 부처님의 제자들인 상가,
+정확하게 수행하는 부처님의 제자들인 상가,
+올바르게 수행하는 부처님의 제자들인 상가,
+여법하게 수행하는 부처님의 제자들인 상가,
+이분들은 네 쌍의 대장부요, 여덟 무리의 성자들,
+이분들은 부처님의 성스러운 제자들인 상가이니,
+공양 올릴 가치 있는 분들, 환영할 가치 있는 분들,
+시주 올릴 가치 있는 분들, 합장 공경할 가치 있는 분들이며,
+이 세상에서 비교할 수 없는 복을 심는 대상이나이다.
+이러한 상가에 내 생명 다 바쳐 귀의하겠습니다.

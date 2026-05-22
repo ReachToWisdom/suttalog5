@@ -1,0 +1,230 @@
+{
+  "id": "sn1.8",
+  "title": {
+    "ko": "Namo tassa Bhagavato Arahato Sammāsambuddhassa."
+  },
+  "background": "나모- 땃사 바가와또- 아라하또- 삼마-삼붓닷사. (3번)",
+  "verses": [
+    {
+      "n": 1,
+      "pali": [
+        "Pāṇātipātā veramaṇīsikkhāpadaṁ samādiyāmi."
+      ],
+      "translations": {},
+      "translation_sources": {},
+      "translation_notes": {},
+      "words": [
+        {
+          "term": "Pāṇa",
+          "gloss": "숨, 생명, 중생atipātā : (남성 단수 탈격) 죽임 Pāṇātipātā : (Pāṇa + atipāta/ 남성 단수 탈격) 생명을 죽임으로부터 veramaṇī : 삼감, 멀리함    [+ 탈격과 함께 쓰임]sikkhā : 익힘, 배움, 훈련 pada : 항목, 부분, 요소 sikkhāpadaṁ : (중성 단수 목적격) 배움의 항목, 훈련의 항목, 계목veramaṇīsikkhāpadaṁ : (veramaṇī + sikkhāpada/ 중성 단수 목적격) ~을 삼가는 훈련의 항목 samādiyāmi : (1인칭 단수 현재) [나는] 떠맡다, 짊어지다, 지니다, 준수하다 / (1인칭 단수 명령형) [나는] 떠맡으리라, 짊어지리라, 지니리라, 준수하리라"
+        },
+        {
+          "term": "Pāṇa",
+          "gloss": "숨, 생명, 중생"
+        },
+        {
+          "term": "atipātā",
+          "gloss": "(남성 단수 탈격) 죽임"
+        },
+        {
+          "term": "Pāṇātipātā",
+          "gloss": "(Pāṇa + atipāta/ 남성 단수 탈격) 생명을 죽임으로부터"
+        },
+        {
+          "term": "veramaṇī",
+          "gloss": "삼감, 멀리함    [+ 탈격과 함께 쓰임]"
+        },
+        {
+          "term": "sikkhā",
+          "gloss": "익힘, 배움, 훈련"
+        },
+        {
+          "term": "pada",
+          "gloss": "항목, 부분, 요소",
+          "extras": [
+            "sikkhāpadaṁ : (중성 단수 목적격) 배움의 항목, 훈련의 항목, 계목",
+            "veramaṇīsikkhāpadaṁ : (veramaṇī + sikkhāpada/ 중성 단수 목적격) ~을 삼가는 훈련의 항목"
+          ]
+        },
+        {
+          "term": "samādiyāmi",
+          "gloss": "(1인칭 단수 현재) [나는] 떠맡다, 짊어지다, 지니다, 준수하다 /",
+          "extras": [
+            "(1인칭 단수 명령형) [나는] 떠맡으리라, 짊어지리라, 지니리라, 준수하리라"
+          ]
+        }
+      ],
+      "extra": [
+        "빠-나-띠 빠-따- 웨-라마니- 식카-빠당 사마-디야-미.",
+        "살아 있는 생명을 죽이지 않는 계를 지키겠습니다."
+      ]
+    },
+    {
+      "n": 2,
+      "pali": [
+        "Adinnādānā veramaṇīsikkhāpadaṁ samādiyāmi."
+      ],
+      "translations": {},
+      "translation_sources": {},
+      "translation_notes": {},
+      "words": [
+        {
+          "term": "dinna",
+          "gloss": "(dadāti의 과거분사) 주어진 adinna : 주어지지 않은 ādāna : 가짐, 취함 Adinnādānā : (adinna + ādāna/ 중성 단수 탈격) 주어지지 않은 것을 가짐으로부터"
+        },
+        {
+          "term": "dinna",
+          "gloss": "(dadāti의 과거분사) 주어진"
+        },
+        {
+          "term": "adinna",
+          "gloss": "주어지지 않은"
+        },
+        {
+          "term": "ādāna",
+          "gloss": "가짐, 취함"
+        },
+        {
+          "term": "Adinnādānā",
+          "gloss": "(adinna + ādāna/ 중성 단수 탈격) 주어지지 않은 것을 가짐으로부터",
+          "extras": [
+            "​"
+          ]
+        }
+      ],
+      "extra": [
+        "아딘나-다-나- 웨-라마니- 식카-빠당 사마-디야-미.",
+        "주지 않는 물건을 갖지 않는 계를 지키겠습니다."
+      ]
+    },
+    {
+      "n": 3,
+      "pali": [
+        "Kāmesu micchācārā veramaṇīsikkhāpadaṁ samādiyāmi."
+      ],
+      "translations": {},
+      "translation_sources": {},
+      "translation_notes": {},
+      "words": [
+        {
+          "term": "Kāmesu",
+          "gloss": "(남성/중성 복수 처격) 감각적 즐거움들에서, 감각적 욕망들에서 micchā : (불변화사) 그릇되게, 잘못되게ācāra : 행위, 행동 micchācārā : (micchā + ācāra/ 남성 단수 탈격) 그릇되게 행함으로부터"
+        },
+        {
+          "term": "Kāmesu",
+          "gloss": "(남성/중성 복수 처격) 감각적 즐거움들에서, 감각적 욕망들에서"
+        },
+        {
+          "term": "micchā",
+          "gloss": "(불변화사) 그릇되게, 잘못되게"
+        },
+        {
+          "term": "ācāra",
+          "gloss": "행위, 행동"
+        },
+        {
+          "term": "micchācārā",
+          "gloss": "(micchā + ācāra/ 남성 단수 탈격) 그릇되게 행함으로부터",
+          "extras": [
+            "​"
+          ]
+        }
+      ],
+      "extra": [
+        "까-메-수 밋차-짜-라- 웨-라마니- 식카-빠당 사마-디야-미.",
+        "잘못된 성행위를 하지 않는 계를 지키겠습니다."
+      ]
+    },
+    {
+      "n": 4,
+      "pali": [
+        "Musāvādā veramaṇīsikkhāpadaṁ samādiyāmi."
+      ],
+      "translations": {},
+      "translation_sources": {},
+      "translation_notes": {},
+      "words": [
+        {
+          "term": "musā",
+          "gloss": "(불변화사) 거짓, 거짓되게 vāda : 말 Musāvādā : (남성 단수 탈격) 거짓말로부터, 거짓말하는 것으로부터"
+        },
+        {
+          "term": "musā",
+          "gloss": "(불변화사) 거짓, 거짓되게"
+        },
+        {
+          "term": "vāda",
+          "gloss": "말"
+        },
+        {
+          "term": "Musāvādā",
+          "gloss": "(남성 단수 탈격) 거짓말로부터, 거짓말하는 것으로부터",
+          "extras": [
+            "​"
+          ]
+        }
+      ],
+      "extra": [
+        "무사-와-다- 웨-라마니- 식카-빠당 사마-디야-미.",
+        "거짓말을 하지 않는 계를 지키겠습니다."
+      ]
+    },
+    {
+      "n": 5,
+      "pali": [
+        "Surāmerayamajjapamādaṭṭhānā veramaṇīsikkhāpadaṁ samādiyāmi."
+      ],
+      "translations": {},
+      "translation_sources": {},
+      "translation_notes": {},
+      "words": [
+        {
+          "term": "surā",
+          "gloss": "곡식으로 만든 술, 곡주 meraya : 꽃이나 과일로 만든 술, 화과주 majja : 술, 취하게 하는 것 pamāda : 방일함, 나태함, 주의 없음ṭhāna : 토대, 원인, 장소 majjapamādaṭṭhānā : 취하고 방일하는 원인 pamādaṭṭhānā : 방일하는 원인 Surāmerayamajjapamādaṭṭhānā : (surā + meraya + majja + pamādaṭṭhāna/ 중성 단수 탈격) 방일하는 원인이 되는 곡주, 화과주 등의 술로부터 # “오계 중 다섯 번째 항목은 음주입니다. 곡식으로 만든 술surā(곡주)이나 꽃과 과일 등으로 만든 술meraya(화과주), 그리고 취하게 하고 방일하게 하는 것의 원인이 되는 것들majjappamādaṭṭhāna을 마시는 것이 음주입니다. 이 음주 악행의 구성요소에는 네 가지가 있습니다.” - <가르침을 배우다> 中, 담마간다 스님 # “majja=취함의 조건이 되는 여러 가지 술, 취하게 만들 수 있는 담그거나 끓여서 만든 여러 가지 술, 담그거나 끓이지 않아도 점점 독해지는 야자수액이나 바다코코넛액 등과 취하게 할 수 있는 마약과 같은 모든 것들을 majja라고 한다.” - <빠릿따 해설서> 中, 아신 와셋타비왐사 큰스님  # “오늘은 '취하게 하는 술을 마시지 않는 길상majjapānā saṃyama'에 대해 법문하겠습니다. 먼저 '맛자majja'는 취하게 하는 술을 뜻합니다. 미얀마어로 직역하면 '죽게 하는 물'입니다. 'majjapānā saṃyama'라는 단어를 풀이하면 'majja술을 pāna수용함을 saṃyama단속함'입니다. 술이나 취하게 하는 약물, 또는 마음을 환각에 빠지게 하는 것 등을 흡입하거나 마시거나 먹거나 주사 맞는 것을 삼가는 것이 '술을 마시는 것을 단속하는 길상'입니다. '맛자majja'는 '취하게 하는 것'으로 주석서에 따르면 술을 비롯하여 취하게 하고 방일하게 하는 모든 것들을 다 포함합니다.” - <길상경 법문> 中, 우 소다나 사야도"
+        },
+        {
+          "term": "surā",
+          "gloss": "곡식으로 만든 술, 곡주"
+        },
+        {
+          "term": "meraya",
+          "gloss": "꽃이나 과일로 만든 술, 화과주"
+        },
+        {
+          "term": "majja",
+          "gloss": "술, 취하게 하는 것"
+        },
+        {
+          "term": "pamāda",
+          "gloss": "방일함, 나태함, 주의 없음"
+        },
+        {
+          "term": "ṭhāna",
+          "gloss": "토대, 원인, 장소"
+        },
+        {
+          "term": "majjapamādaṭṭhānā",
+          "gloss": "취하고 방일하는 원인"
+        },
+        {
+          "term": "pamādaṭṭhānā",
+          "gloss": "방일하는 원인"
+        },
+        {
+          "term": "Surāmerayamajjapamādaṭṭhānā",
+          "gloss": "(surā + meraya + majja + pamādaṭṭhāna/ 중성 단수 탈격) 방일하는 원인이 되는 곡주, 화과주 등의 술로부터",
+          "extras": [
+            "# “오계 중 다섯 번째 항목은 음주입니다. 곡식으로 만든 술surā(곡주)이나 꽃과 과일 등으로 만든 술meraya(화과주), 그리고 취하게 하고 방일하게 하는 것의 원인이 되는 것들majjappamādaṭṭhāna을 마시는 것이 음주입니다. 이 음주 악행의 구성요소에는 네 가지가 있습니다.” - <가르침을 배우다> 中, 담마간다 스님",
+            "# “majja=취함의 조건이 되는 여러 가지 술, 취하게 만들 수 있는 담그거나 끓여서 만든 여러 가지 술, 담그거나 끓이지 않아도 점점 독해지는 야자수액이나 바다코코넛액 등과 취하게 할 수 있는 마약과 같은 모든 것들을 majja라고 한다.” - <빠릿따 해설서> 中, 아신 와셋타비왐사 큰스님",
+            "# “오늘은 '취하게 하는 술을 마시지 않는 길상majjapānā saṃyama'에 대해 법문하겠습니다. 먼저 '맛자majja'는 취하게 하는 술을 뜻합니다. 미얀마어로 직역하면 '죽게 하는 물'입니다. 'majjapānā saṃyama'라는 단어를 풀이하면 'majja술을 pāna수용함을 saṃyama단속함'입니다. 술이나 취하게 하는 약물, 또는 마음을 환각에 빠지게 하는 것 등을 흡입하거나 마시거나 먹거나 주사 맞는 것을 삼가는 것이 '술을 마시는 것을 단속하는 길상'입니다. '맛자majja'는 '취하게 하는 것'으로 주석서에 따르면 술을 비롯하여 취하게 하고 방일하게 하는 모든 것들을 다 포함합니다.” - <길상경 법문> 中, 우 소다나 사야도",
+            "​"
+          ]
+        }
+      ],
+      "extra": [
+        "수라-메-라야 맛자 빠마-닷타-나- 웨-라마니- 식카-빠당 사마-디야-미.",
+        "정신을 혼미하게 하는 약물이나 술을 마시지 않는 계를 지키겠습니다."
+      ]
+    }
+  ]
+}

@@ -13,18 +13,27 @@ function _showFatalError(msg) {
 window.addEventListener("error", e => _showFatalError((e.message || "error") + " (" + (e.filename || "") + ":" + (e.lineno || "") + ")"));
 window.addEventListener("unhandledrejection", e => _showFatalError("Promise: " + (e.reason && e.reason.message ? e.reason.message : e.reason)));
 
-const SUTTA_PATH = "data/sutta/sn1.8-metta.json";
+const SUTTA_META_PATH = "data/sutta_meta.json";
+const SELECTED_SUTTA_KEY = "suttalog5:selected_sutta";
 const WORDS_PER_PAGE = 4;
 const QUIZ_COUNT = 10;
 const STORAGE_KEY_PREFIX = "suttalog5:wrong:";
-const MEMO_PREFIX = "suttalog5:memo:";
-const MEMO_INDEX_KEY = "suttalog5:memo_index";
+const MEMO_BASE_PREFIX = "suttalog5:memo:";
+function memoPrefix() {
+  return MEMO_BASE_PREFIX + (state.suttaId || "sn1.8") + ":";
+}
+function memoIndexKey() {
+  return "suttalog5:memo_index:" + (state.suttaId || "sn1.8");
+}
 const MEMO_REPO = "ReachToWisdom/SuttaLog5";
 const SETTINGS_KEY = "suttalog5:settings";
 const WRONG_COUNT_KEY = "suttalog5:wrong_count";
 const EXPOSURE_KEY = "suttalog5:exposure";
 const VISITS_KEY = "suttalog5:visits";
-const LAST_PAGE_KEY = "suttalog5:last_page";
+const LAST_PAGE_BASE = "suttalog5:last_page";
+function lastPageKey() {
+  return LAST_PAGE_BASE + ":" + (state.suttaId || "sn1.8");
+}
 const STUDY_DAYS_KEY = "suttalog5:study_days";
 const DEFAULT_SETTINGS = { lotusMax: 5, wordLimit: 3, grammarLimit: 0 };
 const MEMO_IMAGE_MAX_WIDTH = 800;
@@ -36,12 +45,104 @@ let _githubMemosCache = null;
 
 try { localStorage.removeItem("suttalog5:gh_pat"); } catch {}
 
-async function init() {
+async function loadSuttaMeta() {
   try {
-    state.sutta = await fetch(SUTTA_PATH).then(r => {
-      if (!r.ok) throw new Error("fetch failed: " + r.status);
+    const meta = await fetch(SUTTA_META_PATH).then(r => {
+      if (!r.ok) throw new Error("meta fetch " + r.status);
       return r.json();
     });
+    return meta;
+  } catch (e) {
+    console.error("meta load failed", e);
+    return null;
+  }
+}
+
+async function loadSuttaById(id) {
+  const meta = state.meta;
+  const entry = (meta && meta.suttas || []).find(s => s.id === id);
+  if (!entry) throw new Error("Unknown sutta id: " + id);
+  const sutta = await fetch(entry.json).then(r => {
+    if (!r.ok) throw new Error("sutta fetch " + r.status);
+    return r.json();
+  });
+  return { sutta, entry };
+}
+
+async function switchSutta(id) {
+  try {
+    const { sutta, entry } = await loadSuttaById(id);
+    state.sutta = sutta;
+    state.suttaId = id;
+    state.suttaEntry = entry;
+    localStorage.setItem(SELECTED_SUTTA_KEY, id);
+    state.glossary = buildGlobalGlossary(sutta);
+    state.pages = buildPages(sutta);
+    state.pageIdx = 0;
+    render();
+    updateMemoFab();
+  } catch (e) {
+    alert("경전 로드 실패: " + e.message);
+  }
+}
+
+function migrateLegacyStorage() {
+  try {
+    const flag = "suttalog5:migrated_v2";
+    if (localStorage.getItem(flag)) return;
+    // last_page (global) -> last_page:sn1.8
+    const oldLast = localStorage.getItem("suttalog5:last_page");
+    if (oldLast && !localStorage.getItem("suttalog5:last_page:sn1.8")) {
+      localStorage.setItem("suttalog5:last_page:sn1.8", oldLast);
+      localStorage.removeItem("suttalog5:last_page");
+    }
+    // memo_index (global) -> memo_index:sn1.8
+    const oldIdx = localStorage.getItem("suttalog5:memo_index");
+    if (oldIdx && !localStorage.getItem("suttalog5:memo_index:sn1.8")) {
+      localStorage.setItem("suttalog5:memo_index:sn1.8", oldIdx);
+      localStorage.removeItem("suttalog5:memo_index");
+    }
+    // each memo: suttalog5:memo:<pageId> -> suttalog5:memo:sn1.8:<pageId>
+    const toMigrate = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (!k) continue;
+      if (k.startsWith("suttalog5:memo:") && !k.startsWith("suttalog5:memo:sn1.8:") && !k.startsWith("suttalog5:memo_index")) {
+        const sutta_already_scoped = /^suttalog5:memo:[a-z0-9.]+:/.test(k);
+        if (!sutta_already_scoped) toMigrate.push(k);
+      }
+    }
+    for (const k of toMigrate) {
+      const pageId = k.slice("suttalog5:memo:".length);
+      const v = localStorage.getItem(k);
+      if (v) {
+        localStorage.setItem("suttalog5:memo:sn1.8:" + pageId, v);
+        localStorage.removeItem(k);
+      }
+    }
+    localStorage.setItem(flag, "1");
+  } catch (e) {
+    console.error("migration failed", e);
+  }
+}
+
+async function init() {
+  migrateLegacyStorage();
+  state.meta = await loadSuttaMeta();
+  if (!state.meta || !state.meta.suttas || state.meta.suttas.length === 0) {
+    document.getElementById("page").innerHTML =
+      '<div style="padding:2rem;color:#c33;">경전 목록 로드 실패</div>';
+    return;
+  }
+  let selectedId = localStorage.getItem(SELECTED_SUTTA_KEY);
+  if (!selectedId || !state.meta.suttas.find(s => s.id === selectedId)) {
+    selectedId = state.meta.suttas[0].id;
+  }
+  try {
+    const { sutta, entry } = await loadSuttaById(selectedId);
+    state.sutta = sutta;
+    state.suttaId = selectedId;
+    state.suttaEntry = entry;
   } catch (err) {
     document.getElementById("page").innerHTML =
       '<div style="padding:2rem;color:#c33;">데이터 로드 실패: ' + err.message + '</div>';
@@ -53,7 +154,7 @@ async function init() {
   if (fromHash !== null) {
     state.pageIdx = fromHash;
   } else {
-    const lastId = localStorage.getItem(LAST_PAGE_KEY);
+    const lastId = localStorage.getItem(lastPageKey());
     if (lastId) {
       for (let i = 0; i < state.pages.length; i++) {
         if (computePageId(state.pages[i], i) === lastId) {
@@ -452,12 +553,12 @@ function removeWrongTerm(term) {
 
 function loadMemoIndex() {
   try {
-    const raw = localStorage.getItem(MEMO_INDEX_KEY);
+    const raw = localStorage.getItem(memoIndexKey());
     if (!raw) return new Set();
     return new Set(JSON.parse(raw));
   } catch { return new Set(); }
 }
-function saveMemoIndex(set) { localStorage.setItem(MEMO_INDEX_KEY, JSON.stringify([...set])); }
+function saveMemoIndex(set) { localStorage.setItem(memoIndexKey(), JSON.stringify([...set])); }
 function pageHasMemo(pageId) { return loadMemoIndex().has(pageId); }
 function markPageMemo(pageId, has) {
   const s = loadMemoIndex();
@@ -554,16 +655,16 @@ function recordStudyToday() {
 function resetStudyDays() { localStorage.removeItem(STUDY_DAYS_KEY); }
 
 function resetLastPage() {
-  localStorage.removeItem(LAST_PAGE_KEY);
+  localStorage.removeItem(lastPageKey());
   state.pageIdx = 0;
 }
 
 function deleteAllLocalMemos() {
   const idx = loadMemoIndex();
   for (const pageId of idx) {
-    localStorage.removeItem(MEMO_PREFIX + pageId);
+    localStorage.removeItem(memoPrefix() + pageId);
   }
-  localStorage.removeItem(MEMO_INDEX_KEY);
+  localStorage.removeItem(memoIndexKey());
 }
 
 function resetAllSuttalog5() {
@@ -598,7 +699,7 @@ function pageSnapshot() {
 }
 
 function getMemo(pageId) {
-  const raw = localStorage.getItem(MEMO_PREFIX + pageId);
+  const raw = localStorage.getItem(memoPrefix() + pageId);
   if (!raw) return null;
   try { return JSON.parse(raw); } catch { return null; }
 }
@@ -611,12 +712,12 @@ function saveMemo(pageId, text, images) {
     status: "active",
     updated_at: new Date().toISOString(),
   };
-  localStorage.setItem(MEMO_PREFIX + pageId, JSON.stringify(memo));
+  localStorage.setItem(memoPrefix() + pageId, JSON.stringify(memo));
   markPageMemo(pageId, !!text || memo.images.length > 0);
   return memo;
 }
 function deleteMemo(pageId) {
-  localStorage.removeItem(MEMO_PREFIX + pageId);
+  localStorage.removeItem(memoPrefix() + pageId);
   markPageMemo(pageId, false);
 }
 function listAllMemos() {
@@ -1252,7 +1353,28 @@ function openTOC() {
   sheet.appendChild(close);
   sheet.appendChild(el("div", "dict-term", state.sutta.title.ko));
 
-  const lastId = localStorage.getItem(LAST_PAGE_KEY);
+  // Sutta list: all available suttas, click to switch
+  if (state.meta && state.meta.suttas && state.meta.suttas.length > 1) {
+    sheet.appendChild(el("div", "dict-section-label", "경전 선택"));
+    const slist = el("div", "sutta-list");
+    for (const s of state.meta.suttas) {
+      const isCur = s.id === state.suttaId;
+      const btn = el("button", "sutta-item" + (isCur ? " current" : ""), "");
+      btn.appendChild(el("span", "sutta-item-id", s.ref || s.id));
+      btn.appendChild(el("span", "sutta-item-ko", s.ko));
+      if (s.pali) btn.appendChild(el("span", "sutta-item-pali", s.pali));
+      if (!isCur) {
+        btn.addEventListener("click", async () => {
+          closeTOC();
+          await switchSutta(s.id);
+        });
+      }
+      slist.appendChild(btn);
+    }
+    sheet.appendChild(slist);
+  }
+
+  const lastId = localStorage.getItem(lastPageKey());
   if (lastId && lastId !== currentPageId()) {
     const resumeBtn = el("button", "btn-primary", `📖 이어 학습하기 (${lastId})`);
     resumeBtn.addEventListener("click", () => {
@@ -1578,7 +1700,7 @@ function renderCover(card) {
   card.appendChild(stats);
 
   const cta = el("button", "cover-cta");
-  const lastId = localStorage.getItem(LAST_PAGE_KEY);
+  const lastId = localStorage.getItem(lastPageKey());
   if (lastId && lastId !== "cover") {
     cta.textContent = "이어 학습하기";
     cta.addEventListener("click", () => navigateToPageId(lastId));
@@ -1908,7 +2030,7 @@ function render() {
   syncHash();
   updateMemoFab();
   updateLotusRow();
-  localStorage.setItem(LAST_PAGE_KEY, currentPageId());
+  localStorage.setItem(lastPageKey(), currentPageId());
   recordStudyToday();
 }
 

@@ -2032,3 +2032,43 @@ button, .badge, .verse-header-num, .word-grammar-chip,
 .word-extra-quote {
   font-style: italic;
 }
+
+
+/* Sutta switcher list in TOC */
+.sutta-list {
+  display: flex; flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 0.6rem;
+}
+.sutta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  text-align: left;
+  background: #fbfaf6;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.55rem 0.75rem;
+  font: inherit;
+  cursor: pointer;
+}
+.sutta-item.current {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+.sutta-item-id {
+  font-size: 0.72em;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+}
+.sutta-item-ko {
+  font-size: 0.98em;
+  font-weight: 600;
+  color: var(--text);
+}
+.sutta-item-pali {
+  font-size: 0.82em;
+  font-style: italic;
+  color: var(--muted);
+}
