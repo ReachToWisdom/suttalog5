@@ -93,7 +93,11 @@
     {
       "n": 5,
       "pali": [
-        "Surā-meraya-majja-pamādaṭṭhānā veramaṇī sikkhāpadaṃ samādiyāmi"
+        "Surā-meraya-majja-pamādaṭṭhānā veramaṇī sikkhāpadaṃ samādiyāmi",
+        "surā-meraya-majja-pamādaṭṭhānā : surā ‘증류주’ + meraya ‘과실주’ + majja ‘술, 취하게 하는 것·열중하는 것’ + pamādaṭṭhānā(pamāda ‘방일’ + (ṭ) ṭhāna ‘장소·원인’의 abl.) = ‘술이나, 마약 등, 취하게 하는 것, 방일의 원인이 되는 것으로부터’",
+        "1) Buddha Vandanā 붓다 예배(Buddha guṇa 붓다의 아홉 덕목)",
+        "Iti pi so Bhagavā Arahaṃ Sammā-sambuddho Vijjā-caraṇa Sampanno Sugato Lokavidū Anuttaro Purisa-damma-sārathi Satthā deva-manussānaṃ Buddho Bhagavā ti.",
+        "Buddhaṃ jīvita pariyantaṃ saraṇaṃ gacchāmi."
       ],
       "translations": {},
       "translation_sources": {},
@@ -108,32 +112,15 @@
           "gloss": "~도, 또한"
         },
         {
-          "term": "yo",
-          "gloss": "어느 것. ‘ya’의 남성형 단수)"
-        },
-        {
           "term": "so",
           "gloss": "그는. (‘sa’, 대명사)"
+        },
+        {
+          "term": "yo",
+          "gloss": "어느 것. ‘ya’의 남성형 단수)"
         }
       ],
-      "extra": [
-        "surā-meraya-majja-pamādaṭṭhānā : surā ‘증류주’ + meraya ‘과실주’ + majja ‘술, 취하게 하는 것·열중하는 것’ + pamādaṭṭhānā(pamāda ‘방일’ + (ṭ) ṭhāna ‘장소·원인’의 abl.) = ‘술이나, 마약 등, 취하게 하는 것, 방일의 원인이 되는 것으로부터’",
-        "번역",
-        "1. 나는 ‘생명을 죽이는 것으로부터 멀어지겠다.’라는 계를 받아 지키겠다.",
-        "2. 나는 ‘주어지지 않은 것을 취하는 것으로부터 멀어지겠다.’라는 계를 받아 지키겠다.",
-        "3. 나는 ‘잘못된 성행위로부터 멀어지겠다.’라는 계를 받아 지키겠다.",
-        "4. 나는 ‘속여서 말하는 것으로부터 멀어지겠다.’라는 계를 받아 지키겠다.",
-        "5. 나는 ‘취하게 하는, 술·마약 등, 방일의 원인이 되는 것으로부터 멀어지겠다.’라는 계를 받아 지키겠다.",
-        "의역",
-        "1. 모든 생명 해치지 않는 계를 지키겠습니다.",
-        "2. 주지 않는 물건 갖지 않는 계를 지키겠습니다.",
-        "3. 잘못된 성적인 행위 하지 않는 계를 지키겠습니다.",
-        "4. 거짓되고 사나운 말 하지 않는 계를 지키겠습니다.",
-        "5. 정신을 어지럽히는 원인이 되는 술이나 약물들을 사용하지 않는 계를 지키겠습니다.",
-        "1) Buddha Vandanā 붓다 예배(Buddha guṇa 붓다의 아홉 덕목)",
-        "Iti pi so Bhagavā Arahaṃ Sammā-sambuddho Vijjā-caraṇa Sampanno Sugato Lokavidū Anuttaro Purisa-damma-sārathi Satthā deva-manussānaṃ Buddho Bhagavā ti.",
-        "Buddhaṃ jīvita pariyantaṃ saraṇaṃ gacchāmi."
-      ]
+      "extra": []
     },
     {
       "n": 1,
@@ -188,9 +175,7 @@
       "translation_sources": {},
       "translation_notes": {},
       "words": [],
-      "extra": [
-        "부처님이 선서로 불리는 것은 도와 과의 과정이 좋으니까(sobhaṇa-gamana), 훌륭하고 좋은 상태에 도달했기 때문에(sundaraṃṭhānaṃ gatattā), 올바르게 도달했기 때문에(sammāgatattā), 올바르고 진실된 말을 말하기 때문(sammāgadattā)입니다."
-      ]
+      "extra": []
     },
     {
       "n": 6,
@@ -439,20 +424,6 @@
         "aṭṭha : ‘여덟’",
         "purisa-puggalā : purisa-puggala ‘사람’의 pl. nom.",
         "esa : etad 이것이"
-      ],
-      "translations": {},
-      "translation_sources": {},
-      "translation_notes": {},
-      "words": [],
-      "extra": [
-        "5. āhuṇeyyo : ā-hu ‘공양하다’의 grd. (미래 수동분사)의 nom. ‘덕이 높은 분으로 멀리서 가져온 귀한 공양물을 받기에 적당한 사람’",
-        "6. pāhuṇeyyo : (pāhuna ‘손님’) ‘손님으로서 (환영·접대받기)에 적당하다’"
-      ]
-    },
-    {
-      "n": 7,
-      "pali": [
-        "dakkhiṇeyyo : ‘공덕을 믿고 공양올리는 것(을 받기)에 적당하다’"
       ],
       "translations": {},
       "translation_sources": {},

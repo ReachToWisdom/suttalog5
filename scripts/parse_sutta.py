@@ -31,7 +31,7 @@ TRANSLATOR_ABBR = {
     "담": "담마간다 스님",
 }
 TR_RE = re.compile(r"^\(([^)]+)\)\s*(.*)")
-VERSE_RE = re.compile(r"^(\d+)\.\s*(.*)")
+VERSE_RE = re.compile(r"^\s*(\d+)\.\s*(.*)")
 WORD_RE = re.compile(r"^([a-zA-ZāīūṃṅñṭḍṇḷĀĪŪṂṄÑṬḌṆḶōōÑà-ſ]+)\s*[:=]\s*(.*)")
 
 
@@ -49,7 +49,10 @@ def is_pali_continuation(line):
         return False
     if WORD_RE.match(line):
         return False
-    if line.lstrip().startswith("["):
+    # Reject only annotation blocks like "[주석" — generic brackets like
+    # "[6차 결집본]" prefix legit Pali lines, so don't blanket-reject "[".
+    lstr = line.lstrip()
+    if lstr.startswith("[주석") or lstr.startswith("[주석:"):
         return False
     if line.lstrip().startswith("#"):
         return False
@@ -130,13 +133,27 @@ def parse_sutta(text):
         if looks_like_pali(first_pali_candidate):
             anchors.append((i, m.group(1), first_pali_candidate))
             continue
-        # else peek next non-empty line
-        for j in range(i + 1, min(i + 3, len(lines))):
+        # Korean-rich content on the anchor line: section header like
+        # "2. 느낌의 관찰" — skip; a real Pali-anchored verse later
+        # will register its own anchor.
+        kor_chars = sum(1 for c in first_pali_candidate if 0xAC00 <= ord(c) <= 0xD7A3)
+        if kor_chars > 0:
+            continue
+        # Empty (e.g. `261. `) — peek next non-empty line; if Pali, register
+        # the anchor with an empty first_pali so parse_verse can collect
+        # the Pali from the continuation.
+        for j in range(i + 1, min(i + 4, len(lines))):
             nxt = lines[j].strip()
             if not nxt: continue
             if looks_like_pali(nxt):
-                anchors.append((i, m.group(1), first_pali_candidate))
+                anchors.append((i, m.group(1), ""))
             break
+
+    # Fallback: no Pali-anchored verses found. Treat the entire body as
+    # a single verse so the sutta still loads.
+    if not anchors:
+        start = 2 if len(lines) > 2 else 0  # skip title + background
+        anchors = [(start, "1", "")]
 
     for idx, (start, num, first_pali) in enumerate(anchors):
         end = anchors[idx + 1][0] if idx + 1 < len(anchors) else len(lines)
@@ -202,14 +219,18 @@ def parse_verse(num, block, first_pali):
                     verse["translations"][translator] += "\n" + "\n".join(continued_lines)
                 continue
 
-        # 빠알리 후속 (state=pali일 때만)
+        # 빠알리 후속: state==pali일 때 Pali 줄은 append. 비 Pali 줄에서
+        # WORD_RE가 발화하면 단어 섹션으로 전환. 그 외(섹션 헤더 등)는 skip.
         if state == "pali":
             if is_pali_continuation(line):
                 verse["pali"].append(stripped)
                 i += 1
                 continue
+            if WORD_RE.match(line) and not is_indented(line):
+                state = "words"
             else:
-                state = "translations"  # 빠알리 종료 신호
+                i += 1
+                continue
 
         # 단어 분해
         wm = WORD_RE.match(line)
