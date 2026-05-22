@@ -84,8 +84,11 @@ mudu : (남성 단수 주격) 부드러운
 [주석: mudūti gahaṭṭhehi dūtagamanapahiṇagamanādīsu niyujjamāno tattha mudubhāvaṃ akatvā thaddho hutvā vattapaṭipattiyaṃ sakalabrahmacariye ca mudu assa suparikammakatasuvaṇṇaṃ viya tattha tattha viniyogakkhamo. atha vā mudūti abhākuṭiko uttānamukho sukhasambhāso paṭisanthāravutti sutitthaṃ viya sukhāvagāho assa. (<숫따니빠따> 주석)
 (번역) ‘부드럽다’란 재가자들이 [부탁하는] 전령이나 심부름 일을 잘 받아들이는 [그러한 종류의] 부드러운 상태를 행하지 않고서 딱딱하게 되어서 [출가자의] 의무와 도닦음이라는 모든 청정범행을 행하기에 부드러워야 한다[는 뜻이다]. 잘 제련된 황금처럼 이곳 저곳에 [출가자로서] 수행하기에 적합한 상태가 된다[는 뜻이다.] 또는 ‘부드럽다’란 얼굴을 찌푸리지 않고 밝은 표정과 편안한 말로 [다른 사람을] 친절하게 맞이하는 행위다. 마치 또는 잘 마련된 항구에 [배들이] 쉽게 들어감과 같다[좋은 목욕터에 [사람들이] 행복하게 들어감과 같다].
 # ogāhati : plunges or enters into, absorbs in
+(번역) ogāhati: 가라앉다, 들어가다, 빠져들다, 흡수되다
 mudūti vattapaṭipattiyaṃ sakale ca brahmacariye mudū, suparikammakatasuvaṇṇaṃ viya viniyogakkhamā. mudūti vā abhākuṭikā uttānamukhā pupphitamukhena paṭisanthāravuttino, sutitthaṃ viya sukhāvahāti vuttaṃ hoti. (<테라가타>, <테리가타> 주석)
+(번역) ‘부드럽다’란 의무 수행과 모든 청정범행에 부드러운 상태로 행해야 한다는 뜻이다 — 잘 제련된 황금처럼 어디에든 적용할 수 있는 [상태]를 가리킨다. 또는 ‘부드럽다’란 얼굴을 찌푸리지 않고 밝은 표정과 환한 웃음으로 다른 사람을 친절히 맞이하는 행위다 — 잘 마련된 항구처럼 [안온함을] 가져온다고 말해진다.
 # āvahati : brings; carries along; carries down; transfers
+(번역) āvahati: 가져오다, 운반하다, 전달하다
 “하지만 신도들의 존경을 받기 위해 일부러 그들이 바라는 대로 말하거나, 일을 대신해주거나, 선물을 주는 것과 같은 부드러운 행위를 해서는 안 됩니다. 율장과 어긋나지 않는 영역에서 부드럽게 대하고 말해야 합니다. (...) 또한 몸과 말이 부드러운 이는 얼굴을 찡그리지 않고 밝은 표정과 듣기에 편안한 말로 다른 이를 대합니다. 마치 잘 마련된 항구에 배들이 안전하고 쉽게 정박할 수 있는 것처럼 다른 사람들이 편안하게 기댈 수 있습니다. 이렇게 부드러운 이는 이미 자애의 성품이 깃들어 있기 때문에 자애수행을 쉽게 실천할 수 있습니다.” - <자애> 中, 담마간다 스님 편역
 anatimānī : (atimānī의 부정형/ 남성 단수 주격) 거만하지 않은, 교만하지 않은
 # atimāna + in = 거만을 가진
@@ -459,6 +462,7 @@ retīti : (puna + r(연성 삽입) + eti + iti) ‘~로 다시 간다’라고
 [주석] na hi jātu gabbhaseyyaṃ puna reti ekaṃseneva puna gabbhaseyyaṃ na eti. suddhāvāsesu nibbattitvā tattheva arahattaṃ pāpuṇitvā parinibbātīti.
 (번역) ‘다시는 모태에 들지 않는다’란 절대로 다시는 모태에 들지 않는다[라는 뜻이다]. [아나함은] 정거천에 태어나서 거기서 아라한을 성취하고 반열반에 든다.
 mettasuttaṃ niṭṭhitaṃ.
+(번역) 자애경(mettasuttaṃ)이 끝났다.
 metta : 자애
 suttaṃ : (중성 단수 주격) 경(經)
 niṭṭhitaṃ : (niṭṭhāti의 과거분사/ 중성 단수 주격) 완성된, 끝난, [끝났다]

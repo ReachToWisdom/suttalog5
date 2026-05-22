@@ -208,8 +208,11 @@ def parse_verse(num, block, first_pali):
                     break
                 if VERSE_RE.match(nxt):
                     break
-                if TR_RE.match(nxt):
-                    break
+                trm = TR_RE.match(nxt)
+                if trm:
+                    label = trm.group(1).strip()
+                    if label in TRANSLATORS or label in TRANSLATOR_ABBR:
+                        break
                 extras.append(nxt.rstrip())
                 i += 1
             if extras:

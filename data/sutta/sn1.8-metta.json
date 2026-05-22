@@ -39,7 +39,8 @@
           "term": "attha",
           "gloss": "의미, 이익, 목표",
           "extras": [
-            "[주석: atthoti paṭipadā, yaṃ vā kiñci attano hitaṃ, taṃ sabbaṃ araṇīyato atthoti vuccati."
+            "[주석: atthoti paṭipadā, yaṃ vā kiñci attano hitaṃ, taṃ sabbaṃ araṇīyato atthoti vuccati.",
+            "(번역) 이익이란 도닦음(계·정·혜, 8정도)이다. 또는 자신에게 이로움이 되는 무엇이든, 그 모두를 ‘추구해야 한다’는 뜻에서 이익이라고 부른다.]"
           ]
         },
         {
@@ -54,14 +55,17 @@
           "term": "yaṃ",
           "gloss": "(관계대명사/ 중성 단수 주격) 어떤 ~은, 어떤 [행해야 할] 것이",
           "extras": [
-            "[주석: yanti aniyamitapaccattaṃ"
+            "[주석: yanti aniyamitapaccattaṃ",
+            "(번역) yaṃ은 관계대명사 주격이다.]",
+            "[주석: yantaṃ karaṇīyanti = 어떤 그 해야 할 일]"
           ]
         },
         {
           "term": "taṃ",
           "gloss": "(지시대명사/ 중성 단수 주격/목적격) 그것은, 그 ~를",
           "extras": [
-            "[주석: tanti niyamitaupayogaṃ. ubhayampi vā yaṃ tanti paccattavacanaṃ."
+            "[주석: tanti niyamitaupayogaṃ. ubhayampi vā yaṃ tanti paccattavacanaṃ.",
+            "(번역) taṃ은 지시대명사 목적격이다 또는 yaṃ과 taṃ 둘 다 주격이다.]"
           ]
         },
         {
@@ -73,7 +77,8 @@
           "gloss": "(중성 단수 목적격) 경지를",
           "extras": [
             "santaṃ padaṃ : (중성 단수 목적격) 고요한 경지를, 평안한 경지를",
-            "[주석: tattha lakkhaṇato santaṃ, pattabbato padaṃ, nibbānassetaṃ adhivacanaṃ."
+            "[주석: tattha lakkhaṇato santaṃ, pattabbato padaṃ, nibbānassetaṃ adhivacanaṃ.",
+            "(번역) 그 특징 때문에 ‘고요한’이라고 한다. 성취해야 하기에 ‘경지’라고 한다. 이것은(etaṃ) 열반의(nibbānassa) 명칭(adhivacanaṃ)이다.]"
           ]
         },
         {
@@ -83,7 +88,13 @@
             "[주석: abhisameccāti abhisamāgantvā(이해하고서, 도달하고서)]",
             "# 주석서에서는 abhisamecca를 절대분사 형태로 보지만, 의미로는 열반을 아직 성취하지 않은 상태로 보고 있다. 이를 위해 두 가지 설명을 제시한다.",
             "1) 세간적인 지혜 정도로 ‘열반을 [고요한 상태라고] 이해하고서’로 해석하는 경우",
-            "“santaṃ padaṃ abhisameccāti anussavādivasena lokiyapaññāya nibbānapadaṃ “santan”ti ñatvā taṃ adhigantukāmena”"
+            "“santaṃ padaṃ abhisameccāti anussavādivasena lokiyapaññāya nibbānapadaṃ “santan”ti ñatvā taṃ adhigantukāmena”",
+            "(번역) ‘고요한 경지를 이해하고서’라는 이것은 구전 등의 세간적 지혜에 의해, 열반이라는 경지를 ‘고요하다’라고 알고서 그것을 성취하고자 원하는 사람에 의해서[라는 뜻이다.]",
+            "2) 의미가 생략된 미완성 문장으로 해석하는 경우 (열반을 깨닫고서 [머물기를 바라는 사람이])",
+            "santaṃ nibbānapadaṃ paṭivedhavasena abhisamecca viharitukāmena yaṃ karaṇīyanti. ettha ca yanti imassa gāthāpadassa ādito vuttameva karaṇīyanti adhikārato anuvattati, taṃ santaṃ padaṃ abhisameccāti. ayaṃ pana yasmā sāvasesapāṭho attho, tasmā viharitukāmenāti vuttanti veditabbaṃ.",
+            "(번역) ‘고요한 열반의 경지를 꿰뚫어 체험하고서 머물기를 바라는 사람이 해야 하는 어떤 것이 있다’[라는 뜻이다]. 그리고 여기서 ‘yaṃ(어떤 것)’은 이 게송의 시작부터 언급된 karaṇīyaṃ(해야 할 일)이 맥락에 따라 계속 적용된다. ‘taṃ santaṃ padaṃ abhisameccā’(그 고요한 경지를 이해하고서)라는 부분은 의미가 완성되지 않은 문장이기 때문에, ‘머물기를 바라는 [사람]에 의해’라고 설해졌다고 [생략된 의미를] 이해해야 한다.",
+            "- 참고: <초보수행자의 필수적 실천조항에 대한 연구>, 이병재",
+            "# 전재성 박사님 의견 : (abhisamecca = 부정사 abhisametave) 체험하기 위해, 깨닫기 위해, 완전히 이해하기 위해"
           ]
         },
         {
@@ -118,7 +129,23 @@
           "term": "suvaco",
           "gloss": "충고를 잘 받아들이는, 타이르기 쉬운, 가르치기 쉬운, 유순한, 순종적인",
           "extras": [
-            "[주석: sukhaṃ vaco asminti suvaco (<자애경> 주석)"
+            "[주석: sukhaṃ vaco asminti suvaco (<자애경> 주석)",
+            "(번역) 1. 여기에서[=그에게] 말이 기분좋게 있다. => 이 사람이[=그가] 충고를 기분좋게 받아들인다.",
+            "      2. 여기에서[=그에게] 말이 쉽게 있다. => 이 사람에게[=그에게] 충고를 하기가 쉽다.",
+            "(빅쿠 보디 스님 번역) Amenable to advice(충고를 잘 받아들이는): one for whom a word of advice is pleasant.",
+            "subbaco ca assa. yo hi puggalo “idaṃ na kātabban”ti vutto “kiṃ te diṭṭhaṃ, kiṃ te sutaṃ, ko me hutvā vadasi, kiṃ upajjhāyo ācariyo sandiṭṭho sambhatto vā”ti vadati. (...) yo pana ovadiyamāno “sādhu, bhante, suṭṭhu vuttaṃ, attano vajjaṃ nāma duddasaṃ hoti, punapi maṃ evarūpaṃ disvā vadeyyātha anukampaṃ upādāya, cirassaṃ me tumhākaṃ santikā ovādo laddho”ti vadati, yathānusiṭṭhañca paṭipajjati, so visesādhigamassa avidūre hoti. tasmā evaṃ parassa vacanaṃ sampaṭicchitvā karonto subbaco ca assa. (<자애경> 주석)",
+            "(번역) ‘충고를 잘 받아들여야 한다’. [예를 들어] 어떤 사람이 “이것은 하지 말라”라는 말을 들었을 때, “그대가 무엇을 보았는가? 그대가 무엇을 들었는가? [그대가] 나에게 누구이기에 [그렇게] 말하는가, [그대가] 무슨 [나의] 계사인가 스승인가 친구인가 도반인가?”라고 말한다. (...) 그러나 어떤 사람은 훈계받았을 때, “훌륭합니다, 존자시여. 좋은 말씀이십니다. 자신의 허물은 보기 어렵다고 합니다. 제가 또 다시 이런 행동을 하는 모습을 보시면, 연민의 마음으로 말씀해주십시오. 오랫동안 제가 그대들의 곁에서 훈계를 얻도록 [해주십시오]”라고 말한다. 훈계받은 대로 수행한다. [얻어야 할] 특별한 성취에서 멀어지지 않는다. 그러므로 다른 이의 말을 잘 받아들여 행하는 ‘유순한’(subbaco) 사람이어야 한다.",
+            "(빅쿠 보디 스님 번역) he should be amenable to advice. For if, when told, “This should not be done,” a person says, “What have you seen? What have you heard? Who are you to speak to me? Are you my preceptor, my teacher, my friend, my companion?” (...) But if, when admonished, one says, “Good, Bhante, that was well stated. One’s own faults are hard to see. If you see me doing such a deed again, you should speak to me out of compassion. It has been a long time since I have been admonished by you,” and then acts in accordance with the instructions, that person is not far from achieving distinction. Therefore, one should also be amenable to advice, accepting the advice of others and acting upon it.]",
+            "[주석: suvaco hotī'ti sukhena vattabbo hoti, sukhena anusāsitabbo.",
+            "(번역) ‘유순하다’란 쉽게 말할 수 있고 쉽게 타이를 수 있다는 뜻이다.",
+            "(<합송경>(D33) 주석)]",
+            "[주석: suvacoti subbaco(순응하는, 잘 따르는). (<뻬따왓투 주석서)]",
+            "# Khanti ca sovacassatā, Samanānañ ca dassanaṁ",
+            "“인내와 겸양으로 수행자를 찾아뵘” (<망갈라숫따> 中)",
+            "[주석: padakkhiṇaggāhitāya sukhaṃ vaco asminti suvaco, suvacassa kammaṃ sovacassaṃ, sovacassassa bhāvo sovacassatā.",
+            "(번역) 존경심을 지니고 충고를 기분좋게 받아들인다고 해서 ‘유순한’이다. 유순한 행위이기에 ‘겸양함’이다. 겸양한 상태이기에 ‘겸양’이다.]",
+            "“수와쪼 : 충고해줄 때, 아이디어를 제시할 때, 타이르기 쉬운 이가 되어야 합니다. 고집 세지 않아야 합니다.” - <난다말라비왐사 큰스님 가르침> 中",
+            "“‘suvaco ca assa훈계하기 쉬워야 한다’입니다. 훈계하기 어려운 이는 ‘훈계해 주는 이 사람은 나의 이익과 번영을 바라고 훈계한다’라는 사실을 이해하지 못합니다. 완고한thaddha 마음을 가져서 ‘고집쟁이dubbaca’라고도 불립니다. 다른 이가 좋은 의도로 말해도 들으려 하지 않고 고집을 부립니다. ”누가 보았는가? 누구에게서 들었는가?“라며 받아들이지 않고 반대되는 말을 합니다. ‘내 앞에서 스승 노릇을 하다니’라며 기분 나빠하기도 합니다. 심지어 스승들이 훈계해도 입을 꾹 닫고 받아들이지 않습니다. 훈계를 받아들이지 않기 때문에 잘못을 시정하지 않고 이전에 하던 그대로 적당하지 않은 행위를 계속 행하고 말합니다. 이러한 이들은 자애를 보내기 어려운 것은 말할 필요도 없고 다른 실천을 닦는 것도 매우 어렵습니다. 그래서 도와 과, 열반이라는 특별한 법을 얻는 것과는 거리가 멀다고 주석서에서 설명했습니다.(SnA.i.180)” - <자애> 中, 담마간다 스님 편역"
           ]
         },
         {
@@ -136,7 +163,15 @@
           "term": "mudu",
           "gloss": "(남성 단수 주격) 부드러운",
           "extras": [
-            "[주석: mudūti gahaṭṭhehi dūtagamanapahiṇagamanādīsu niyujjamāno tattha mudubhāvaṃ akatvā thaddho hutvā vattapaṭipattiyaṃ sakalabrahmacariye ca mudu assa suparikammakatasuvaṇṇaṃ viya tattha tattha viniyogakkhamo. atha vā mudūti abhākuṭiko uttānamukho sukhasambhāso paṭisanthāravutti sutitthaṃ viya sukhāvagāho assa. (<숫따니빠따> 주석)"
+            "[주석: mudūti gahaṭṭhehi dūtagamanapahiṇagamanādīsu niyujjamāno tattha mudubhāvaṃ akatvā thaddho hutvā vattapaṭipattiyaṃ sakalabrahmacariye ca mudu assa suparikammakatasuvaṇṇaṃ viya tattha tattha viniyogakkhamo. atha vā mudūti abhākuṭiko uttānamukho sukhasambhāso paṭisanthāravutti sutitthaṃ viya sukhāvagāho assa. (<숫따니빠따> 주석)",
+            "(번역) ‘부드럽다’란 재가자들이 [부탁하는] 전령이나 심부름 일을 잘 받아들이는 [그러한 종류의] 부드러운 상태를 행하지 않고서 딱딱하게 되어서 [출가자의] 의무와 도닦음이라는 모든 청정범행을 행하기에 부드러워야 한다[는 뜻이다]. 잘 제련된 황금처럼 이곳 저곳에 [출가자로서] 수행하기에 적합한 상태가 된다[는 뜻이다.] 또는 ‘부드럽다’란 얼굴을 찌푸리지 않고 밝은 표정과 편안한 말로 [다른 사람을] 친절하게 맞이하는 행위다. 마치 또는 잘 마련된 항구에 [배들이] 쉽게 들어감과 같다[좋은 목욕터에 [사람들이] 행복하게 들어감과 같다].",
+            "# ogāhati : plunges or enters into, absorbs in",
+            "(번역) ogāhati: 가라앉다, 들어가다, 빠져들다, 흡수되다",
+            "mudūti vattapaṭipattiyaṃ sakale ca brahmacariye mudū, suparikammakatasuvaṇṇaṃ viya viniyogakkhamā. mudūti vā abhākuṭikā uttānamukhā pupphitamukhena paṭisanthāravuttino, sutitthaṃ viya sukhāvahāti vuttaṃ hoti. (<테라가타>, <테리가타> 주석)",
+            "(번역) ‘부드럽다’란 의무 수행과 모든 청정범행에 부드러운 상태로 행해야 한다는 뜻이다 — 잘 제련된 황금처럼 어디에든 적용할 수 있는 [상태]를 가리킨다. 또는 ‘부드럽다’란 얼굴을 찌푸리지 않고 밝은 표정과 환한 웃음으로 다른 사람을 친절히 맞이하는 행위다 — 잘 마련된 항구처럼 [안온함을] 가져온다고 말해진다.",
+            "# āvahati : brings; carries along; carries down; transfers",
+            "(번역) āvahati: 가져오다, 운반하다, 전달하다",
+            "“하지만 신도들의 존경을 받기 위해 일부러 그들이 바라는 대로 말하거나, 일을 대신해주거나, 선물을 주는 것과 같은 부드러운 행위를 해서는 안 됩니다. 율장과 어긋나지 않는 영역에서 부드럽게 대하고 말해야 합니다. (...) 또한 몸과 말이 부드러운 이는 얼굴을 찡그리지 않고 밝은 표정과 듣기에 편안한 말로 다른 이를 대합니다. 마치 잘 마련된 항구에 배들이 안전하고 쉽게 정박할 수 있는 것처럼 다른 사람들이 편안하게 기댈 수 있습니다. 이렇게 부드러운 이는 이미 자애의 성품이 깃들어 있기 때문에 자애수행을 쉽게 실천할 수 있습니다.” - <자애> 中, 담마간다 스님 편역"
           ]
         },
         {
@@ -158,40 +193,7 @@
           "gloss": "(중성 단수 주격) 경(經)"
         }
       ],
-      "extra": [
-        "(번역) 이익이란 도닦음(계·정·혜, 8정도)이다. 또는 자신에게 이로움이 되는 무엇이든, 그 모두를 ‘추구해야 한다’는 뜻에서 이익이라고 부른다.]",
-        "(번역) yaṃ은 관계대명사 주격이다.]",
-        "[주석: yantaṃ karaṇīyanti = 어떤 그 해야 할 일]",
-        "(번역) taṃ은 지시대명사 목적격이다 또는 yaṃ과 taṃ 둘 다 주격이다.]",
-        "(번역) 그 특징 때문에 ‘고요한’이라고 한다. 성취해야 하기에 ‘경지’라고 한다. 이것은(etaṃ) 열반의(nibbānassa) 명칭(adhivacanaṃ)이다.]",
-        "(번역) ‘고요한 경지를 이해하고서’라는 이것은 구전 등의 세간적 지혜에 의해, 열반이라는 경지를 ‘고요하다’라고 알고서 그것을 성취하고자 원하는 사람에 의해서[라는 뜻이다.]",
-        "2) 의미가 생략된 미완성 문장으로 해석하는 경우 (열반을 깨닫고서 [머물기를 바라는 사람이])",
-        "santaṃ nibbānapadaṃ paṭivedhavasena abhisamecca viharitukāmena yaṃ karaṇīyanti. ettha ca yanti imassa gāthāpadassa ādito vuttameva karaṇīyanti adhikārato anuvattati, taṃ santaṃ padaṃ abhisameccāti. ayaṃ pana yasmā sāvasesapāṭho attho, tasmā viharitukāmenāti vuttanti veditabbaṃ.",
-        "(번역) ‘고요한 열반의 경지를 꿰뚫어 체험하고서 머물기를 바라는 사람이 해야 하는 어떤 것이 있다’[라는 뜻이다]. 그리고 여기서 ‘yaṃ(어떤 것)’은 이 게송의 시작부터 언급된 karaṇīyaṃ(해야 할 일)이 맥락에 따라 계속 적용된다. ‘taṃ santaṃ padaṃ abhisameccā’(그 고요한 경지를 이해하고서)라는 부분은 의미가 완성되지 않은 문장이기 때문에, ‘머물기를 바라는 [사람]에 의해’라고 설해졌다고 [생략된 의미를] 이해해야 한다.",
-        "- 참고: <초보수행자의 필수적 실천조항에 대한 연구>, 이병재",
-        "# 전재성 박사님 의견 : (abhisamecca = 부정사 abhisametave) 체험하기 위해, 깨닫기 위해, 완전히 이해하기 위해",
-        "(번역) 1. 여기에서[=그에게] 말이 기분좋게 있다. => 이 사람이[=그가] 충고를 기분좋게 받아들인다.",
-        "2. 여기에서[=그에게] 말이 쉽게 있다. => 이 사람에게[=그에게] 충고를 하기가 쉽다.",
-        "(빅쿠 보디 스님 번역) Amenable to advice(충고를 잘 받아들이는): one for whom a word of advice is pleasant.",
-        "subbaco ca assa. yo hi puggalo “idaṃ na kātabban”ti vutto “kiṃ te diṭṭhaṃ, kiṃ te sutaṃ, ko me hutvā vadasi, kiṃ upajjhāyo ācariyo sandiṭṭho sambhatto vā”ti vadati. (...) yo pana ovadiyamāno “sādhu, bhante, suṭṭhu vuttaṃ, attano vajjaṃ nāma duddasaṃ hoti, punapi maṃ evarūpaṃ disvā vadeyyātha anukampaṃ upādāya, cirassaṃ me tumhākaṃ santikā ovādo laddho”ti vadati, yathānusiṭṭhañca paṭipajjati, so visesādhigamassa avidūre hoti. tasmā evaṃ parassa vacanaṃ sampaṭicchitvā karonto subbaco ca assa. (<자애경> 주석)",
-        "(번역) ‘충고를 잘 받아들여야 한다’. [예를 들어] 어떤 사람이 “이것은 하지 말라”라는 말을 들었을 때, “그대가 무엇을 보았는가? 그대가 무엇을 들었는가? [그대가] 나에게 누구이기에 [그렇게] 말하는가, [그대가] 무슨 [나의] 계사인가 스승인가 친구인가 도반인가?”라고 말한다. (...) 그러나 어떤 사람은 훈계받았을 때, “훌륭합니다, 존자시여. 좋은 말씀이십니다. 자신의 허물은 보기 어렵다고 합니다. 제가 또 다시 이런 행동을 하는 모습을 보시면, 연민의 마음으로 말씀해주십시오. 오랫동안 제가 그대들의 곁에서 훈계를 얻도록 [해주십시오]”라고 말한다. 훈계받은 대로 수행한다. [얻어야 할] 특별한 성취에서 멀어지지 않는다. 그러므로 다른 이의 말을 잘 받아들여 행하는 ‘유순한’(subbaco) 사람이어야 한다.",
-        "(빅쿠 보디 스님 번역) he should be amenable to advice. For if, when told, “This should not be done,” a person says, “What have you seen? What have you heard? Who are you to speak to me? Are you my preceptor, my teacher, my friend, my companion?” (...) But if, when admonished, one says, “Good, Bhante, that was well stated. One’s own faults are hard to see. If you see me doing such a deed again, you should speak to me out of compassion. It has been a long time since I have been admonished by you,” and then acts in accordance with the instructions, that person is not far from achieving distinction. Therefore, one should also be amenable to advice, accepting the advice of others and acting upon it.]",
-        "[주석: suvaco hotī'ti sukhena vattabbo hoti, sukhena anusāsitabbo.",
-        "(번역) ‘유순하다’란 쉽게 말할 수 있고 쉽게 타이를 수 있다는 뜻이다.",
-        "(<합송경>(D33) 주석)]",
-        "[주석: suvacoti subbaco(순응하는, 잘 따르는). (<뻬따왓투 주석서)]",
-        "# Khanti ca sovacassatā, Samanānañ ca dassanaṁ",
-        "“인내와 겸양으로 수행자를 찾아뵘” (<망갈라숫따> 中)",
-        "[주석: padakkhiṇaggāhitāya sukhaṃ vaco asminti suvaco, suvacassa kammaṃ sovacassaṃ, sovacassassa bhāvo sovacassatā.",
-        "(번역) 존경심을 지니고 충고를 기분좋게 받아들인다고 해서 ‘유순한’이다. 유순한 행위이기에 ‘겸양함’이다. 겸양한 상태이기에 ‘겸양’이다.]",
-        "“수와쪼 : 충고해줄 때, 아이디어를 제시할 때, 타이르기 쉬운 이가 되어야 합니다. 고집 세지 않아야 합니다.” - <난다말라비왐사 큰스님 가르침> 中",
-        "“‘suvaco ca assa훈계하기 쉬워야 한다’입니다. 훈계하기 어려운 이는 ‘훈계해 주는 이 사람은 나의 이익과 번영을 바라고 훈계한다’라는 사실을 이해하지 못합니다. 완고한thaddha 마음을 가져서 ‘고집쟁이dubbaca’라고도 불립니다. 다른 이가 좋은 의도로 말해도 들으려 하지 않고 고집을 부립니다. ”누가 보았는가? 누구에게서 들었는가?“라며 받아들이지 않고 반대되는 말을 합니다. ‘내 앞에서 스승 노릇을 하다니’라며 기분 나빠하기도 합니다. 심지어 스승들이 훈계해도 입을 꾹 닫고 받아들이지 않습니다. 훈계를 받아들이지 않기 때문에 잘못을 시정하지 않고 이전에 하던 그대로 적당하지 않은 행위를 계속 행하고 말합니다. 이러한 이들은 자애를 보내기 어려운 것은 말할 필요도 없고 다른 실천을 닦는 것도 매우 어렵습니다. 그래서 도와 과, 열반이라는 특별한 법을 얻는 것과는 거리가 멀다고 주석서에서 설명했습니다.(SnA.i.180)” - <자애> 中, 담마간다 스님 편역",
-        "(번역) ‘부드럽다’란 재가자들이 [부탁하는] 전령이나 심부름 일을 잘 받아들이는 [그러한 종류의] 부드러운 상태를 행하지 않고서 딱딱하게 되어서 [출가자의] 의무와 도닦음이라는 모든 청정범행을 행하기에 부드러워야 한다[는 뜻이다]. 잘 제련된 황금처럼 이곳 저곳에 [출가자로서] 수행하기에 적합한 상태가 된다[는 뜻이다.] 또는 ‘부드럽다’란 얼굴을 찌푸리지 않고 밝은 표정과 편안한 말로 [다른 사람을] 친절하게 맞이하는 행위다. 마치 또는 잘 마련된 항구에 [배들이] 쉽게 들어감과 같다[좋은 목욕터에 [사람들이] 행복하게 들어감과 같다].",
-        "# ogāhati : plunges or enters into, absorbs in",
-        "mudūti vattapaṭipattiyaṃ sakale ca brahmacariye mudū, suparikammakatasuvaṇṇaṃ viya viniyogakkhamā. mudūti vā abhākuṭikā uttānamukhā pupphitamukhena paṭisanthāravuttino, sutitthaṃ viya sukhāvahāti vuttaṃ hoti. (<테라가타>, <테리가타> 주석)",
-        "# āvahati : brings; carries along; carries down; transfers",
-        "“하지만 신도들의 존경을 받기 위해 일부러 그들이 바라는 대로 말하거나, 일을 대신해주거나, 선물을 주는 것과 같은 부드러운 행위를 해서는 안 됩니다. 율장과 어긋나지 않는 영역에서 부드럽게 대하고 말해야 합니다. (...) 또한 몸과 말이 부드러운 이는 얼굴을 찡그리지 않고 밝은 표정과 듣기에 편안한 말로 다른 이를 대합니다. 마치 잘 마련된 항구에 배들이 안전하고 쉽게 정박할 수 있는 것처럼 다른 사람들이 편안하게 기댈 수 있습니다. 이렇게 부드러운 이는 이미 자애의 성품이 깃들어 있기 때문에 자애수행을 쉽게 실천할 수 있습니다.” - <자애> 中, 담마간다 스님 편역"
-      ]
+      "extra": []
     },
     {
       "n": 2,
@@ -256,7 +258,10 @@
           "term": "nipako",
           "gloss": "(남성 단수 주격) 현명한, 지혜로운, 지혜가 성숙한",
           "extras": [
-            "[주석: nipakoti viññū vibhāvī paññavā, sīlānurakkhaṇapaññāya cīvarādivicāraṇapaññāya āvāsādisattasappāyaparijānanapaññāya ca samannāgatoti adhippāyo."
+            "[주석: nipakoti viññū vibhāvī paññavā, sīlānurakkhaṇapaññāya cīvarādivicāraṇapaññāya āvāsādisattasappāyaparijānanapaññāya ca samannāgatoti adhippāyo.",
+            "(번역) ‘현명한’이란 ‘아는 자’, ‘판단력이 있는 자’, ‘지혜로운 자’[라는 뜻이다]. 계를 보호하는 지혜, 가사 등을 구할 수 있는 지혜, 거처 등의 일곱 가지 적절함을 아는 지혜를 갖춘 사람을 뜻한다.]",
+            "“<위숫디막가>에서는 ‘nipako’를 ‘이끄는 통찰지pārihārikapaññā’라고 설명했습니다. (Vis.i.3) ‘이끄는 통찰지pārihārikapaññā’란 크고 작은 여러 일이 성취되도록 이끌고 주도하는 지혜입니다. 바른 앎[삼빠잔냐] 네 가지 중에서 이익이 있고 없는 것을 숙고하는 ‘이익 바른 앎sātthaka sampajañña’, 적당하고 적당하지 않은 것을 아는 ‘적당함 바른 앎sappāya sampajañña’이라는 앎과 지혜를 말합니다. 이끄는 통찰지는 세간과 출세간 두 가지 모두에서 매우 유용한 통찰지입니다. 그러한 숙고의 지혜, 통찰지를 갖춰야 한다는 뜻이기도 합니다.",
+            "<자애경> 주석서에서는 계를 보호하는 통찰지, 가사 등을 준비하고 마련하는 통찰지, 일곱 가지 적당한 것을 아는 통찰지라고 설명했습니다.(SnA.i.182) 이러한 것들도 ‘이끄는 통찰지’라고 부르는 숙고의 지혜입니다. (...) 일곱 가지 적당한 것: 1) 적당한 처소, 2) 적당한 탁발마을, 3) 적당한 말, 4) 적당한 스승과 도반, 5) 적당한 음식, 6) 적당한 기후, 7) 적당한 자세입니다. 자신에게 적당한 처소 등을 숙고하고 결정할 수 있는 지혜와 통찰지를 갖춰야 합니다.” - <자애> 中, 담마간다 스님 편역"
           ]
         },
         {
@@ -295,11 +300,7 @@
           "gloss": "탐욕스러운"
         }
       ],
-      "extra": [
-        "(번역) ‘현명한’이란 ‘아는 자’, ‘판단력이 있는 자’, ‘지혜로운 자’[라는 뜻이다]. 계를 보호하는 지혜, 가사 등을 구할 수 있는 지혜, 거처 등의 일곱 가지 적절함을 아는 지혜를 갖춘 사람을 뜻한다.]",
-        "“<위숫디막가>에서는 ‘nipako’를 ‘이끄는 통찰지pārihārikapaññā’라고 설명했습니다. (Vis.i.3) ‘이끄는 통찰지pārihārikapaññā’란 크고 작은 여러 일이 성취되도록 이끌고 주도하는 지혜입니다. 바른 앎[삼빠잔냐] 네 가지 중에서 이익이 있고 없는 것을 숙고하는 ‘이익 바른 앎sātthaka sampajañña’, 적당하고 적당하지 않은 것을 아는 ‘적당함 바른 앎sappāya sampajañña’이라는 앎과 지혜를 말합니다. 이끄는 통찰지는 세간과 출세간 두 가지 모두에서 매우 유용한 통찰지입니다. 그러한 숙고의 지혜, 통찰지를 갖춰야 한다는 뜻이기도 합니다.",
-        "<자애경> 주석서에서는 계를 보호하는 통찰지, 가사 등을 준비하고 마련하는 통찰지, 일곱 가지 적당한 것을 아는 통찰지라고 설명했습니다.(SnA.i.182) 이러한 것들도 ‘이끄는 통찰지’라고 부르는 숙고의 지혜입니다. (...) 일곱 가지 적당한 것: 1) 적당한 처소, 2) 적당한 탁발마을, 3) 적당한 말, 4) 적당한 스승과 도반, 5) 적당한 음식, 6) 적당한 기후, 7) 적당한 자세입니다. 자신에게 적당한 처소 등을 숙고하고 결정할 수 있는 지혜와 통찰지를 갖춰야 합니다.” - <자애> 中, 담마간다 스님 편역"
-      ]
+      "extra": []
     },
     {
       "n": 3,
@@ -404,7 +405,8 @@
           "term": "sukhitattā",
           "gloss": "(sukhita + atta/ 남성 복수 주격) 스스로 행복한, 스스로 기쁜",
           "extras": [
-            "[주석: sukhitattāti sukhitacittā. ettha ca kāyikena sukhena sukhino, mānasena sukhitattā"
+            "[주석: sukhitattāti sukhitacittā. ettha ca kāyikena sukhena sukhino, mānasena sukhitattā",
+            "(번역) ‘스스로 행복한’이란 ‘마음이 행복한’[이라는 뜻이다.] 또한 여기서 몸이 즐겁기에 ‘안락한’(sukhino)이며, 마음이 행복하기에 ‘스스로 행복한’(sukhitattā)이다.]"
           ]
         },
         {
@@ -417,8 +419,7 @@
         }
       ],
       "extra": [
-        "(또한 그는 생각한다) 안전하고 행복한 가운데 모든 중생이 행복한 마음이 되기를",
-        "(번역) ‘스스로 행복한’이란 ‘마음이 행복한’[이라는 뜻이다.] 또한 여기서 몸이 즐겁기에 ‘안락한’(sukhino)이며, 마음이 행복하기에 ‘스스로 행복한’(sukhitattā)이다.]"
+        "(또한 그는 생각한다) 안전하고 행복한 가운데 모든 중생이 행복한 마음이 되기를"
       ]
     },
     {
@@ -451,7 +452,8 @@
           "term": "pāṇa",
           "gloss": "생명, 숨, 숨쉬는 생명",
           "extras": [
-            "[주석: pāṇoti cettha vohārato satto, paramatthato jīvitindriyaṃ."
+            "[주석: pāṇoti cettha vohārato satto, paramatthato jīvitindriyaṃ.",
+            "(번역) ‘생명’이란 여기서 ‘중생’을 뜻한다. 궁극적인 의미로는 ‘생명기능’을 뜻한다. - <범천의 그물 경>(D1) 주석]"
           ]
         },
         {
@@ -469,21 +471,29 @@
           "term": "pāṇabhūtatthi",
           "gloss": "(pāṇa + bhūtā + atthi) [어떠한] 살아있는 존재이든, [어떠한] 생명과 [어떠한] 존재이든",
           "extras": [
-            "[주석] pāṇā eva bhūtā pāṇabhūtā. atha vā pāṇantīti pāṇā. etena assāsapassāsapaṭibaddhe pañcavokārasatte(5온으로 이루어진 중생) gaṇhāti. bhavantīti bhūtā. etena ekavokāracatuvokārasatte gaṇhāti. atthīti santi."
+            "[주석] pāṇā eva bhūtā pāṇabhūtā. atha vā pāṇantīti pāṇā. etena assāsapassāsapaṭibaddhe pañcavokārasatte(5온으로 이루어진 중생) gaṇhāti. bhavantīti bhūtā. etena ekavokāracatuvokārasatte gaṇhāti. atthīti santi.",
+            "(번역) ‘생명들’(=모든 중생)이 바로 ‘존재들’(=모든 중생)이기에 ‘살아있는 존재들’이다. 또는 숨쉰다고 해서 ‘생명(pāṇā)’이다. 이러한 이름으로 들숨날숨을 쉬는 5온으로 이루어진 중생을 취했다. 존재한다고 해서 ‘존재(bhūtā)’이다. 이러한 이름으로 1온으로 이루어진 중생(=무상유정천)과 4온으로 이루어진 중생(=무색계 중생)을 취했다. [여기서] ‘atthi’는 [복수형] ‘santi’이다.",
+            "(빅쿠 보디 스님 번역) Living beings (pāṇā) are existent beings that are living. Or else “living beings” means “those that breathe.” By this, he includes beings with five constituents that are dependent on in-and-out breathing. Beings (bhūtā) are those that have being; by this, he includes beings with one constituent and four constituents. There are: that exist."
           ]
         },
         {
           "term": "tasā",
           "gloss": "(남성 복수 주격) 움직이는, 두려움을 지닌, 갈애를 지닌, 연약한, 아라한이 아닌 존재들[= 범부와 유학 성인들]",
           "extras": [
-            "[주석: tasā, sataṇhānaṃ sabhayānañcetaṃ adhivacanaṃ"
+            "[주석: tasā, sataṇhānaṃ sabhayānañcetaṃ adhivacanaṃ",
+            "(번역) ‘연약한’은 갈애를 지닌, 두려움을 지닌 [존재들을 부르는] 명칭이다.]"
           ]
         },
         {
           "term": "thāvarā",
           "gloss": "(남성 복수 주격) 움직이지 않는, 두려움을 지니지 않은, 갈애를 지니지 않은, 강인한, 아라한",
           "extras": [
-            "[주석: thāvarā, pahīnataṇhābhayānaṃ arahataṃ etaṃ adhivacanaṃ."
+            "[주석: thāvarā, pahīnataṇhābhayānaṃ arahataṃ etaṃ adhivacanaṃ.",
+            "(번역) ‘강인한’은 갈애와 두려움을 제거한 아라한을 [부르는] 명칭이다.]",
+            "“여기에 유의해야 할 다른 해석 한 가지가 있습니다. 이 ‘따사’와 ’타와라’라는 단어는 불교에서만 쓰는 게 아닙니다. 붓다께서 살아계시던 그 당시의 다른 종교인들도 쓰던 단어입니다. 그들에게는 ‘따사’가 생명이 있는 존재를 말합니다. ‘타와라’는 무정물을 의미합니다.",
+            "내가 스리랑카에서 석사 코스를 밟을 때 교수님 한 분이 자애경에 관하여 수업을 해주셨습니다. 그 수업에서 그 교수님은 ‘따사’를 생명 있는 존재, ‘타와라’를 산, 숲, 나무라고 말했습니다. 무정물에게 어떻게 자애를 보냅니까? 나무에게 어떻게 자애를 보냅니까? 이런 해석은 ‘자이나교’의 교리입니다. 자이나교는 지금까지도 인도에 있습니다. 이 자이나 교단은 나무, 숲, 산, 이런 모든 것을 유정물로 봅니다. 불에도 생명이 있다. 물에도 생명이 있다. 불이 장작을 태우면 불이라는 생명 있는 존재가 장작이라는 생명체를 죽이는 것이 됩니다. 불을 끄면 불을 죽인 것이 되어서 살생업을 짓게 됩니다. 물도 마시면 안 됩니다. 물을 마시면 이것도 허물이 됩니다. 그들은 생수를 사용하면 허물을 짓는다고 봅니다. 먼지조차도 목숨이 있다고 봅니다. 이런 해석은 자이나교의 견해입니다. 이것은 불교의 견해와 맞지 않습니다.",
+            "불교의 견해에서 보자면 ‘따사 : 놀라고 두려워하는 중생들’, ‘타와라 : 번뇌를 소멸시켜 매우 고요해진 존재들’, 이렇게 번역할 수 있습니다.”",
+            "- <난다말라비왐사 큰스님 가르침> 中"
           ]
         },
         {
@@ -502,7 +512,12 @@
           "term": "dīghā",
           "gloss": "(남성 복수 주격) 긴, 길이가 긴",
           "extras": [
-            "[주석] dīghāti dīghattabhāvā nāgamacchagodhādayo. anekabyāmasatappamāṇāpi hi mahāsamudde nāgānaṃ attabhāvā anekayojanappamāṇāpi macchagodhādīnaṃ attabhāvā honti."
+            "[주석] dīghāti dīghattabhāvā nāgamacchagodhādayo. anekabyāmasatappamāṇāpi hi mahāsamudde nāgānaṃ attabhāvā anekayojanappamāṇāpi macchagodhādīnaṃ attabhāvā honti.",
+            "(번역) ‘긴’이란 몸이 긴 존재들이다. 나가(용), [큰] 물고기, [큰] 도마뱀 등이다. 바다에 사는 나가(용)들은 몸이 수백 뱌마(수백 미터)에 달한다. 반면 [큰] 물고기나 도마뱀의 몸은 수 요자나 정도이다.",
+            "(빅쿠 보디 스님 번역) long are those with long bodies, such as nāgas, fish, and lizards. For the bodies of the nāgas in the ocean measure many hundreds of fathoms, while the bodies of fish and lizards, and so forth, measure many yojanas",
+            "* byāma: 길이의 단위. 머리에서 발까지 정도, 또는 팔 2개를 뻗은 정도. 약 1.8미터.",
+            "# attabhāvo vuccati sarīraṃ. (<청정도론> 中)",
+            "(번역) ‘자기존재’란 몸을 말한다."
           ]
         },
         {
@@ -517,35 +532,45 @@
           "term": "mahantā",
           "gloss": "(남성 복수 주격) 큰, 크기가 큰",
           "extras": [
-            "[주석] mahantāti mahantattabhāvā jale macchakacchapādayo, thale hatthināgādayo, amanussesu dānavādayo. āha ca — “rāhuggaṃ attabhāvīnan”ti (a. ni. 4.15). tassa hi attabhāvo ubbedhena cattāri yojanasahassāni aṭṭha ca yojanasatāni, bāhū dvādasayojanasataparimāṇā, paññāsayojanaṃ bhamukantaraṃ, tathā aṅgulantarikā, hatthatalāni dve yojanasatānīti."
+            "[주석] mahantāti mahantattabhāvā jale macchakacchapādayo, thale hatthināgādayo, amanussesu dānavādayo. āha ca — “rāhuggaṃ attabhāvīnan”ti (a. ni. 4.15). tassa hi attabhāvo ubbedhena cattāri yojanasahassāni aṭṭha ca yojanasatāni, bāhū dvādasayojanasataparimāṇā, paññāsayojanaṃ bhamukantaraṃ, tathā aṅgulantarikā, hatthatalāni dve yojanasatānīti.",
+            "(번역) ‘큰’이란 몸이 큰 존재들이다. 물속의 [큰] 물고기나 거북이 등이다. 땅의 코끼리 등이다. 비존재들 중에서 거인족 등이다. [부처님께서] 말씀하셨다. “라후가 몸 가진 이들 중 최고이다.[= 몸이 가장 크다]” 그의 몸은 키가 4000 요자나이고 [넓이가] 800 요자나이다. 팔 길이는 1200요자나이다. [두] 눈썹 사이의 거리는 50요자나이다. 손가락에서 손바닥까지의 거리는 200요자나이다.",
+            "(빅쿠 보디 스님 번역) The large are those with large bodies, such as fish and tortoises in water, and elephants and nāgas on land, and the dānava and so forth among spirits. As the Blessed One said: “Rāhu is foremost of those with bodies” (AN II 17,21); for his body is 4,000 yojanas in height and 800 yojanas [wide]; his arm span is 1,200 yojanas, his eyebrows fifty yojanas, and so his fingers, and his palms are 200 yojanas."
           ]
         },
         {
           "term": "majjhimā",
           "gloss": "(남성 복수 주격) 중간인, 크기가 중간인",
           "extras": [
-            "[주석] majjhimāti assagoṇamahiṃsasūkarādīnaṃ attabhāvā."
+            "[주석] majjhimāti assagoṇamahiṃsasūkarādīnaṃ attabhāvā.",
+            "(번역) ‘중간’이란 말이나 황소, 버팔로, 돼지 등의 몸을 말한다.",
+            "(빅쿠 보디 스님 번역) Middling: the bodies of horses, cattle, buffalo, pigs, and so forth."
           ]
         },
         {
           "term": "rassakā",
           "gloss": "(남성 복수 주격) 짧은, 길이가 짧은",
           "extras": [
-            "[주석] rassakāti tāsu tāsu jātīsu vāmanādayo dīghamajjhimehi omakappamāṇā sattā."
+            "[주석] rassakāti tāsu tāsu jātīsu vāmanādayo dīghamajjhimehi omakappamāṇā sattā.",
+            "(번역) ‘짧은’이란 이런저런 생 중에 난쟁이 등, 길거나 중간치인 존재들보다 작은 중생들이다.",
+            "(빅쿠 보디 스님 번역) Short: beings that are smaller than the tall and middling, such as the dwarfs in the various classes."
           ]
         },
         {
           "term": "aṇukā",
           "gloss": "(남성 복수 주격) 미세한, 작은",
           "extras": [
-            "[주석] aṇukāti maṃsacakkhussa agocarā, dibbacakkhuvisayā udakādīsu nibbattā sukhumattabhāvā sattā, ūkādayo vā. apica ye tāsu tāsu jātīsu mahantamajjhimehi thūlamajjhimehi ca omakappamāṇā sattā, te aṇukāti veditabbā."
+            "[주석] aṇukāti maṃsacakkhussa agocarā, dibbacakkhuvisayā udakādīsu nibbattā sukhumattabhāvā sattā, ūkādayo vā. apica ye tāsu tāsu jātīsu mahantamajjhimehi thūlamajjhimehi ca omakappamāṇā sattā, te aṇukāti veditabbā.",
+            "(번역) ‘미세한’이란 육체적인 눈으로 보이지 않아 천안으로만 볼 수 있는 [존재들이다.] [예를 들어] 물속에 태어난 아주 작은 몸의 중생들이다. ‘이’[벌레] 등이나 이러저런 생 중에 크거나 중간치이거나 두툼하거나 중간치인 존재들보다 작은 중생들을 ‘미세한 존재’라고 알아야 한다.",
+            "(빅쿠 보디 스님 번역) Fine (small): those outside the range of the physical eyes; beings with very subtle bodies, such as those born in water, which are perceptible by the divine eye, or lice and so forth. Moreover, those beings in the various classes that are smaller in size than the large and middling and the gross and middling should be understood as fine (small)."
           ]
         },
         {
           "term": "thūlā",
           "gloss": "(남성 복수 주격) 거친, 두툼한, 비대한",
           "extras": [
-            "[주석] thūlāti parimaṇḍalattabhāvā macchakummasippikasambukādayo sattā."
+            "[주석] thūlāti parimaṇḍalattabhāvā macchakummasippikasambukādayo sattā.",
+            "(번역) ‘두툼한’이란 둥근 몸이다. 물고기, 거북이, 굴, 조개류 등의 중생이다.",
+            "(빅쿠 보디 스님 번역) Gross: those beings with round bodies, such as fish, turtles, and oysters and other shellfish, and so forth."
           ]
         },
         {
@@ -553,32 +578,7 @@
           "gloss": "(남성 복수 주격) 미세하거나 거친 [존재들], 미세하거나 두툼한 [존재들]"
         }
       ],
-      "extra": [
-        "(번역) ‘생명’이란 여기서 ‘중생’을 뜻한다. 궁극적인 의미로는 ‘생명기능’을 뜻한다. - <범천의 그물 경>(D1) 주석]",
-        "(번역) ‘생명들’(=모든 중생)이 바로 ‘존재들’(=모든 중생)이기에 ‘살아있는 존재들’이다. 또는 숨쉰다고 해서 ‘생명(pāṇā)’이다. 이러한 이름으로 들숨날숨을 쉬는 5온으로 이루어진 중생을 취했다. 존재한다고 해서 ‘존재(bhūtā)’이다. 이러한 이름으로 1온으로 이루어진 중생(=무상유정천)과 4온으로 이루어진 중생(=무색계 중생)을 취했다. [여기서] ‘atthi’는 [복수형] ‘santi’이다.",
-        "(빅쿠 보디 스님 번역) Living beings (pāṇā) are existent beings that are living. Or else “living beings” means “those that breathe.” By this, he includes beings with five constituents that are dependent on in-and-out breathing. Beings (bhūtā) are those that have being; by this, he includes beings with one constituent and four constituents. There are: that exist.",
-        "(번역) ‘연약한’은 갈애를 지닌, 두려움을 지닌 [존재들을 부르는] 명칭이다.]",
-        "(번역) ‘강인한’은 갈애와 두려움을 제거한 아라한을 [부르는] 명칭이다.]",
-        "“여기에 유의해야 할 다른 해석 한 가지가 있습니다. 이 ‘따사’와 ’타와라’라는 단어는 불교에서만 쓰는 게 아닙니다. 붓다께서 살아계시던 그 당시의 다른 종교인들도 쓰던 단어입니다. 그들에게는 ‘따사’가 생명이 있는 존재를 말합니다. ‘타와라’는 무정물을 의미합니다.",
-        "내가 스리랑카에서 석사 코스를 밟을 때 교수님 한 분이 자애경에 관하여 수업을 해주셨습니다. 그 수업에서 그 교수님은 ‘따사’를 생명 있는 존재, ‘타와라’를 산, 숲, 나무라고 말했습니다. 무정물에게 어떻게 자애를 보냅니까? 나무에게 어떻게 자애를 보냅니까? 이런 해석은 ‘자이나교’의 교리입니다. 자이나교는 지금까지도 인도에 있습니다. 이 자이나 교단은 나무, 숲, 산, 이런 모든 것을 유정물로 봅니다. 불에도 생명이 있다. 물에도 생명이 있다. 불이 장작을 태우면 불이라는 생명 있는 존재가 장작이라는 생명체를 죽이는 것이 됩니다. 불을 끄면 불을 죽인 것이 되어서 살생업을 짓게 됩니다. 물도 마시면 안 됩니다. 물을 마시면 이것도 허물이 됩니다. 그들은 생수를 사용하면 허물을 짓는다고 봅니다. 먼지조차도 목숨이 있다고 봅니다. 이런 해석은 자이나교의 견해입니다. 이것은 불교의 견해와 맞지 않습니다.",
-        "불교의 견해에서 보자면 ‘따사 : 놀라고 두려워하는 중생들’, ‘타와라 : 번뇌를 소멸시켜 매우 고요해진 존재들’, 이렇게 번역할 수 있습니다.”",
-        "- <난다말라비왐사 큰스님 가르침> 中",
-        "(번역) ‘긴’이란 몸이 긴 존재들이다. 나가(용), [큰] 물고기, [큰] 도마뱀 등이다. 바다에 사는 나가(용)들은 몸이 수백 뱌마(수백 미터)에 달한다. 반면 [큰] 물고기나 도마뱀의 몸은 수 요자나 정도이다.",
-        "(빅쿠 보디 스님 번역) long are those with long bodies, such as nāgas, fish, and lizards. For the bodies of the nāgas in the ocean measure many hundreds of fathoms, while the bodies of fish and lizards, and so forth, measure many yojanas",
-        "* byāma: 길이의 단위. 머리에서 발까지 정도, 또는 팔 2개를 뻗은 정도. 약 1.8미터.",
-        "# attabhāvo vuccati sarīraṃ. (<청정도론> 中)",
-        "(번역) ‘자기존재’란 몸을 말한다.",
-        "(번역) ‘큰’이란 몸이 큰 존재들이다. 물속의 [큰] 물고기나 거북이 등이다. 땅의 코끼리 등이다. 비존재들 중에서 거인족 등이다. [부처님께서] 말씀하셨다. “라후가 몸 가진 이들 중 최고이다.[= 몸이 가장 크다]” 그의 몸은 키가 4000 요자나이고 [넓이가] 800 요자나이다. 팔 길이는 1200요자나이다. [두] 눈썹 사이의 거리는 50요자나이다. 손가락에서 손바닥까지의 거리는 200요자나이다.",
-        "(빅쿠 보디 스님 번역) The large are those with large bodies, such as fish and tortoises in water, and elephants and nāgas on land, and the dānava and so forth among spirits. As the Blessed One said: “Rāhu is foremost of those with bodies” (AN II 17,21); for his body is 4,000 yojanas in height and 800 yojanas [wide]; his arm span is 1,200 yojanas, his eyebrows fifty yojanas, and so his fingers, and his palms are 200 yojanas.",
-        "(번역) ‘중간’이란 말이나 황소, 버팔로, 돼지 등의 몸을 말한다.",
-        "(빅쿠 보디 스님 번역) Middling: the bodies of horses, cattle, buffalo, pigs, and so forth.",
-        "(번역) ‘짧은’이란 이런저런 생 중에 난쟁이 등, 길거나 중간치인 존재들보다 작은 중생들이다.",
-        "(빅쿠 보디 스님 번역) Short: beings that are smaller than the tall and middling, such as the dwarfs in the various classes.",
-        "(번역) ‘미세한’이란 육체적인 눈으로 보이지 않아 천안으로만 볼 수 있는 [존재들이다.] [예를 들어] 물속에 태어난 아주 작은 몸의 중생들이다. ‘이’[벌레] 등이나 이러저런 생 중에 크거나 중간치이거나 두툼하거나 중간치인 존재들보다 작은 중생들을 ‘미세한 존재’라고 알아야 한다.",
-        "(빅쿠 보디 스님 번역) Fine (small): those outside the range of the physical eyes; beings with very subtle bodies, such as those born in water, which are perceptible by the divine eye, or lice and so forth. Moreover, those beings in the various classes that are smaller in size than the large and middling and the gross and middling should be understood as fine (small).",
-        "(번역) ‘두툼한’이란 둥근 몸이다. 물고기, 거북이, 굴, 조개류 등의 중생이다.",
-        "(빅쿠 보디 스님 번역) Gross: those beings with round bodies, such as fish, turtles, and oysters and other shellfish, and so forth."
-      ]
+      "extra": []
     },
     {
       "n": 5,
@@ -602,7 +602,8 @@
           "term": "diṭṭhā",
           "gloss": "(√dis의 과거분사/ 남성 복수 주격) 보여진, 볼 수 있는",
           "extras": [
-            "[주석: diṭṭhāti ye attano cakkhussa āpāthamāgatavasena diṭṭhapubbā."
+            "[주석: diṭṭhāti ye attano cakkhussa āpāthamāgatavasena diṭṭhapubbā.",
+            "(번역) ‘보았던’이란 자신의 눈 영역에 들어와 이전에 보았던 어떤 것들이라는 [뜻이다.]]"
           ]
         },
         {
@@ -621,7 +622,8 @@
           "term": "adiṭṭhā",
           "gloss": "(na + diṭṭhā/ 남성 복수 주격) 보이지 않는, 볼 수 없는",
           "extras": [
-            "[주석: adiṭṭhāti ye parasamuddaparaselaparacakkavāḷādīsu ṭhitā."
+            "[주석: adiṭṭhāti ye parasamuddaparaselaparacakkavāḷādīsu ṭhitā.",
+            "(번역) ‘보지 못한’이란 바다 건너, 산 건너, 다른 우주에 있는 어떤 것들이라는 [뜻이다.]]"
           ]
         },
         {
@@ -660,7 +662,8 @@
           "term": "sambhavesī",
           "gloss": "(남성 복수 주격) 태어남을 구하는 자, 태어나고자 하는 자, 태어남이 남아 있는 유학(수다원~아나함)과 범부, 미완성된 존재",
           "extras": [
-            "[주석] sambhavamesantīti sambhavesī. appahīnabhavasaṃyojanattā āyatimpi sambhavaṃ esantānaṃ sekhaputhujjanānametaṃ adhivacanaṃ. atha vā catūsu yonīsu aṇḍajajalābujā sattā yāva aṇḍakosaṃ vatthikosañca na bhindanti, tāva sambhavesī nāma, aṇḍakosaṃ vatthikosañca bhinditvā bahi nikkhantā bhūtā nāma. saṃsedajā opapātikā ca paṭhamacittakkhaṇe sambhavesī nāma, dutiyacittakkhaṇato pabhuti bhūtā nāma. yena vā iriyāpathena jāyanti, yāva tato aññaṃ na pāpuṇanti, tāva sambhavesī nāma, tato paraṃ bhūtāti."
+            "[주석] sambhavamesantīti sambhavesī. appahīnabhavasaṃyojanattā āyatimpi sambhavaṃ esantānaṃ sekhaputhujjanānametaṃ adhivacanaṃ. atha vā catūsu yonīsu aṇḍajajalābujā sattā yāva aṇḍakosaṃ vatthikosañca na bhindanti, tāva sambhavesī nāma, aṇḍakosaṃ vatthikosañca bhinditvā bahi nikkhantā bhūtā nāma. saṃsedajā opapātikā ca paṭhamacittakkhaṇe sambhavesī nāma, dutiyacittakkhaṇato pabhuti bhūtā nāma. yena vā iriyāpathena jāyanti, yāva tato aññaṃ na pāpuṇanti, tāva sambhavesī nāma, tato paraṃ bhūtāti.",
+            "(번역) 태어남을 구한다라고 해서 ‘태어남을 구하는 자들’이다. 존재의 족쇄를 [모두] 제거하지 못했기에, 미래에 태어남을 구하는 유학과 범부를 이르는 용어다. 또는 네 가지 태어나는 방식 중에 알이나 모태에서 태어나는 중생들이 알이나 모태에서 나오기 전까지 ‘태어남을 구하는 자’라고 부른다. 알이나 모태 바깥으로 나오면 ‘태어남을 마친 자’라고 부른다. 습기에서나 화현(化現)으로 나타나는 중생들의 경우, 첫 마음 순간[=재생연결식]에 ‘태어남을 구하는 자’라고 부른다. 두 번째 마음 순간부터는 ‘태어남을 마친 자’라고 부른다. 또는 어떠한 자세로 나타났을 때, 다른 자세를 취하기 전까지는 ‘태어남을 구하는 자’라고 부른다. 다른 자세를 취한 뒤부터는 ‘태어남을 마친 자’라고 부른다."
           ]
         },
         {
@@ -684,11 +687,7 @@
           "gloss": "찾다, 추구하다"
         }
       ],
-      "extra": [
-        "(번역) ‘보았던’이란 자신의 눈 영역에 들어와 이전에 보았던 어떤 것들이라는 [뜻이다.]]",
-        "(번역) ‘보지 못한’이란 바다 건너, 산 건너, 다른 우주에 있는 어떤 것들이라는 [뜻이다.]]",
-        "(번역) 태어남을 구한다라고 해서 ‘태어남을 구하는 자들’이다. 존재의 족쇄를 [모두] 제거하지 못했기에, 미래에 태어남을 구하는 유학과 범부를 이르는 용어다. 또는 네 가지 태어나는 방식 중에 알이나 모태에서 태어나는 중생들이 알이나 모태에서 나오기 전까지 ‘태어남을 구하는 자’라고 부른다. 알이나 모태 바깥으로 나오면 ‘태어남을 마친 자’라고 부른다. 습기에서나 화현(化現)으로 나타나는 중생들의 경우, 첫 마음 순간[=재생연결식]에 ‘태어남을 구하는 자’라고 부른다. 두 번째 마음 순간부터는 ‘태어남을 마친 자’라고 부른다. 또는 어떠한 자세로 나타났을 때, 다른 자세를 취하기 전까지는 ‘태어남을 구하는 자’라고 부른다. 다른 자세를 취한 뒤부터는 ‘태어남을 마친 자’라고 부른다."
-      ]
+      "extra": []
     },
     {
       "n": 6,
@@ -754,14 +753,17 @@
           "term": "naṃ",
           "gloss": "(불변화사/ 남성 단수 목적격) ~이 아니다",
           "extras": [
-            "[주석: nanti etaṃ."
+            "[주석: nanti etaṃ.",
+            "(번역) ‘그’란 ‘이러한’라는 뜻이다.]"
           ]
         },
         {
           "term": "kañci",
           "gloss": "(불변화사/ kaci의 남성 단수 목적격) 누구든지",
           "extras": [
-            "[주석: kañcīti yaṃ kañci khattiyaṃ vā brāhmaṇaṃ vā gahaṭṭhaṃ vā pabbajitaṃ vā sukhitaṃ vā dukkhitaṃ vātiādi."
+            "[주석: kañcīti yaṃ kañci khattiyaṃ vā brāhmaṇaṃ vā gahaṭṭhaṃ vā pabbajitaṃ vā sukhitaṃ vā dukkhitaṃ vātiādi.",
+            "(번역) ‘누구든지’란 캇띠야(왕족)나 브라흐마나(바라문)나, 재가자나 출가자나, 행복한 사람이나 불행한 사람이나 등이다.]",
+            "naṃ kañci : 그 누구든지, 그 누구라도"
           ]
         },
         {
@@ -776,7 +778,10 @@
           "term": "paṭighasaññā",
           "gloss": "(paṭigha + saññā/ 여성 단수 도구격) 혐오하는 인식, 혐오하는 생각, 미워하는 인식, 미워하는 생각",
           "extras": [
-            "[주석] byārosanā paṭighasaññāti kāyavacīvikārehi byārosanāya ca manovikārena paṭighasaññāya ca. “byārosanāya paṭighasaññāyā”ti hi vattabbe “byārosanā paṭighasaññā”ti vuccati, yathā “sammadaññāya vimuttā”ti vattabbe “sammadaññā vimuttā”ti (...)"
+            "[주석] byārosanā paṭighasaññāti kāyavacīvikārehi byārosanāya ca manovikārena paṭighasaññāya ca. “byārosanāya paṭighasaññāyā”ti hi vattabbe “byārosanā paṭighasaññā”ti vuccati, yathā “sammadaññāya vimuttā”ti vattabbe “sammadaññā vimuttā”ti (...)",
+            "(번역) ‘화나게 하고 미워하여’란 몸과 말의 행위인 [상대방을] 화나게 함과 마음의 행위인 미워하는 생각으로[라는 뜻이다.] “화나게 함으로, 미워하는 생각으로”라고 말해야 하는 부분에서 “byārosanā paṭighasaññā”라고 말하기 때문이다. 마치 “완전한 이해로 해탈한”이라고 말해야 하는 부분에서 “sammadaññā vimuttā”라고 말하는 것과 같다.]",
+            "“‘뱌로사나byārosanā’란 화나게 부채질하는 것, ‘빠띠가산냐paṭighasaññā’란 미워하는 것입니다. 서로서로 자극하지 말라, 미워하지 말라는 의미입니다.”",
+            "- <난다말라비왐사 큰스님 가르침> 中"
           ]
         },
         {
@@ -803,14 +808,7 @@
           "gloss": "(dukkhaṃ + iccheyya) 괴로움을 바래야 한다"
         }
       ],
-      "extra": [
-        "(번역) ‘그’란 ‘이러한’라는 뜻이다.]",
-        "(번역) ‘누구든지’란 캇띠야(왕족)나 브라흐마나(바라문)나, 재가자나 출가자나, 행복한 사람이나 불행한 사람이나 등이다.]",
-        "naṃ kañci : 그 누구든지, 그 누구라도",
-        "(번역) ‘화나게 하고 미워하여’란 몸과 말의 행위인 [상대방을] 화나게 함과 마음의 행위인 미워하는 생각으로[라는 뜻이다.] “화나게 함으로, 미워하는 생각으로”라고 말해야 하는 부분에서 “byārosanā paṭighasaññā”라고 말하기 때문이다. 마치 “완전한 이해로 해탈한”이라고 말해야 하는 부분에서 “sammadaññā vimuttā”라고 말하는 것과 같다.]",
-        "“‘뱌로사나byārosanā’란 화나게 부채질하는 것, ‘빠띠가산냐paṭighasaññā’란 미워하는 것입니다. 서로서로 자극하지 말라, 미워하지 말라는 의미입니다.”",
-        "- <난다말라비왐사 큰스님 가르침> 中"
-      ]
+      "extra": []
     },
     {
       "n": 7,
@@ -865,7 +863,8 @@
           "term": "ekaputtamanurakkhe",
           "gloss": "(eka + puttaṃ + anurakkhe) 외아들을 보호하듯, 하나뿐인 자식을 보호하듯",
           "extras": [
-            "[주석] tassattho — yathā mātā niyaṃ puttaṃ attani jātaṃ orasaṃ puttaṃ, tañca ekaputtameva āyusā anurakkhe, tassa dukkhāgamappaṭibāhanatthaṃ attano āyumpi cajitvā taṃ anurakkhe, evampi sabbabhūtesu idaṃ mettākhyaṃ mānasaṃ bhāvaye, punappunaṃ janaye vaḍḍhaye, tañca aparimāṇasattārammaṇavasena ekasmiṃ vā satte anavasesapharaṇavasena aparimāṇaṃ bhāvayeti."
+            "[주석] tassattho — yathā mātā niyaṃ puttaṃ attani jātaṃ orasaṃ puttaṃ, tañca ekaputtameva āyusā anurakkhe, tassa dukkhāgamappaṭibāhanatthaṃ attano āyumpi cajitvā taṃ anurakkhe, evampi sabbabhūtesu idaṃ mettākhyaṃ mānasaṃ bhāvaye, punappunaṃ janaye vaḍḍhaye, tañca aparimāṇasattārammaṇavasena ekasmiṃ vā satte anavasesapharaṇavasena aparimāṇaṃ bhāvayeti.",
+            "(번역) 그것의 의미는 이러하다. 마치 어머니가 자신의 아들을, 자신의 가슴에서 태어난 아들을, 그 하나뿐인 아들을 목숨으로 보호하듯, 그 [아들]에게 닥쳐온 고통을 제거하기 위해 자신의 목숨마저도 버리고서 아들을 보호하듯, 이와 같이 모든 존재들에 대해서 이러한 ‘자애’라 이름하는 마음을 개발해야 한다. 거듭해서 일으키고 증장시켜야 한다. 무량한 중생(=모든 존재)들을 대상으로 하거나 한 중생에 대해 [자애가] 남김없이 스며들도록 한량 없이 개발해야 한다."
           ]
         },
         {
@@ -887,9 +886,7 @@
           ]
         }
       ],
-      "extra": [
-        "(번역) 그것의 의미는 이러하다. 마치 어머니가 자신의 아들을, 자신의 가슴에서 태어난 아들을, 그 하나뿐인 아들을 목숨으로 보호하듯, 그 [아들]에게 닥쳐온 고통을 제거하기 위해 자신의 목숨마저도 버리고서 아들을 보호하듯, 이와 같이 모든 존재들에 대해서 이러한 ‘자애’라 이름하는 마음을 개발해야 한다. 거듭해서 일으키고 증장시켜야 한다. 무량한 중생(=모든 존재)들을 대상으로 하거나 한 중생에 대해 [자애가] 남김없이 스며들도록 한량 없이 개발해야 한다."
-      ]
+      "extra": []
     },
     {
       "n": 8,
@@ -960,7 +957,10 @@
           "term": "averaṃ",
           "gloss": "(중성 단수 목적격) 적의 없는, 악의 없는, 미움 없는, 원한 없는",
           "extras": [
-            "[주석: averanti veravirahitaṃ, antarantarāpi veracetanāpātubhāvavirahitanti attho."
+            "[주석: averanti veravirahitaṃ, antarantarāpi veracetanāpātubhāvavirahitanti attho.",
+            "(번역) ‘미움 없이’이란 미움에서 벗어난 [상태]다. [수행하는] 중간 중간에 미움의 의도가 생겨나지 않음을 뜻한다.]",
+            "# “진짜 원수는 내 안의 성냄입니다. 자신의 가슴 안에 있는 미움이라는 적이 없도록(아웨라avera) 해야 합니다.” - <난다말라비왐사 큰스님 가르침> 中",
+            "“‘averaṁ 원한이 없다’에서 ‘vera 원한’은 내부의 적인 성냄을 말합니다. 성냄이 없어야 자애를 닦을 수 있기 때문입니다. 사실 자애 자체에는 성냄이 있을 수 없습니다. 수행 중간중간에 가끔씩 ‘원한의 의도 veracetanā’가 생겨나지 않도록 해야 한다는 뜻입니다.” - <자애> 中, 담마간다 스님 편역"
           ]
         },
         {
@@ -971,20 +971,16 @@
           "term": "asapattaṃ",
           "gloss": "(중성 단수 목적격) 평화로운, [적에 대한] 두려움 없는, 적의 없는, [외부의] 적이 없는",
           "extras": [
-            "[주석: asapattanti vigatapaccatthikaṃ. mettāvihārī hi puggalo manussānaṃ piyo hoti, amanussānaṃ piyo hoti, nāssa koci paccatthiko hoti, tenassa taṃ mānasaṃ vigatapaccatthikattā asapattanti vuccati."
+            "[주석: asapattanti vigatapaccatthikaṃ. mettāvihārī hi puggalo manussānaṃ piyo hoti, amanussānaṃ piyo hoti, nāssa koci paccatthiko hoti, tenassa taṃ mānasaṃ vigatapaccatthikattā asapattanti vuccati.",
+            "(번역) ‘두려운 [적이] 없이’이란 [외부의] 적이 없는 상태이다. 자애에 머무는 자는 사람들의 사랑을 받고, 비인간 존재들의 사랑을 받고, 그에겐 어떠한 적도 없다. 그로 인해 그 마음이 ‘적 없는 [평화로운] 상태’이기에 ‘두려운 [적이] 없이’라고 한다.]",
+            "# “‘asapattaṁ 적이 없다’는 것은 자신을 괴롭히는 외부의 적이 없다는 뜻입니다. 자애를 닦는 이는 어떠한 중생도 적으로 생각하지 않기 때문에 외부의 적이 없습니다. 자애로 지내는 이를 사람들도 좋아하고 사람 아닌 존재들도 좋아합니다. 그래서 그에게는 어떠한 적도 없습니다. 이러한 그의 마음은 적이 없는 상태이기 때문에 ‘적이 없는 것’이라고 말합니다. 이것은 비유해서 말한 것입니다.(SnA.i.188) ‘asapatta’란 원래 ‘적이 없는 사람’이라는 뜻인데 적이 없는 사람의 마음도 ‘asapatta’라고 표현했다는 뜻입니다. 이렇게 내부와 외부의 적 둘 모두가 없도록 닦아야 합니다.” - <자애> 中, 담마간다 스님 편역",
+            "averamasapattaṁ : (averaṃ + asapattaṃ) 미움과 두려움 없이, 미움과 적의 없이",
+            "[주석] yaṃ vā taṃ bhāvanāsampadaṃ pattaṃ sabbattha okāsalokavasena asambādhaṃ, attano paresu āghātappaṭivinayanena averaṃ, attani ca paresaṃ āghātavinayanena asapattaṃ hoti.",
+            "(번역) 또는 수행의 성취를 얻음이란, 모든 공간 세상에 대해서는 한계 없게 되고, 다른 이에 대한 자신의 원한을 제거하여 미움 없게 되고, 자신에 대한 다른 사람들의 원한을 제거하여 [두려운] 적이 없게 된다.]"
           ]
         }
       ],
-      "extra": [
-        "(번역) ‘미움 없이’이란 미움에서 벗어난 [상태]다. [수행하는] 중간 중간에 미움의 의도가 생겨나지 않음을 뜻한다.]",
-        "# “진짜 원수는 내 안의 성냄입니다. 자신의 가슴 안에 있는 미움이라는 적이 없도록(아웨라avera) 해야 합니다.” - <난다말라비왐사 큰스님 가르침> 中",
-        "“‘averaṁ 원한이 없다’에서 ‘vera 원한’은 내부의 적인 성냄을 말합니다. 성냄이 없어야 자애를 닦을 수 있기 때문입니다. 사실 자애 자체에는 성냄이 있을 수 없습니다. 수행 중간중간에 가끔씩 ‘원한의 의도 veracetanā’가 생겨나지 않도록 해야 한다는 뜻입니다.” - <자애> 中, 담마간다 스님 편역",
-        "(번역) ‘두려운 [적이] 없이’이란 [외부의] 적이 없는 상태이다. 자애에 머무는 자는 사람들의 사랑을 받고, 비인간 존재들의 사랑을 받고, 그에겐 어떠한 적도 없다. 그로 인해 그 마음이 ‘적 없는 [평화로운] 상태’이기에 ‘두려운 [적이] 없이’라고 한다.]",
-        "# “‘asapattaṁ 적이 없다’는 것은 자신을 괴롭히는 외부의 적이 없다는 뜻입니다. 자애를 닦는 이는 어떠한 중생도 적으로 생각하지 않기 때문에 외부의 적이 없습니다. 자애로 지내는 이를 사람들도 좋아하고 사람 아닌 존재들도 좋아합니다. 그래서 그에게는 어떠한 적도 없습니다. 이러한 그의 마음은 적이 없는 상태이기 때문에 ‘적이 없는 것’이라고 말합니다. 이것은 비유해서 말한 것입니다.(SnA.i.188) ‘asapatta’란 원래 ‘적이 없는 사람’이라는 뜻인데 적이 없는 사람의 마음도 ‘asapatta’라고 표현했다는 뜻입니다. 이렇게 내부와 외부의 적 둘 모두가 없도록 닦아야 합니다.” - <자애> 中, 담마간다 스님 편역",
-        "averamasapattaṁ : (averaṃ + asapattaṃ) 미움과 두려움 없이, 미움과 적의 없이",
-        "[주석] yaṃ vā taṃ bhāvanāsampadaṃ pattaṃ sabbattha okāsalokavasena asambādhaṃ, attano paresu āghātappaṭivinayanena averaṃ, attani ca paresaṃ āghātavinayanena asapattaṃ hoti.",
-        "(번역) 또는 수행의 성취를 얻음이란, 모든 공간 세상에 대해서는 한계 없게 되고, 다른 이에 대한 자신의 원한을 제거하여 미움 없게 되고, 자신에 대한 다른 사람들의 원한을 제거하여 [두려운] 적이 없게 된다.]"
-      ]
+      "extra": []
     },
     {
       "n": 9,
@@ -1113,7 +1109,10 @@
           "term": "sampanno",
           "gloss": "(sampajjati의 과거분사/ sampanna의 남성 단수 주격) 성취한 자, 갖춘 자",
           "extras": [
-            "[주석] tassattho — yvāyaṃ “brahmametaṃ vihāramidhamāhū”ti saṃvaṇṇito mettājhānavihāro, tato vuṭṭhāya ye tattha vitakkavicārādayo dhammā, te tesañca vatthādianusārena rūpadhamme pariggahetvā iminā nāmarūpaparicchedena “suddhasaṅkhārapuñjoyaṃ, nayidha sattūpalabbhatī”ti (saṃ. ni. 1.171; mahāni. 186) evaṃ diṭṭhiñca anupaggamma anupubbena lokuttarasīlena sīlavā hutvā lokuttarasīlasampayutteneva sotāpattimaggasammādiṭṭhisaññitena dassanena sampanno,"
+            "[주석] tassattho — yvāyaṃ “brahmametaṃ vihāramidhamāhū”ti saṃvaṇṇito mettājhānavihāro, tato vuṭṭhāya ye tattha vitakkavicārādayo dhammā, te tesañca vatthādianusārena rūpadhamme pariggahetvā iminā nāmarūpaparicchedena “suddhasaṅkhārapuñjoyaṃ, nayidha sattūpalabbhatī”ti (saṃ. ni. 1.171; mahāni. 186) evaṃ diṭṭhiñca anupaggamma anupubbena lokuttarasīlena sīlavā hutvā lokuttarasīlasampayutteneva sotāpattimaggasammādiṭṭhisaññitena dassanena sampanno,",
+            "(번역) 그것의 의미는 이러하다. “이 교법에서는 이것을 고귀한 머묾이라고 부른다”라는 등으로 설명하신 자애 선정에 머무는 이는 그 [선정]으로부터 출정하여, 그 선정의 위딱까, 위짜라 등[=선정의 요소]이라는 [정신]법들과 그것의 [물질적] 토대 등으로 물질법들을 파악하고서, 이렇게 ‘정신과 물질을 구분함’으로써 ‘단지 상카라[정신-물질] 무더기만 있을 뿐 중생을 찾을 수 없다’라고 그릇된 견해를 점차적으로 제거한다. [그로써] 출세간적인 계로 계행을 갖추고, 출세간 계와 함께 ‘수다원 도의 바른 견해’라고 하는 ‘봄’(지혜)을 성취한다.]",
+            "“닷사네나 삼빤노: ‘봄으로(닷사네나) 완전히 채워졌다(삼빤노)’라는 의미입니다. 이 봄으로써 완전해진다는 뜻은 수다원이 된다는 뜻입니다.",
+            "딧틴 짜 아누빡감마: ‘유아견을 뽑아버린다’는 의미입니다. 이 말로써 위빳사나 지혜가 생겨남을 설하셨습니다.” - <난다말라비왐사 큰스님 가르침> 中"
           ]
         },
         {
@@ -1125,7 +1124,9 @@
           "gloss": "(=vineyya/ vineti의 절대분사) 제거하고서, 다스리고서",
           "extras": [
             "gedhaṁ : (남성 단수 목적격) 탐욕을, 욕망을",
-            "[주석] tato paraṃ yopāyaṃ vatthukāmesu gedho kilesakāmo appahīno hoti, tampi sakadāgāmianāgāmimaggehi tanubhāvena anavasesappahānena ca kāmesu gedhaṃ vineyya vinayitvā vūpasametvā"
+            "[주석] tato paraṃ yopāyaṃ vatthukāmesu gedho kilesakāmo appahīno hoti, tampi sakadāgāmianāgāmimaggehi tanubhāvena anavasesappahānena ca kāmesu gedhaṃ vineyya vinayitvā vūpasametvā",
+            "(번역) 그러고 나서도[=수다원이 되고 나서도] 감각적 욕망의 대상에 대한 탐욕, 감각적 욕망이라는 번뇌는 제거되지 않았다. 사다함 도로 엷은 상태가 되고, 아나함 도로 남김없이 제거하여 감각적 즐거움에 대한 탐욕을 다스리고 제거하고 가라앉히고서]",
+            "“까메수 위네이야게당: ‘감각적 욕망을 제거한다’는 의미입니다. 감각적인 대상(까메수)에 들러붙는 마음을 제거한다(위네이야 게당)는 말은 ‘아나함’이 되었다는 뜻입니다. 아나함이 되면 감각적인 대상에 집착함이 없습니다.” - <난다말라비왐사 큰스님 가르침> 中"
           ]
         },
         {
@@ -1172,7 +1173,10 @@
           "term": "retīti",
           "gloss": "(puna + r(연성 삽입) + eti + iti) ‘~로 다시 간다’라고",
           "extras": [
-            "[주석] na hi jātu gabbhaseyyaṃ puna reti ekaṃseneva puna gabbhaseyyaṃ na eti. suddhāvāsesu nibbattitvā tattheva arahattaṃ pāpuṇitvā parinibbātīti."
+            "[주석] na hi jātu gabbhaseyyaṃ puna reti ekaṃseneva puna gabbhaseyyaṃ na eti. suddhāvāsesu nibbattitvā tattheva arahattaṃ pāpuṇitvā parinibbātīti.",
+            "(번역) ‘다시는 모태에 들지 않는다’란 절대로 다시는 모태에 들지 않는다[라는 뜻이다]. [아나함은] 정거천에 태어나서 거기서 아라한을 성취하고 반열반에 든다.",
+            "mettasuttaṃ niṭṭhitaṃ.",
+            "(번역) 자애경(mettasuttaṃ)이 끝났다."
           ]
         },
         {
@@ -1196,15 +1200,7 @@
           "gloss": "(niṭṭhāti의 과거분사/ 중성 단수 주격) 완성된, 끝난, [끝났다]"
         }
       ],
-      "extra": [
-        "(번역) 그것의 의미는 이러하다. “이 교법에서는 이것을 고귀한 머묾이라고 부른다”라는 등으로 설명하신 자애 선정에 머무는 이는 그 [선정]으로부터 출정하여, 그 선정의 위딱까, 위짜라 등[=선정의 요소]이라는 [정신]법들과 그것의 [물질적] 토대 등으로 물질법들을 파악하고서, 이렇게 ‘정신과 물질을 구분함’으로써 ‘단지 상카라[정신-물질] 무더기만 있을 뿐 중생을 찾을 수 없다’라고 그릇된 견해를 점차적으로 제거한다. [그로써] 출세간적인 계로 계행을 갖추고, 출세간 계와 함께 ‘수다원 도의 바른 견해’라고 하는 ‘봄’(지혜)을 성취한다.]",
-        "“닷사네나 삼빤노: ‘봄으로(닷사네나) 완전히 채워졌다(삼빤노)’라는 의미입니다. 이 봄으로써 완전해진다는 뜻은 수다원이 된다는 뜻입니다.",
-        "딧틴 짜 아누빡감마: ‘유아견을 뽑아버린다’는 의미입니다. 이 말로써 위빳사나 지혜가 생겨남을 설하셨습니다.” - <난다말라비왐사 큰스님 가르침> 中",
-        "(번역) 그러고 나서도[=수다원이 되고 나서도] 감각적 욕망의 대상에 대한 탐욕, 감각적 욕망이라는 번뇌는 제거되지 않았다. 사다함 도로 엷은 상태가 되고, 아나함 도로 남김없이 제거하여 감각적 즐거움에 대한 탐욕을 다스리고 제거하고 가라앉히고서]",
-        "“까메수 위네이야게당: ‘감각적 욕망을 제거한다’는 의미입니다. 감각적인 대상(까메수)에 들러붙는 마음을 제거한다(위네이야 게당)는 말은 ‘아나함’이 되었다는 뜻입니다. 아나함이 되면 감각적인 대상에 집착함이 없습니다.” - <난다말라비왐사 큰스님 가르침> 中",
-        "(번역) ‘다시는 모태에 들지 않는다’란 절대로 다시는 모태에 들지 않는다[라는 뜻이다]. [아나함은] 정거천에 태어나서 거기서 아라한을 성취하고 반열반에 든다.",
-        "mettasuttaṃ niṭṭhitaṃ."
-      ]
+      "extra": []
     }
   ]
 }

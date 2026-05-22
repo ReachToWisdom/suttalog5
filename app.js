@@ -245,6 +245,28 @@ function groupMorphemesByToken(verse) {
   if (orphans.length) result.push({ token: null, morphs: orphans });
   return result;
 }
+function mergeExtras(extras) {
+  if (!Array.isArray(extras) || !extras.length) return [];
+  const out = [];
+  let i = 0;
+  while (i < extras.length) {
+    let block = extras[i];
+    let j = i + 1;
+    while (j < extras.length) {
+      const next = extras[j].trim();
+      if (next.startsWith("(번역)") || next.startsWith("(빅쿠 보디 스님 번역)")) {
+        block += "\n" + extras[j];
+        j++;
+      } else {
+        break;
+      }
+    }
+    out.push(block);
+    i = j;
+  }
+  return out;
+}
+
 function firstMeaningPart(word) {
   const { meaning } = parseGloss(word.gloss);
   if (!meaning) return "";
@@ -1646,7 +1668,7 @@ function renderWords(p, card) {
       }
       if (word.extras && word.extras.length) {
         const exBox = el("div", "word-extras-inline");
-        for (const ex of word.extras) {
+        for (const ex of mergeExtras(word.extras)) {
           exBox.appendChild(el("div", "word-extra-line", ex));
         }
         groupEl.appendChild(exBox);
@@ -1670,7 +1692,7 @@ function renderWords(p, card) {
       if (meaning) w.appendChild(el("div", "morph-meaning", meaning));
       if (word.extras && word.extras.length) {
         const exBox = el("div", "word-extras-inline");
-        for (const ex of word.extras) {
+        for (const ex of mergeExtras(word.extras)) {
           exBox.appendChild(el("div", "word-extra-line", ex));
         }
         w.appendChild(exBox);
