@@ -1,45 +1,53 @@
 {
-  "version": 2,
+  "version": 3,
   "suttas": [
     {
-      "id": "sn1.8",
-      "ko": "자애경",
-      "pali": "Mettasutta",
-      "ref": "Sn1:8",
-      "abbr": "Metta",
-      "json": "data/sutta/sn1.8-metta.json"
+      "id": "namo",
+      "ko": "나모땃사",
+      "pali": "Namo tassa",
+      "ref": "예경",
+      "abbr": "Namo",
+      "json": "data/sutta/namo.json"
     },
     {
-      "id": "sn2.1",
-      "ko": "보배경",
-      "pali": "Ratanasutta",
-      "ref": "Sn2:1",
-      "abbr": "Ratana",
-      "json": "data/sutta/sn2.1.json"
+      "id": "saranagamana",
+      "ko": "삼귀의",
+      "pali": "Tisaraṇagamana",
+      "ref": "예경",
+      "abbr": "Saraṇa",
+      "json": "data/sutta/saranagamana.json"
+    },
+    {
+      "id": "pancasila",
+      "ko": "오계",
+      "pali": "Pañcasīla",
+      "ref": "계율",
+      "abbr": "Sīla",
+      "json": "data/sutta/pancasila.json"
+    },
+    {
+      "id": "ratana",
+      "ko": "삼보공덕",
+      "pali": "Tiratana-anussati",
+      "ref": "예경",
+      "abbr": "Tiratana",
+      "json": "data/sutta/ratana.json"
+    },
+    {
+      "id": "sn45.8",
+      "ko": "도 분별 경 (팔정도 경)",
+      "pali": "Magga Vibhaṅga",
+      "ref": "SN45.8",
+      "abbr": "Magga",
+      "json": "data/sutta/sn45.8.json"
     },
     {
       "id": "sn2.4",
-      "ko": "큰축복경",
+      "ko": "축복경",
       "pali": "Mahāmaṅgalasutta",
       "ref": "Sn2:4",
       "abbr": "Maṅgala",
       "json": "data/sutta/sn2.4.json"
-    },
-    {
-      "id": "mn10",
-      "ko": "마음챙김의확립경",
-      "pali": "Satipaṭṭhānasutta",
-      "ref": "MN10",
-      "abbr": "Satipaṭṭhāna",
-      "json": "data/sutta/mn10.json"
-    },
-    {
-      "id": "sn22.59",
-      "ko": "무아의특징경",
-      "pali": "Anattalakkhaṇasutta",
-      "ref": "SN22.59",
-      "abbr": "Anatta",
-      "json": "data/sutta/sn22.59.json"
     },
     {
       "id": "sn56.11",
@@ -50,28 +58,36 @@
       "json": "data/sutta/sn56.11.json"
     },
     {
-      "id": "sn45.8",
-      "ko": "도 분별경",
-      "pali": "Magga Vibhaṅga",
-      "ref": "SN45.8",
-      "abbr": "Magga",
-      "json": "data/sutta/sn45.8.json"
+      "id": "sn1.8",
+      "ko": "자애경",
+      "pali": "Mettasutta",
+      "ref": "Sn1:8",
+      "abbr": "Metta",
+      "json": "data/sutta/sn1.8-metta.json"
     },
     {
-      "id": "vandana",
-      "ko": "삼귀의·오계",
-      "pali": "Tisaraṇa+Pañcasīla",
-      "ref": "Vandanā",
-      "abbr": "Vandanā",
-      "json": "data/sutta/vandana.json"
+      "id": "sn22.59",
+      "ko": "무아의 특징 경",
+      "pali": "Anattalakkhaṇasutta",
+      "ref": "SN22.59",
+      "abbr": "Anatta",
+      "json": "data/sutta/sn22.59.json"
     },
     {
-      "id": "ratana",
-      "ko": "삼보예찬",
-      "pali": "Tiratana-vandana",
-      "ref": "예찬",
-      "abbr": "Tiratana",
-      "json": "data/sutta/ratana.json"
+      "id": "sn2.1",
+      "ko": "보배경",
+      "pali": "Ratanasutta",
+      "ref": "Sn2:1",
+      "abbr": "Ratana",
+      "json": "data/sutta/sn2.1.json"
+    },
+    {
+      "id": "mn10",
+      "ko": "마음챙김의 확립 경",
+      "pali": "Satipaṭṭhānasutta",
+      "ref": "MN10",
+      "abbr": "Satipaṭṭhāna",
+      "json": "data/sutta/mn10.json"
     }
   ]
 }
