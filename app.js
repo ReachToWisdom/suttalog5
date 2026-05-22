@@ -1823,7 +1823,7 @@ function _appendMemoBox(card, memo, label) {
   card.appendChild(box);
 }
 
-function appendCardNav(card) {
+function appendCardNav(parent) {
   const p = state.pages[state.pageIdx];
   if (!p || p.kind === "cover") return;
 
@@ -1839,12 +1839,11 @@ function appendCardNav(card) {
     next.textContent = "끝 ✓";
     next.disabled = true;
   } else {
-    const nextP = state.pages[state.pageIdx + 1];
     next.textContent = "다음 →";
     next.addEventListener("click", () => go(1));
   }
   nav.appendChild(next);
-  card.appendChild(nav);
+  parent.appendChild(nav);
 }
 
 function render() {
@@ -1857,8 +1856,8 @@ function render() {
   else if (p.kind === "words") renderWords(p, card);
   else if (p.kind === "trans") renderTrans(p, card);
   else if (p.kind === "verseQuiz") renderVerseQuiz(p, card);
-  appendCardNav(card);
   root.appendChild(card);
+  appendCardNav(root);
   appendMemoPreview(card);
 
   let info = state.sutta.title.ko;
