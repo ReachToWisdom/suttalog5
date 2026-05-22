@@ -267,6 +267,31 @@ function mergeExtras(extras) {
   return out;
 }
 
+function classifyExtra(t) {
+  const s = (t || "").trim();
+  if (s.startsWith("(번역)")) return { kind: "tr-kor", label: "번역" };
+  if (s.startsWith("(빅쿠 보디 한글)")) return { kind: "tr-kor", label: "빅쿠 보디 한글" };
+  if (s.startsWith("(빅쿠 보디 스님 번역)")) return { kind: "tr-en", label: "EN" };
+  if (s.startsWith("[주석")) return { kind: "pali-note", label: "📜 주석 (원문)" };
+  if (s.startsWith("#")) return { kind: "memo", label: "📝 메모" };
+  if (s.startsWith("\u201C") || s.startsWith("\u2018") || s.startsWith("\"") || s.startsWith("'")) {
+    return { kind: "quote", label: "📚 인용" };
+  }
+  if (s.startsWith("(")) return { kind: "tr-kor", label: s.match(/^\(([^)]+)\)/)?.[1] || "주석" };
+  return { kind: "other", label: null };
+}
+
+function renderExtraItem(ex) {
+  const info = classifyExtra(ex);
+  const d = el("div", "word-extra-line word-extra-" + info.kind, "");
+  if (info.label) {
+    d.appendChild(el("span", "word-extra-label", info.label));
+  }
+  d.appendChild(document.createTextNode(ex));
+  if (info.kind === "tr-kor") d.classList.add("is-translation");
+  return d;
+}
+
 function firstMeaningPart(word) {
   const { meaning } = parseGloss(word.gloss);
   if (!meaning) return "";
@@ -1674,12 +1699,7 @@ function renderWords(p, card) {
       if (word.extras && word.extras.length) {
         const exBox = el("div", "word-extras-inline");
         for (const ex of word.extras) {
-          const t = ex.trim();
-          const d = el("div", "word-extra-line", ex);
-          if (t.startsWith("(번역)") || t.startsWith("(빅쿠 보디 한글)")) {
-            d.classList.add("is-translation");
-          }
-          exBox.appendChild(d);
+          exBox.appendChild(renderExtraItem(ex));
         }
         groupEl.appendChild(exBox);
       }
@@ -1703,12 +1723,7 @@ function renderWords(p, card) {
       if (word.extras && word.extras.length) {
         const exBox = el("div", "word-extras-inline");
         for (const ex of word.extras) {
-          const t = ex.trim();
-          const d = el("div", "word-extra-line", ex);
-          if (t.startsWith("(번역)") || t.startsWith("(빅쿠 보디 한글)")) {
-            d.classList.add("is-translation");
-          }
-          exBox.appendChild(d);
+          exBox.appendChild(renderExtraItem(ex));
         }
         w.appendChild(exBox);
       }

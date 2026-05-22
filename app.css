@@ -1993,3 +1993,42 @@ button, .badge, .verse-header-num, .word-grammar-chip,
   border-left: 2px solid var(--accent-soft);
   white-space: pre-line;
 }
+
+
+/* Extras item type labels */
+.word-extra-label {
+  display: inline-block;
+  font-size: 0.72em;
+  font-weight: 700;
+  padding: 0.1em 0.5em;
+  border-radius: 999px;
+  margin-right: 0.4em;
+  margin-bottom: 0.2em;
+  vertical-align: middle;
+  background: #efe9dd;
+  color: var(--muted);
+  letter-spacing: 0.03em;
+}
+.word-extra-pali-note .word-extra-label {
+  background: #e0e0e0;
+  color: #444;
+}
+.word-extra-tr-kor .word-extra-label {
+  background: var(--accent);
+  color: #fff;
+}
+.word-extra-tr-en .word-extra-label {
+  background: #c0d2e8;
+  color: #243d63;
+}
+.word-extra-memo .word-extra-label {
+  background: #d3e8d3;
+  color: #2a5a2a;
+}
+.word-extra-quote .word-extra-label {
+  background: #f3e0c8;
+  color: #6b4500;
+}
+.word-extra-quote {
+  font-style: italic;
+}
