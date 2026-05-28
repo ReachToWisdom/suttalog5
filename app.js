@@ -1784,12 +1784,31 @@ function appendPaliHeader(card, v, highlightSet) {
   ph.appendChild(el("span", "verse-header-num", `${v.n}`));
   const prons = v.pronunciations || [];
   v.pali.forEach((line, idx) => {
-    const linePart = el("span", "verse-header-pali");
-    linePart.appendChild(makePaliClickableWithHighlight(line, v.words || [], highlightSet));
-    ph.appendChild(linePart);
     const pron = prons[idx];
-    if (pron) {
-      ph.appendChild(el("span", "verse-header-pron", pron));
+    const paliToks = line.split(/(\s+)/u).filter(s => s.length);
+    const pronToks = pron ? pron.split(/\s+/u).filter(Boolean) : [];
+    const paliWordToks = paliToks.filter(t => !/^\s+$/.test(t));
+    if (pron && paliWordToks.length === pronToks.length) {
+      // Paired alignment: word-above, pronunciation-below, per token
+      const row = el("div", "verse-pair-row");
+      let wi = 0;
+      for (const tok of paliToks) {
+        if (/^\s+$/.test(tok)) continue;
+        const cell = el("div", "verse-pair");
+        const top = el("span", "verse-pair-pali");
+        top.appendChild(makePaliClickableWithHighlight(tok, v.words || [], highlightSet));
+        cell.appendChild(top);
+        cell.appendChild(el("span", "verse-pair-pron", pronToks[wi] || ""));
+        row.appendChild(cell);
+        wi++;
+      }
+      ph.appendChild(row);
+    } else {
+      // Fallback: block-level Pali + pron (mismatched token count)
+      const linePart = el("span", "verse-header-pali");
+      linePart.appendChild(makePaliClickableWithHighlight(line, v.words || [], highlightSet));
+      ph.appendChild(linePart);
+      if (pron) ph.appendChild(el("span", "verse-header-pron", pron));
     }
   });
   card.appendChild(ph);

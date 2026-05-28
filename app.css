@@ -166,6 +166,33 @@ body {
   letter-spacing: 0.02em;
   margin-bottom: 0.15rem;
 }
+.verse-pair-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.35rem 0.5rem;
+  margin-bottom: 0.4rem;
+}
+.verse-pair {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+.verse-pair-pali {
+  color: var(--pali);
+  font-style: italic;
+  font-size: 1em;
+  line-height: 1.3;
+  font-weight: 500;
+}
+.verse-pair-pron {
+  color: var(--muted);
+  font-size: 0.72em;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  margin-top: 0.05rem;
+}
 
 /* WORDS */
 .kind-words { gap: 0.5rem; background: #faf6ee; border-top: 5px solid #6b8fb5; }
