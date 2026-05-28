@@ -173,6 +173,7 @@ function buildPages(sutta) {
   const pages = [{ kind: "cover" }];
   const allMeanings = collectAllMeanings(sutta);
   const quizzedTerms = new Set();
+  // Phase 1: all study pages (words + trans) for every verse — chapter body
   for (const verse of sutta.verses) {
     const wordPagesGroups = buildWordPages(verse);
     const wordPageCount = wordPagesGroups.length;
@@ -189,15 +190,21 @@ function buildPages(sutta) {
     if (verse.translations && Object.keys(verse.translations).length) {
       pages.push({ kind: "trans", verse });
     }
+  }
+  // Phase 2: chapter-wide quiz at the end — all verses' questions pooled
+  const allQuestions = [];
+  for (const verse of sutta.verses) {
     const qs = buildVerseQuestions(verse, allMeanings, quizzedTerms);
-    for (let i = 0; i < qs.length; i++) {
-      pages.push({
-        kind: "verseQuiz", verse,
-        question: qs[i],
-        quizIdx: i + 1,
-        quizTotal: qs.length,
-      });
-    }
+    for (const q of qs) allQuestions.push({ q, verse });
+  }
+  for (let i = 0; i < allQuestions.length; i++) {
+    const { q, verse } = allQuestions[i];
+    pages.push({
+      kind: "verseQuiz", verse,
+      question: q,
+      quizIdx: i + 1,
+      quizTotal: allQuestions.length,
+    });
   }
   return pages;
 }
@@ -795,7 +802,7 @@ function describeCurrentPage() {
   if (p.kind === "cover") return "표지";
   if (p.kind === "words") return `${p.verse.n}게송 · 단어 ${p.wordPageIdx}/${p.totalWordPages}`;
   if (p.kind === "trans") return `${p.verse.n}게송 · 독해`;
-  if (p.kind === "verseQuiz") return `${p.verse.n}게송 · 문제 ${p.quizIdx}/${p.quizTotal}`;
+  if (p.kind === "verseQuiz") return `챕터 문제 ${p.quizIdx}/${p.quizTotal}`;
   return "";
 }
 
@@ -1284,6 +1291,7 @@ function openSettings() {
   rw.addEventListener("click", () => {
     if (!confirm("연꽃 카운트를 0으로 되돌릴까요?")) return;
     resetWrongCount();
+    render();
     openSettings();
   });
   actions.appendChild(rw);
@@ -1292,6 +1300,7 @@ function openSettings() {
   rr.addEventListener("click", () => {
     if (!confirm("복습 단어 목록을 모두 비울까요?")) return;
     saveWrongTerms(new Set());
+    render();
     openSettings();
   });
   actions.appendChild(rr);
@@ -1300,6 +1309,7 @@ function openSettings() {
   rc.addEventListener("click", () => {
     if (!confirm("진도 캘린더를 초기화할까요?")) return;
     resetStudyDays();
+    render();
     openSettings();
   });
   actions.appendChild(rc);
@@ -1993,9 +2003,18 @@ function appendCardNav(parent) {
   nav.appendChild(prev);
 
   const next = el("button", "card-nav-btn card-nav-next");
-  if (state.pageIdx >= state.pages.length - 1) {
+  const isLast = state.pageIdx >= state.pages.length - 1;
+  const metaList = (state.meta && state.meta.suttas) || [];
+  const sutIdx = metaList.findIndex(s => s.id === state.suttaId);
+  const hasNextSutta = sutIdx >= 0 && sutIdx + 1 < metaList.length;
+  if (isLast && !hasNextSutta) {
     next.textContent = "끝 ✓";
     next.disabled = true;
+  } else if (isLast && hasNextSutta) {
+    const nextTitle = metaList[sutIdx + 1].ko || metaList[sutIdx + 1].id;
+    next.textContent = `다음 경전 (${nextTitle}) →`;
+    next.classList.add("card-nav-next-sutta");
+    next.addEventListener("click", () => go(1));
   } else {
     next.textContent = "다음 →";
     next.addEventListener("click", () => go(1));
@@ -2022,12 +2041,23 @@ function render() {
   if (p.kind === "cover") info = `${state.sutta.title.ko} · 표지`;
   else if (p.kind === "words") info = `${state.sutta.title.ko} · ${p.verse.n}게송 · 단어 ${p.wordPageIdx}/${p.totalWordPages}`;
   else if (p.kind === "trans") info = `${state.sutta.title.ko} · ${p.verse.n}게송 · 독해`;
-  else if (p.kind === "verseQuiz") info = `${state.sutta.title.ko} · ${p.verse.n}게송 · 문제 ${p.quizIdx}/${p.quizTotal}`;
+  else if (p.kind === "verseQuiz") info = `${state.sutta.title.ko} · 챕터 문제 ${p.quizIdx}/${p.quizTotal}`;
 
   document.getElementById("page-info").textContent = info;
   document.getElementById("page-num").textContent = `${state.pageIdx + 1} / ${state.pages.length}`;
   const pb = document.getElementById("prev-btn"); if (pb) pb.disabled = state.pageIdx === 0;
-  const nb = document.getElementById("next-btn"); if (nb) nb.disabled = state.pageIdx === state.pages.length - 1;
+  const nb = document.getElementById("next-btn"); if (nb) {
+    const isLast = state.pageIdx === state.pages.length - 1;
+    const list = (state.meta && state.meta.suttas) || [];
+    const sutI = list.findIndex(s => s.id === state.suttaId);
+    const hasNextSutta = sutI >= 0 && sutI + 1 < list.length;
+    nb.disabled = isLast && !hasNextSutta;
+    if (isLast && hasNextSutta) {
+      nb.textContent = `다음 경전 →`;
+    } else {
+      nb.textContent = "다음 →";
+    }
+  }
   syncHash();
   updateMemoFab();
   updateLotusRow();
@@ -2037,7 +2067,17 @@ function render() {
 
 function go(dir) {
   const next = state.pageIdx + dir;
-  if (next < 0 || next >= state.pages.length) return;
+  if (next < 0) return;
+  if (next >= state.pages.length) {
+    // Past last page → auto-advance to next sutta in meta order
+    const list = (state.meta && state.meta.suttas) || [];
+    const i = list.findIndex(s => s.id === state.suttaId);
+    if (i >= 0 && i + 1 < list.length) {
+      const nextId = list[i + 1].id;
+      switchSutta(nextId);
+    }
+    return;
+  }
   state.pageIdx = next;
   render();
 }
