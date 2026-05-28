@@ -1819,7 +1819,7 @@ button, .badge, .verse-header-num, .word-grammar-chip,
 .card-nav-btn:disabled { opacity: 0.35; cursor: default; }
 .card-nav-prev { flex: 1; }
 .card-nav-next {
-  flex: 2;
+  flex: 1;
   background: var(--accent);
   color: white;
   border-color: var(--accent);
