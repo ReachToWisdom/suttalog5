@@ -174,9 +174,12 @@ def parse_sutta(text, sutta_id="sn1.8"):
     return result
 
 
+_KOR_SENTENCE_END_RE = re.compile(r"(다|요|라|네|니|냐|까|군|음|함)[.!?)\s]*$")
+
+
 def is_korean_pronunciation(line):
-    """한글 음역 라인(예: '붓당 사라낭 갓차-미'). Pali 라인 직후 한글 + 공백/하이픈
-    위주로 구성된 줄을 발음 표기로 인식."""
+    """한글 음역 라인(예: '붓당 사라낭 갓차-미'). 짧고 Pali 음역 패턴.
+    한글 평서문(번역 문장) 제외."""
     s = line.strip()
     if not s:
         return False
@@ -186,8 +189,13 @@ def is_korean_pronunciation(line):
         return False
     kor = sum(1 for c in s if 0xAC00 <= ord(c) <= 0xD7A3)
     pali = sum(1 for c in s if (c.isascii() and c.isalpha()) or c in "āīūēōṃṁṅñṭḍṇḷ")
-    # Pronunciation lines are predominantly Korean; allow some Latin (e.g. "samādhi(3번)")
-    return kor >= 3 and kor > pali
+    if kor < 3 or kor <= pali:
+        return False
+    # Korean sentence endings ('-다.', '-요.', '-니다', etc.) signal a
+    # translation paragraph, not a Pali transliteration.
+    if _KOR_SENTENCE_END_RE.search(s):
+        return False
+    return True
 
 
 def parse_verse(num, block, first_pali):
@@ -272,6 +280,17 @@ def parse_verse(num, block, first_pali):
             if WORD_RE.match(line) and not is_indented(line):
                 state = "words"
             else:
+                # Untagged Korean translation paragraph between Pali and word
+                # definitions — capture as default "한글" translation so the
+                # reading page always shows the full-sentence meaning.
+                kor = sum(1 for c in stripped if 0xAC00 <= ord(c) <= 0xD7A3)
+                lat = sum(1 for c in stripped if c.isascii() and c.isalpha())
+                if kor >= 5 and kor > lat and not stripped.startswith("#") \
+                        and not stripped.startswith("["):
+                    key = "한글"
+                    existing = verse["translations"].get(key, "")
+                    sep = "\n" if existing else ""
+                    verse["translations"][key] = existing + sep + stripped
                 i += 1
                 continue
 

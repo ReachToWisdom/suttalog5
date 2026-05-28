@@ -1852,9 +1852,15 @@ button, .badge, .verse-header-num, .word-grammar-chip,
 }
 .card-nav-btn:active { transform: scale(0.97); }
 .card-nav-btn:disabled { opacity: 0.35; cursor: default; }
-.card-nav-prev { flex: 1; }
+.card-nav-prev {
+  flex: 1 1 0;
+  min-width: 0;
+  width: 0;
+}
 .card-nav-next {
-  flex: 1;
+  flex: 1 1 0;
+  min-width: 0;
+  width: 0;
   background: var(--accent);
   color: white;
   border-color: var(--accent);

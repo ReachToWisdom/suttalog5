@@ -173,7 +173,7 @@ function buildPages(sutta) {
   const pages = [{ kind: "cover" }];
   const allMeanings = collectAllMeanings(sutta);
   const quizzedTerms = new Set();
-  // Phase 1: all study pages (words + trans) for every verse — chapter body
+  // Phase 1a: all word study pages — every verse's vocabulary first
   for (const verse of sutta.verses) {
     const wordPagesGroups = buildWordPages(verse);
     const wordPageCount = wordPagesGroups.length;
@@ -187,6 +187,9 @@ function buildPages(sutta) {
         totalWordPages: wordPageCount,
       });
     }
+  }
+  // Phase 1b: all translation/passage pages — full-sentence reading after vocab
+  for (const verse of sutta.verses) {
     if (verse.translations && Object.keys(verse.translations).length) {
       pages.push({ kind: "trans", verse });
     }
