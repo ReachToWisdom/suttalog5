@@ -2079,3 +2079,17 @@ button, .badge, .verse-header-num, .word-grammar-chip,
   font-style: italic;
   color: var(--muted);
 }
+.sutta-item-ref {
+  display: inline-block;
+  font-size: 0.7em;
+  color: var(--muted);
+  background: rgba(0,0,0,0.04);
+  padding: 0.05rem 0.4rem;
+  border-radius: 999px;
+  margin-top: 0.15rem;
+  align-self: flex-start;
+}
+.toc-item-quiz {
+  background: #fdeedd !important;
+  border-color: #d77a3c !important;
+}

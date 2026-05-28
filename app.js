@@ -1371,12 +1371,13 @@ function openTOC() {
   if (state.meta && state.meta.suttas && state.meta.suttas.length > 1) {
     sheet.appendChild(el("div", "dict-section-label", "경전 선택"));
     const slist = el("div", "sutta-list");
-    for (const s of state.meta.suttas) {
+    state.meta.suttas.forEach((s, idx) => {
       const isCur = s.id === state.suttaId;
       const btn = el("button", "sutta-item" + (isCur ? " current" : ""), "");
-      btn.appendChild(el("span", "sutta-item-id", s.ref || s.id));
+      btn.appendChild(el("span", "sutta-item-id", String(idx + 1)));
       btn.appendChild(el("span", "sutta-item-ko", s.ko));
       if (s.pali) btn.appendChild(el("span", "sutta-item-pali", s.pali));
+      if (s.ref) btn.appendChild(el("span", "sutta-item-ref", s.ref));
       if (!isCur) {
         btn.addEventListener("click", async () => {
           closeTOC();
@@ -1384,7 +1385,7 @@ function openTOC() {
         });
       }
       slist.appendChild(btn);
-    }
+    });
     sheet.appendChild(slist);
   }
 
@@ -1406,16 +1407,6 @@ function openTOC() {
   const toc = el("div", "toc-list");
   const curVerse = state.pages[state.pageIdx]?.verse;
 
-  const coverBtn = el("button", "toc-item" + (state.pageIdx === 0 ? " current" : ""), "");
-  coverBtn.appendChild(el("span", "toc-num", "표"));
-  coverBtn.appendChild(el("span", "toc-pali", "표지"));
-  coverBtn.addEventListener("click", () => {
-    state.pageIdx = 0;
-    render();
-    closeTOC();
-  });
-  toc.appendChild(coverBtn);
-
   for (const verse of state.sutta.verses) {
     const verseFirstIdx = state.pages.findIndex(p => p.verse === verse);
     if (verseFirstIdx < 0) continue;
@@ -1431,6 +1422,21 @@ function openTOC() {
       closeTOC();
     });
     toc.appendChild(item);
+  }
+  // Chapter quiz entry — jumps to first verseQuiz page if any
+  const firstQuizIdx = state.pages.findIndex(p => p.kind === "verseQuiz");
+  if (firstQuizIdx >= 0) {
+    const isCurQuiz = state.pages[state.pageIdx]?.kind === "verseQuiz";
+    const qbtn = el("button", "toc-item toc-item-quiz" + (isCurQuiz ? " current" : ""), "");
+    qbtn.appendChild(el("span", "toc-num", "❓"));
+    const total = state.pages.filter(p => p.kind === "verseQuiz").length;
+    qbtn.appendChild(el("span", "toc-pali", `챕터 문제 (${total}개)`));
+    qbtn.addEventListener("click", () => {
+      state.pageIdx = firstQuizIdx;
+      render();
+      closeTOC();
+    });
+    toc.appendChild(qbtn);
   }
   sheet.appendChild(toc);
 
