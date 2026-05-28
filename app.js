@@ -676,10 +676,13 @@ function deleteAllLocalMemos() {
 }
 
 function resetAllSuttalog5() {
+  // Memo keys are preserved on full reset — user explicitly wants notes kept.
+  // Patterns: suttalog5:memo:<sutta>:<page>, suttalog5:memo_index:<sutta>
+  const isMemoKey = k => k && (k.startsWith("suttalog5:memo:") || k.startsWith("suttalog5:memo_index"));
   const keys = [];
   for (let i = 0; i < localStorage.length; i++) {
     const k = localStorage.key(i);
-    if (k && (k.startsWith("suttalog5:") || k === storageKey())) keys.push(k);
+    if (k && (k.startsWith("suttalog5:") || k === storageKey()) && !isMemoKey(k)) keys.push(k);
   }
   for (const k of keys) localStorage.removeItem(k);
   state.pageIdx = 0;
@@ -1333,7 +1336,7 @@ function openSettings() {
   const fullReset = el("button", "btn-danger-full",
     "⚠️ 모든 학습 데이터 전체 초기화");
   fullReset.addEventListener("click", () => {
-    if (!confirm("⚠️ 경고: 모든 학습 데이터를 삭제합니다.\n\n포함: 진도, 노출 카운터, 연꽃 카운트, 복습 단어, 캘린더, 메모, 환경설정.\n\n계속할까요?")) return;
+    if (!confirm("⚠️ 경고: 모든 학습 데이터를 삭제합니다.\n\n포함: 진도, 노출 카운터, 연꽃 카운트, 복습 단어, 캘린더, 환경설정.\n메모는 보존됩니다.\n\n계속할까요?")) return;
     if (!confirm("정말로 전체 초기화할까요?\n이 작업은 되돌릴 수 없습니다.")) return;
     resetAllSuttalog5();
     closeSettings();
