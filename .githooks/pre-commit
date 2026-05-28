@@ -1,0 +1,28 @@
+#!/bin/sh
+# Pre-commit guard for suttalog5.
+# Runs scripts/audit_suttas.py when sutta data, parser, or audit configs change.
+# Blocks commit if NEW issues appear vs tests/known_issues.txt baseline.
+#
+# Bypass: git commit --no-verify  (use sparingly — record reason in commit msg)
+
+changed=$(git diff --cached --name-only --diff-filter=ACM)
+
+needs_audit=0
+echo "$changed" | grep -E '^(data/sutta/|data/source/|scripts/parse_sutta\.py|scripts/audit_suttas\.py|tests/sutta_baseline\.json|tests/known_issues\.txt)' >/dev/null && needs_audit=1
+
+if [ "$needs_audit" = "0" ]; then
+    exit 0
+fi
+
+echo "[pre-commit] sutta data/parser changed — running audit..."
+python -W ignore scripts/audit_suttas.py
+status=$?
+
+if [ "$status" != "0" ]; then
+    echo ""
+    echo "[pre-commit] BLOCKED. Fix issues above or update tests/known_issues.txt if intentional."
+    echo "[pre-commit] Bypass: git commit --no-verify (with justification in message)"
+    exit 1
+fi
+
+exit 0

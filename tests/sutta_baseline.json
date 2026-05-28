@@ -1,0 +1,170 @@
+{
+  "pancasila": {
+    "verses": 5,
+    "words_total": 33,
+    "pali_lines_total": 5,
+    "per_verse_words": [
+      10,
+      5,
+      5,
+      4,
+      9
+    ]
+  },
+  "saranagamana": {
+    "verses": 3,
+    "words_total": 14,
+    "pali_lines_total": 9,
+    "per_verse_words": [
+      6,
+      4,
+      4
+    ]
+  },
+  "namo": {
+    "verses": 1,
+    "words_total": 7,
+    "pali_lines_total": 1,
+    "per_verse_words": [
+      7
+    ]
+  },
+  "vandana": {
+    "verses": 5,
+    "words_total": 33,
+    "pali_lines_total": 5,
+    "per_verse_words": [
+      10,
+      5,
+      5,
+      4,
+      9
+    ]
+  },
+  "ratana": {
+    "verses": 26,
+    "words_total": 11,
+    "pali_lines_total": 36,
+    "per_verse_words": [
+      4,
+      1,
+      2,
+      1,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "sn1.8": {
+    "verses": 10,
+    "words_total": 183,
+    "pali_lines_total": 20,
+    "per_verse_words": [
+      18,
+      13,
+      23,
+      21,
+      17,
+      20,
+      15,
+      16,
+      20,
+      20
+    ]
+  },
+  "sn2.1": {
+    "verses": 1,
+    "words_total": 47,
+    "pali_lines_total": 2,
+    "per_verse_words": [
+      47
+    ]
+  },
+  "sn2.4": {
+    "verses": 12,
+    "words_total": 119,
+    "pali_lines_total": 24,
+    "per_verse_words": [
+      13,
+      11,
+      13,
+      5,
+      12,
+      5,
+      12,
+      8,
+      7,
+      6,
+      12,
+      15
+    ]
+  },
+  "sn22.59": {
+    "verses": 1,
+    "words_total": 40,
+    "pali_lines_total": 1,
+    "per_verse_words": [
+      40
+    ]
+  },
+  "sn45.8": {
+    "verses": 1,
+    "words_total": 0,
+    "pali_lines_total": 10,
+    "per_verse_words": [
+      0
+    ]
+  },
+  "sn56.11": {
+    "verses": 1,
+    "words_total": 80,
+    "pali_lines_total": 1,
+    "per_verse_words": [
+      80
+    ]
+  },
+  "mn10": {
+    "verses": 18,
+    "words_total": 300,
+    "pali_lines_total": 19,
+    "per_verse_words": [
+      15,
+      20,
+      22,
+      9,
+      29,
+      58,
+      18,
+      26,
+      11,
+      15,
+      6,
+      4,
+      6,
+      3,
+      15,
+      0,
+      30,
+      13
+    ]
+  }
+}
