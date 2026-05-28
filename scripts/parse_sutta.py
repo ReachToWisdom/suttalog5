@@ -32,7 +32,7 @@ TRANSLATOR_ABBR = {
 }
 TR_RE = re.compile(r"^\(([^)]+)\)\s*(.*)")
 VERSE_RE = re.compile(r"^\s*(\d+)\.\s*(.*)")
-WORD_RE = re.compile(r"^([a-zA-ZāīūṃṅñṭḍṇḷĀĪŪṂṄÑṬḌṆḶōōÑà-ſ]+)\s*[:=]\s*(.*)")
+WORD_RE = re.compile(r"^([a-zA-ZāīūēōṃṁṅñṭḍṇḷĀĪŪĒŌṂṀṄÑṬḌṆḶà-ſ]+)\s*[:=]\s*(.*)")
 
 
 def is_indented(line):
@@ -174,10 +174,27 @@ def parse_sutta(text, sutta_id="sn1.8"):
     return result
 
 
+def is_korean_pronunciation(line):
+    """한글 음역 라인(예: '붓당 사라낭 갓차-미'). Pali 라인 직후 한글 + 공백/하이픈
+    위주로 구성된 줄을 발음 표기로 인식."""
+    s = line.strip()
+    if not s:
+        return False
+    if TR_RE.match(s) or VERSE_RE.match(s) or WORD_RE.match(s):
+        return False
+    if s.startswith("[주석") or s.startswith("#") or s.startswith("(번역)"):
+        return False
+    kor = sum(1 for c in s if 0xAC00 <= ord(c) <= 0xD7A3)
+    pali = sum(1 for c in s if (c.isascii() and c.isalpha()) or c in "āīūēōṃṁṅñṭḍṇḷ")
+    # Pronunciation lines are predominantly Korean; allow some Latin (e.g. "samādhi(3번)")
+    return kor >= 3 and kor > pali
+
+
 def parse_verse(num, block, first_pali):
     verse = {
         "n": num,
         "pali": [first_pali] if first_pali else [],
+        "pronunciations": [None] if first_pali else [],
         "translations": {},
         "translation_sources": {},
         "translation_notes": {},  # 들여쓰기로 분리된 번역 직후 각주
@@ -189,6 +206,10 @@ def parse_verse(num, block, first_pali):
     i = 1
     state = "pali"  # pali | translations | words
     current_translator = None
+    # If first Pali line has a Korean pronunciation immediately after, capture it
+    if first_pali and len(block) > 1 and is_korean_pronunciation(block[1]):
+        verse["pronunciations"][-1] = block[1].strip()
+        i = 2
 
     while i < len(block):
         line = block[i]
@@ -234,6 +255,18 @@ def parse_verse(num, block, first_pali):
         if state == "pali":
             if is_pali_continuation(line):
                 verse["pali"].append(stripped)
+                # peek next line for Korean pronunciation pair
+                if i + 1 < len(block) and is_korean_pronunciation(block[i + 1]):
+                    verse["pronunciations"].append(block[i + 1].strip())
+                    i += 2
+                else:
+                    verse["pronunciations"].append(None)
+                    i += 1
+                continue
+            if is_korean_pronunciation(line):
+                # Orphan pronunciation line (no matching Pali index) — attach to last
+                if verse["pali"] and not verse["pronunciations"][-1]:
+                    verse["pronunciations"][-1] = stripped
                 i += 1
                 continue
             if WORD_RE.match(line) and not is_indented(line):

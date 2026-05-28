@@ -158,6 +158,14 @@ body {
   line-height: 1.7;
   font-weight: 500;
 }
+.verse-header-pron {
+  display: block;
+  color: var(--muted);
+  font-size: 0.78em;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.15rem;
+}
 
 /* WORDS */
 .kind-words { gap: 0.5rem; background: #faf6ee; border-top: 5px solid #6b8fb5; }

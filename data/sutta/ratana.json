@@ -12,6 +12,9 @@
       "pali": [
         "Pāṇātipātā veramaṇī sikkhāpadaṃ samādiyāmi"
       ],
+      "pronunciations": [
+        null
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -43,6 +46,9 @@
       "pali": [
         "Adinnādānā veramaṇī sikkhāpadaṃ samādiyāmi"
       ],
+      "pronunciations": [
+        null
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -58,6 +64,9 @@
       "n": 3,
       "pali": [
         "Kāmesu micchācārā veramaṇī sikkhāpadaṃ samādiyāmi"
+      ],
+      "pronunciations": [
+        null
       ],
       "translations": {},
       "translation_sources": {},
@@ -79,6 +88,9 @@
       "pali": [
         "Musāvādā veramaṇī sikkhāpadaṃ samādiyāmi"
       ],
+      "pronunciations": [
+        null
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -98,6 +110,13 @@
         "1) Buddha Vandanā 붓다 예배(Buddha guṇa 붓다의 아홉 덕목)",
         "Iti pi so Bhagavā Arahaṃ Sammā-sambuddho Vijjā-caraṇa Sampanno Sugato Lokavidū Anuttaro Purisa-damma-sārathi Satthā deva-manussānaṃ Buddho Bhagavā ti.",
         "Buddhaṃ jīvita pariyantaṃ saraṇaṃ gacchāmi."
+      ],
+      "pronunciations": [
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       "translations": {},
       "translation_sources": {},
@@ -125,6 +144,9 @@
       "pali": [
         "bhagavā : bhagavant ‘세존’의 nom. = ‘세존은’(이 문장의 주어)"
       ],
+      "pronunciations": [
+        null
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -135,6 +157,9 @@
       "n": 2,
       "pali": [
         "arahaṃ : arahant ‘아라한’의 nom. = ‘아라한이다’"
+      ],
+      "pronunciations": [
+        null
       ],
       "translations": {},
       "translation_sources": {},
@@ -147,6 +172,9 @@
       "pali": [
         "sammāsambuddho : sammā ‘완전하게, 올바르게’ + sa [sāmaṃ] ‘스스로’ (+ṃ의 삽입[sandhi])+ buddha ‘깨닫은 사람·붓다가 되었다(사람)’의 nom. : ‘정자각자이다’"
       ],
+      "pronunciations": [
+        null
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -157,6 +185,9 @@
       "n": 4,
       "pali": [
         "vijjā caraṇa sampanno : vijjā ‘명(明)’ + caraṇa ‘행위(行)’ +sampanno, sampanna의 nom. ‘구족한 사람’ = ‘명행 구족자이다’  ‘명와 행’ 이 표현은 붓다의 덕을 말할 때 경전에서 자주 나타납니다. VisṂ. VĪ, 1 그리고 D.3에 의하면 명(vijjā)은 삼명(te-vijjā) 혹은 8종의 지혜를 가리키고 있습니다. 즉 6가지의 통찰지(abhiññā), 지혜(vipassanā), 신통(iddhi)입니다. 한편, 행(caraṇa)은 15가지를 가리키고 있습니다. 계율의식(sīlasaṃvaro), 6가지(근)의 문을 지키는 것(indriyesu guttadvāratā), 식사의 적당량을 아는 것(bhojane mattaññutā), 각성하고 있는 것(깨어있음)(jāgariyānuyogo), 믿음(saddho), 부끄러움(慙 hirimā), 창피함(愧 ottappī), 다문(bahussuto), 확고하게 노력하는 것(āraddhaviriyo), 현재 일어난 것을 알아차림(upaṭṭhita-sati), 지혜(paññavā)와 4가지의 선정입니다."
+      ],
+      "pronunciations": [
+        null
       ],
       "translations": {},
       "translation_sources": {},
@@ -169,6 +200,9 @@
       "pali": [
         "sugato  : sugata의 nom. ‘선서이다’"
       ],
+      "pronunciations": [
+        "부처님이 선서로 불리는 것은 도와 과의 과정이 좋으니까(sobhaṇa-gamana), 훌륭하고 좋은 상태에 도달했기 때문에(sundaraṃṭhānaṃ gatattā), 올바르게 도달했기 때문에(sammāgatattā), 올바르고 진실된 말을 말하기 때문(sammāgadattā)입니다."
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -179,6 +213,9 @@
       "n": 6,
       "pali": [
         "lokavidū : loka ‘세상’ + vidū ‘현자’의 nom. = ‘세간해이다’"
+      ],
+      "pronunciations": [
+        null
       ],
       "translations": {},
       "translation_sources": {},
@@ -191,6 +228,9 @@
       "pali": [
         "anuttaro purisa-damma-sārathi : anuttara(an+uttara)의 nom. ‘무상의’, purisa ‘사람·중생’-damma ‘조어 되어야 할 사람의’-sārathi ‘조어자’의 nom. = ‘무상의 조어장부이다’"
       ],
+      "pronunciations": [
+        null
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -202,6 +242,9 @@
       "pali": [
         "satthā deva-manussānaṃ : satthar ‘스승·대사’의 nom. + deva ‘신’(m.)-manussa ‘사람’의 pl. gen. = ‘신들과 사람들의 스승(천인사)이다’"
       ],
+      "pronunciations": [
+        null
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -212,6 +255,9 @@
       "n": 9,
       "pali": [
         "buddho : buddha의 nom. ‘붓다(부처)이다’"
+      ],
+      "pronunciations": [
+        null
       ],
       "translations": {},
       "translation_sources": {},
@@ -239,6 +285,9 @@
       "pali": [
         "svākkhāto : su + akkhāta ‘자주(잘) 말해졌다’의 nom."
       ],
+      "pronunciations": [
+        null
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -253,6 +302,9 @@
       "pali": [
         "sandiṭṭhiko : saṃ+ diṭṭhi+ ka(형용사를 만드는 접미사 ka) = ‘아는·현재 증명되다·실제로 안다’의 nom. "
       ],
+      "pronunciations": [
+        null
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -263,6 +315,9 @@
       "n": 3,
       "pali": [
         "akāliko : a (부정)+ kāla ‘시간’ + ka = ‘시간과는 관계없는·즉시’의 nom."
+      ],
+      "pronunciations": [
+        null
       ],
       "translations": {},
       "translation_sources": {},
@@ -275,6 +330,9 @@
       "pali": [
         "ehi-passiko : ehi (eti의 명령형) ‘오라’ + passa (passati의 명령형) ‘봐라’ + ka = ‘와서·봐라’의 nom."
       ],
+      "pronunciations": [
+        null
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -286,6 +344,9 @@
       "pali": [
         "opanayiko : upanaya ‘인도’ + ika = ‘~으로 이끈다’의 nom."
       ],
+      "pronunciations": [
+        null
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -296,6 +357,9 @@
       "n": 6,
       "pali": [
         "paccattaṃ : paccatta의 acc. ‘각자에게, 홀로’"
+      ],
+      "pronunciations": [
+        null
       ],
       "translations": {},
       "translation_sources": {},
@@ -330,6 +394,9 @@
       "pali": [
         "supaṭipanno : su ‘선한, 완전한’ + paṭipanna (paṭipajjati[paṭi + pad]의 pp.) ‘길을 가는 사람’ nom. ‘좋은 길을 실천하는 사람이다’"
       ],
+      "pronunciations": [
+        null
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -344,6 +411,9 @@
       "pali": [
         "ujupaṭipanno : uju ‘올바른·곧은’ + paṭipanno = ‘(열반에의) 곧은 길을 걷는 사람이다’"
       ],
+      "pronunciations": [
+        null
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -354,6 +424,9 @@
       "n": 3,
       "pali": [
         "ñāyapaṭipanno : ñāya ‘올바른·진리·방법’ + paṭipanno = ‘진리의(즉 열반에의) 길을 걷는 사람이다’"
+      ],
+      "pronunciations": [
+        null
       ],
       "translations": {},
       "translation_sources": {},
@@ -372,6 +445,15 @@
         "purisa-puggalā : purisa-puggala ‘사람’의 pl. nom.",
         "esa : etad 이것이"
       ],
+      "pronunciations": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -383,6 +465,9 @@
       "pali": [
         "añjalikaraṇīyo : añjali ‘합장’ + karaṇīya(karoti의 grd. 되어야 하는 것)의 nom. = ‘합장예배를 받기에 적당하다’"
       ],
+      "pronunciations": [
+        null
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -393,6 +478,9 @@
       "n": 9,
       "pali": [
         "anuttaraṃ : ‘무상의’"
+      ],
+      "pronunciations": [
+        null
       ],
       "translations": {},
       "translation_sources": {},

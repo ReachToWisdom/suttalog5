@@ -10,6 +10,9 @@
       "pali": [
         "Pāṇātipātā veramaṇīsikkhāpadaṁ samādiyāmi."
       ],
+      "pronunciations": [
+        "빠-나-띠 빠-따- 웨-라마니- 식카-빠당 사마-디야-미."
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -40,11 +43,15 @@
         },
         {
           "term": "pada",
-          "gloss": "항목, 부분, 요소",
-          "extras": [
-            "sikkhāpadaṁ : (중성 단수 목적격) 배움의 항목, 훈련의 항목, 계목",
-            "veramaṇīsikkhāpadaṁ : (veramaṇī + sikkhāpada/ 중성 단수 목적격) ~을 삼가는 훈련의 항목"
-          ]
+          "gloss": "항목, 부분, 요소"
+        },
+        {
+          "term": "sikkhāpadaṁ",
+          "gloss": "(중성 단수 목적격) 배움의 항목, 훈련의 항목, 계목"
+        },
+        {
+          "term": "veramaṇīsikkhāpadaṁ",
+          "gloss": "(veramaṇī + sikkhāpada/ 중성 단수 목적격) ~을 삼가는 훈련의 항목"
         },
         {
           "term": "samādiyāmi",
@@ -60,6 +67,9 @@
       "n": 2,
       "pali": [
         "Adinnādānā veramaṇīsikkhāpadaṁ samādiyāmi."
+      ],
+      "pronunciations": [
+        "아딘나-다-나- 웨-라마니- 식카-빠당 사마-디야-미."
       ],
       "translations": {},
       "translation_sources": {},
@@ -96,6 +106,9 @@
       "pali": [
         "Kāmesu micchācārā veramaṇīsikkhāpadaṁ samādiyāmi."
       ],
+      "pronunciations": [
+        "까-메-수 밋차-짜-라- 웨-라마니- 식카-빠당 사마-디야-미."
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -131,6 +144,9 @@
       "pali": [
         "Musāvādā veramaṇīsikkhāpadaṁ samādiyāmi."
       ],
+      "pronunciations": [
+        "무사-와-다- 웨-라마니- 식카-빠당 사마-디야-미."
+      ],
       "translations": {},
       "translation_sources": {},
       "translation_notes": {},
@@ -161,6 +177,9 @@
       "n": 5,
       "pali": [
         "Surāmerayamajjapamādaṭṭhānā veramaṇīsikkhāpadaṁ samādiyāmi."
+      ],
+      "pronunciations": [
+        "수라-메-라야 맛자 빠마-닷타-나- 웨-라마니- 식카-빠당 사마-디야-미."
       ],
       "translations": {},
       "translation_sources": {},

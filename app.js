@@ -1782,11 +1782,16 @@ function makePaliClickableWithHighlight(text, words, highlightSet) {
 function appendPaliHeader(card, v, highlightSet) {
   const ph = el("div", "verse-header");
   ph.appendChild(el("span", "verse-header-num", `${v.n}`));
-  for (const line of v.pali) {
+  const prons = v.pronunciations || [];
+  v.pali.forEach((line, idx) => {
     const linePart = el("span", "verse-header-pali");
     linePart.appendChild(makePaliClickableWithHighlight(line, v.words || [], highlightSet));
     ph.appendChild(linePart);
-  }
+    const pron = prons[idx];
+    if (pron) {
+      ph.appendChild(el("span", "verse-header-pron", pron));
+    }
+  });
   card.appendChild(ph);
 }
 
