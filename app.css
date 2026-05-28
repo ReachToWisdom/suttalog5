@@ -1856,6 +1856,11 @@ button, .badge, .verse-header-num, .word-grammar-chip,
   flex: 1 1 0;
   min-width: 0;
   width: 0;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent);
+  font-weight: 600;
+  box-shadow: 0 3px 10px rgba(90, 62, 140, 0.10);
 }
 .card-nav-next {
   flex: 1 1 0;
