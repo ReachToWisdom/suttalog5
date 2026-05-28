@@ -160,7 +160,13 @@ body {
 }
 
 /* WORDS */
-.kind-words { gap: 0.5rem; }
+.kind-words { gap: 0.5rem; border-top: 4px solid #6b8fb5; }
+.kind-trans { border-top: 4px solid #8fa67a; }
+.kind-verseQuiz { border-top: 4px solid #d77a3c; background: #fff8ef; }
+.kind-cover { border-top: 4px solid #b89c6a; }
+.card.kind-words::before { content: "📖 공부"; display: block; font-size: 0.72rem; color: #6b8fb5; font-weight: 700; letter-spacing: 0.05em; margin-bottom: 0.4rem; }
+.card.kind-trans::before { content: "📜 독해"; display: block; font-size: 0.72rem; color: #6f8a59; font-weight: 700; letter-spacing: 0.05em; margin-bottom: 0.4rem; }
+.card.kind-verseQuiz::before { content: "❓ 문제"; display: block; font-size: 0.72rem; color: #c46d2e; font-weight: 700; letter-spacing: 0.05em; margin-bottom: 0.4rem; }
 .words-card {
   display: flex; flex-direction: column;
   gap: 0.5rem;
@@ -206,6 +212,7 @@ body {
 
 /* TRANS */
 .kind-trans { gap: 0.5rem; }
+/* Mode badge defined above with ::before */
 .trans-list {
   display: flex; flex-direction: column;
   gap: 0.45rem;

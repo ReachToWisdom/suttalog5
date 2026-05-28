@@ -343,7 +343,8 @@ function groupMorphemesByToken(verse) {
     }
     result.push(g);
   }
-  if (orphans.length) result.push({ token: null, morphs: orphans });
+  // Orphan morphemes (term not in pali) are intentionally suppressed —
+  // they would appear as ghost cards unrelated to the verse text.
   return result;
 }
 function mergeExtras(extras) {

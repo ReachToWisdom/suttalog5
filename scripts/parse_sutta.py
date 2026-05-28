@@ -76,24 +76,34 @@ def normalize_pali(s):
 
 
 def reorder_verse_words(verse):
-    """Move words whose normalized term is not in verse pali to the end.
-    Preserves source order within each partition."""
+    """Drop words whose normalized term is NOT a substring of the verse's
+    Pali tokens. Such entries are reference/glossary spillover from the
+    source and would otherwise generate ghost word-cards that don't match
+    the actual verse text. Their gloss/extras are folded into verse.extra
+    so the information stays accessible but no longer drives card UI."""
     pali_norm = normalize_pali(" ".join(verse.get("pali") or []))
     in_pali = []
-    out_of_pali = []
+    dropped = []
     for w in verse.get("words") or []:
         t = normalize_pali(w["term"])
         if t and t in pali_norm:
             in_pali.append(w)
         else:
-            out_of_pali.append(w)
-    verse["words"] = in_pali + out_of_pali
+            dropped.append(w)
+    verse["words"] = in_pali
+    if dropped:
+        bucket = verse.setdefault("extra", [])
+        for w in dropped:
+            line = f"{w['term']} : {w.get('gloss','')}".strip(" :")
+            bucket.append(line)
+            for ex in w.get("extras") or []:
+                bucket.append(ex)
 
 
-def parse_sutta(text):
+def parse_sutta(text, sutta_id="sn1.8"):
     lines = text.split("\n")
     result = {
-        "id": "sn1.8",
+        "id": sutta_id,
         "title": {},
         "background": "",
         "verses": [],
@@ -271,13 +281,21 @@ def parse_verse(num, block, first_pali):
 
 
 def main():
-    if len(sys.argv) != 3:
-        print("usage: parse_sutta.py <input.txt> <output.json>")
+    args = sys.argv[1:]
+    sutta_id = None
+    if "--id" in args:
+        idx = args.index("--id")
+        sutta_id = args[idx + 1]
+        args = args[:idx] + args[idx + 2:]
+    if len(args) != 2:
+        print("usage: parse_sutta.py [--id <id>] <input.txt> <output.json>")
         sys.exit(1)
-    src = Path(sys.argv[1])
-    dst = Path(sys.argv[2])
+    src = Path(args[0])
+    dst = Path(args[1])
+    if not sutta_id:
+        sutta_id = src.stem
     text = src.read_text(encoding="utf-8")
-    data = parse_sutta(text)
+    data = parse_sutta(text, sutta_id=sutta_id)
     dst.parent.mkdir(parents=True, exist_ok=True)
     dst.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     n_verses = len(data["verses"])
