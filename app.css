@@ -1192,7 +1192,7 @@ button, .badge, .verse-header-num, .word-grammar-chip,
   flex-shrink: 0;
 }
 .quiz-option-inline {
-  text-align: left;
+  text-align: center;
   background: #fbfaf6;
   border: 1.5px solid var(--line);
   border-radius: 10px;
@@ -1203,6 +1203,14 @@ button, .badge, .verse-header-num, .word-grammar-chip,
   cursor: pointer;
   transition: background 0.1s;
   line-height: 1.4;
+  min-height: 2.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: normal;
+  overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
 }
 .quiz-option-inline:active { background: var(--accent-soft); }
 .quiz-option-inline:disabled { cursor: default; }

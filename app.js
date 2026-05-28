@@ -212,11 +212,23 @@ function buildPages(sutta) {
   return pages;
 }
 
+function shortMeaning(m) {
+  if (!m) return "";
+  // Drop any embedded "<term> : (..." patterns where source line was a glob
+  // of multiple word definitions glued together.
+  let s = m.split(/\s+[A-Za-zĀāĪīŪūĒēŌōṂṃṀṁṄṅÑñṬṭḌḍṆṇḶḷ]+\s*:/u)[0];
+  // First semantic segment only (before slash splits alternative forms)
+  s = s.split("/")[0];
+  s = s.trim().replace(/[,;]\s*$/, "");
+  if (s.length > 60) s = s.slice(0, 58).trim() + "…";
+  return s;
+}
+
 function collectAllMeanings(sutta) {
   const map = new Map();
   for (const v of sutta.verses) {
     for (const w of v.words || []) {
-      const m = parseGloss(w.gloss).meaning;
+      const m = shortMeaning(parseGloss(w.gloss).meaning);
       if (!m || m.length < 2) continue;
       if (!map.has(w.term)) map.set(w.term, { term: w.term, meaning: m, verseN: v.n });
     }
@@ -230,7 +242,7 @@ function buildVerseQuestions(verse, allMeanings, quizzedTerms) {
   for (const w of verse.words || []) {
     if (seen.has(w.term)) continue;
     if (quizzedTerms.has(w.term)) continue;
-    const m = parseGloss(w.gloss).meaning;
+    const m = shortMeaning(parseGloss(w.gloss).meaning);
     if (!m || m.length < 2) continue;
     versePool.push({ term: w.term, meaning: m, verseN: verse.n });
     seen.add(w.term);
